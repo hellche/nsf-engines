@@ -31,26 +31,23 @@
 <text x="680.0" y="478" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">all 74 partners,</text>
 <text x="680.0" y="505" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">by owner name</text>
 <rect x="880" y="160" width="528" height="412" fill="none" stroke="#222" stroke-width="1.5"/>
-<text x="1144.0" y="194" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Output filter</text>
-<rect x="894" y="220" width="160" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
-<text x="974.0" y="254" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Place</text>
-<text x="974.0" y="281" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">partner in</text>
-<text x="974.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">the region</text>
-<rect x="1064" y="220" width="160" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
-<text x="1144.0" y="254" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Topic</text>
-<text x="1144.0" y="281" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">primary topic</text>
-<text x="1144.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">in the core</text>
-<rect x="894" y="398" width="160" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
-<text x="974.0" y="432" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Place</text>
-<text x="974.0" y="459" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">an inventor in</text>
-<text x="974.0" y="486" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">the 18 counties</text>
-<rect x="1064" y="398" width="160" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
-<text x="1144.0" y="432" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Topic</text>
-<text x="1144.0" y="459" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">first CPC code</text>
-<text x="1144.0" y="486" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">in the core</text>
-<rect x="1234" y="220" width="160" height="322" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
-<text x="1314.0" y="254" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Years</text>
-<text x="1314.0" y="389.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">2021 to 2025</text>
+<text x="1144.0" y="194" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Output filter (2021 to 2025)</text>
+<rect x="894.0" y="220" width="245.0" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="1016.5" y="254" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Place</text>
+<text x="1016.5" y="281" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">partner in</text>
+<text x="1016.5" y="308" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">the region</text>
+<rect x="1149.0" y="220" width="245.0" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="1271.5" y="254" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Topic</text>
+<text x="1271.5" y="281" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">primary topic</text>
+<text x="1271.5" y="308" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">in the core</text>
+<rect x="894.0" y="398" width="245.0" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="1016.5" y="432" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Place</text>
+<text x="1016.5" y="459" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">an inventor in</text>
+<text x="1016.5" y="486" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">the 18 counties</text>
+<rect x="1149.0" y="398" width="245.0" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="1271.5" y="432" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Topic</text>
+<text x="1271.5" y="459" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">first CPC code</text>
+<text x="1271.5" y="486" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">in the core</text>
 <rect x="1450" y="212" width="190" height="338" fill="#fff" stroke="#111" stroke-width="4"/>
 <text x="1545.0" y="246" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Knowledge base</text>
 <text x="1545.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#111" text-anchor="middle">946</text>
@@ -63,7 +60,7 @@
 <text x="1144.0" y="632" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#6b4100" text-anchor="middle">Technology profile</text>
 <text x="1144.0" y="662" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b4100" text-anchor="middle">6 grant technologies → 361 codes</text>
 <text x="1144.0" y="688" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b4100" text-anchor="middle">OpenAlex topics for papers, CPC classes for patents</text>
-<path d="M1144.0,600 V576" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<path d="M1271.5,600 V576" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
 <path d="M20,85.0 H8 V650.0 H877" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ak)"/>
 <text x="520" y="640.0" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#555" text-anchor="middle" font-style="italic">grant text</text>
 <path d="M210,85.0 H257" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>

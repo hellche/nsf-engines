@@ -77,17 +77,14 @@ cell(C3[0], PAT, C3[1], LH, "Partners' patents", ["PatentsView, USPTO", "all 74 
 # 4. output filter: a frame with one row of three cells for papers and one for patents
 FY, FB = 160, 572
 rect(FX, FY, FW, FB - FY, "none", "#222", 1.5)
-text(FX + FW / 2, FY + 34, "Output filter", 22, 700)
-CW, CG = 160, 10
+text(FX + FW / 2, FY + 34, "Output filter (2021 to 2025)", 22, 700)
+CG = 10
+CW = (FW - 28 - CG) / 2
 rows = ((PAP + 8, (("Place", ["partner in", "the region"]), ("Topic", ["primary topic", "in the core"]))),
         (PAT + 8, (("Place", ["an inventor in", "the 18 counties"]), ("Topic", ["first CPC code", "in the core"]))))
 for ry, cells in rows:
     for i, (t, l) in enumerate(cells):
         cell(FX + 14 + i * (CW + CG), ry, CW, LH - 16, t, l, kind="on")
-# years: one cell for papers and patents, in the last column
-YX, YY, YH = FX + 14 + 2 * (CW + CG), PAP + 8, PAT + LH - 8 - (PAP + 8)
-cell(YX, YY, CW, YH, "Years", [], kind="on")
-text(YX + CW / 2, YY + YH / 2 + 8, "2021 to 2025", 20, 400, "#2d3f5c")
 # 5. knowledge base
 KX, KW = C6
 cell(KX, PAP, KW, PAT + LH - PAP, "Knowledge base", [], kind="kb")
