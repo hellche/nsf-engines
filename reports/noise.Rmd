@@ -26,19 +26,27 @@ wilson <- function(k, n, z = 1.96) { p <- k/n; d <- 1 + z^2/n; m <- (p + z^2/(2*
 line <- function(label, d) { v <- d$about_the_grant_technologies; n <- length(v)
   tibble(` ` = label, Checked = n, `On topic` = sum(v == "yes"), Borderline = sum(v == "borderline"), `Off topic` = sum(v == "no"),
          `On topic, share` = wilson(sum(v == "yes"), n), `On topic or borderline` = wilson(sum(v != "no"), n)) }
-pa <- filter(chk, kind == "paper"); pt <- filter(chk, kind == "patent")
+n_lead <- sum(papers$leading_researcher)
+# papers: 30 from those with a leading researcher (the base at the time) and 30 from the others; weighted by the size of the two groups
+pa1 <- filter(chk, kind == "paper")
+pa2 <- read_csv(here("data", "manual", "core_base_precision_check_papers2.csv"), show_col_types = FALSE)
+w1 <- n_lead / n_base; w2 <- 1 - w1
+strat <- function(test) { p1 <- mean(test(pa1$about_the_grant_technologies)); p2 <- mean(test(pa2$about_the_grant_technologies))
+  p <- w1*p1 + w2*p2; h <- 1.96*sqrt(w1^2*p1*(1-p1)/nrow(pa1) + w2^2*p2*(1-p2)/nrow(pa2))
+  sprintf("%.0f%% (%.0f–%.0f%%)", 100*p, 100*max(0, p-h), 100*min(1, p+h)) }
+all_line <- line("Papers", bind_rows(select(pa1, about_the_grant_technologies), select(pa2, about_the_grant_technologies))) |>
+  mutate(`On topic, share` = strat(\(v) v == "yes"), `On topic or borderline` = strat(\(v) v != "no")); pt <- filter(chk, kind == "patent")
 # patents of the base: the 23 non-welding patents of the first sample + the second sample (drawn from the 285), each patent once
 chk2 <- read_csv(here("data", "manual", "core_base_precision_check_patents2.csv"), show_col_types = FALSE)
 pb <- bind_rows(pt |> filter(!flag_welding) |> transmute(id = as.character(id), about_the_grant_technologies, flag_tyres),
                 chk2 |> transmute(id = as.character(patent_id), about_the_grant_technologies, flag_tyres)) |> distinct(id, .keep_all = TRUE)
-off <- sum(pa$about_the_grant_technologies == "no")
 ```
 
 The core base of NEO-SMART has **`r n_base` papers** and **`r n_pat` patents**, all chosen by the same rule:
 
 - **Papers:** the primary topic is among the [core codes](methodology.html#version-4); an article, review, conference paper
-  or chapter up to 2025; an author at a partner in the region; at least one leading researcher (an author with five or more
-  such papers).
+  or chapter up to 2025; an author at a partner in the region. `r n_lead` of them have a leading researcher among the authors (an author at such a
+  partner with five or more of these papers); this is a mark, not a condition.
 - **Patents:** the first CPC code is among the core codes; owned by a partner; an inventor in the region; granted 2021–2025; not a welding patent
   (removed after the check below).
 
@@ -46,20 +54,23 @@ The rule lets some off-topic works in. We keep them, so that every work follows 
 
 ## How precise is the base? {#precision}
 
-`r nrow(pa)` random papers and `r nrow(pb)` random patents: is the work about the technologies named in the grant?
-In brackets, the 95% interval. The patents come from two random samples: `r sum(!pt$flag_welding)` from a first one (30 patents, of
+`r nrow(pa1) + nrow(pa2)` random papers and `r nrow(pb)` random patents: is the work about the technologies named in the grant?
+In brackets, the 95% interval. The papers are `r nrow(pa1)` from the `r n_lead` with a leading researcher and `r nrow(pa2)` from the
+other `r n_base - n_lead`; the shares for all papers weight the two groups by their size. The patents come from two random samples: `r sum(!pt$flag_welding)` from a first one (30 patents, of
 which `r sum(pt$flag_welding)` were welding, removed since) and `r nrow(chk2)` from a second one, drawn after welding was removed;
 `r sum(!pt$flag_welding) + nrow(chk2) - nrow(pb)` patents were in both and count once.
 
 ::: {.no-sort}
 
 ```{r precision}
-kable(bind_rows(line("Papers", pa), line("Patents", pb)))
+kable(bind_rows(all_line, line("Patents", pb)))
 ```
 
 :::
 
-`r off` of the `r nrow(pa)` papers are off topic: `r wilson(off, nrow(pa))`. In the first sample of patents, all off-topic ones were welding
+Off topic: `r strat(\(v) v == "no")` of the papers.
+
+In the first sample of patents, all off-topic ones were welding
 equipment and software, and none of the welding patents was clearly on topic, so welding is out of the base (59 patents;
 `r n_pat` remain). Besides welding, one sampled patent is off topic: it is on collagen, counted as electroplating; the borderline ones are
 equipment, such as an extruder part or a paint roller.
@@ -67,7 +78,7 @@ equipment, such as an extruder part or a paint roller.
 ::: {.no-sort}
 
 ```{r by-group}
-kable(bind_rows(line("Tyre patents", filter(pb, flag_tyres)), line("Welding patents (removed)", filter(pt, flag_welding)),
+kable(bind_rows(line("Papers with a leading researcher", pa1), line("Other papers", pa2), line("Tyre patents", filter(pb, flag_tyres)), line("Welding patents (removed)", filter(pt, flag_welding)),
                 line("Other patents", filter(pb, !flag_tyres))))
 ```
 
@@ -83,7 +94,7 @@ None of the authors is on the Engine's team or in the grant proposal.
 | | Caves in Brazil | Cold food storage |
 |---|---|---|
 | Paper | [10.3390/min14040425](https://doi.org/10.3390/min14040425) | [10.1016/j.procir.2023.02.105](https://doi.org/10.1016/j.procir.2023.02.105) |
-| Link to the Engine | a leading researcher at the University of Akron | a leading researcher at Case Western Reserve University |
+| Link to the Engine | an author at the University of Akron (a leading researcher) | an author at Case Western Reserve University (a leading researcher) |
 | Other authors of the partner | 2, not leading researchers | none |
 | Remaining authors | University of Alabama; one without an institution | mostly California State University, Northridge |
 | Primary topic in OpenAlex | Metal Extraction and Bioleaching | Environmental Impact and Sustainability |
@@ -93,10 +104,6 @@ None of the authors is on the Engine's team or in the grant proposal.
 
 :::
 
-**A weakness of the rule.** A leading researcher is an author with at least five papers in the base topics, and
-off-topic papers count towards the five. Without the cave paper its researcher has four papers; without the two papers on
-cold storage the other one also has four. Neither would pass.
-
 ## Why we do not filter them out {#filters}
 
 Two automatic flags would catch these two papers. Used as filters, they would remove mostly good papers.
@@ -104,17 +111,17 @@ Two automatic flags would catch these two papers. Used as filters, they would re
 ::: {.no-sort}
 
 ```{r filters}
-kable(effect |> transmute(Flag = flag, `Papers flagged` = papers_flagged,
-                          `Papers left if removed` = papers_left))
+kable(effect |> transmute(Flag = flag, `Papers flagged` = papers_flagged))
 ```
 
 :::
 
 - **Topic score:** OpenAlex's own score of the paper's primary topic. Half of the papers score above `r sprintf("%.2f", median(flags$topic_score))`.
-  Of the 26 papers below 0.4, two are clearly off topic by title (the caves and one on the fatigue of cortical bone).
-- **Weak link:** only one author is at a regional partner, and that author also lists another institution. Of the
-  `r sum(flags$weak_link)`, one is clearly off topic by title (cold storage).
-- **Papers left** is smaller than the base minus the flagged papers, because some researchers then have fewer than five.
+  Of the 26 papers below 0.4 that have a leading researcher, two are clearly off topic by title (the caves and one on the
+  fatigue of cortical bone).
+- **Weak link:** only one author is at a regional partner, and that author also lists another institution. Of the 23 that
+  have a leading researcher, one is clearly off topic by title (cold storage).
 
-Clearly off topic among the papers we looked at: four (the caves, two on cold food storage, cortical bone). They stay in
-the base. There may be others among the papers we did not read.
+Clearly off topic among the papers we looked at: seven (the caves, two on cold food storage, cortical bone, fog collection
+by beetles, employee commutes, a DNA hydrogel for cancer therapy). They stay in the base. There may be others among the
+papers we did not read.

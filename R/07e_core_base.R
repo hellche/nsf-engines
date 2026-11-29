@@ -2,8 +2,8 @@
 # (2) are mainly about its technologies (profile v4, tier core)
 #
 # Papers:  a work of a regional knowledge-producer partner, primary topic in the core, article / review /
-#          conference paper / book chapter, up to 2025, with at least one leading researcher = an author at a
-#          regional partner with >= MIN_WORKS such works. in_base = FALSE keeps the works without a leading researcher.
+#          conference paper / book chapter, up to 2025. Mark leading_researcher: at least one author is a leading researcher = an author at a
+#          regional partner with >= MIN_WORKS such works.
 # Patents: owned by a partner (06b matching + data/manual/assignee_aliases.csv), an inventor in the Engine's counties,
 #          a CPC code in the core; in_base = the FIRST CPC code (g_cpc_current, cpc_sequence 0) is in the core.
 # link_type (strongest): 1 NSF award person, 2 team, 3 leading researcher of a partner, 4 partner organisation.
@@ -58,8 +58,9 @@ res <- res |> left_join(main_tech, by = "author_id")
 by_work <- authors |> group_by(work_id) |> summarise(partners = paste(unique(partner), collapse = "; "),
   leading_researchers = paste(unique(name[author_id %in% res$author_id]), collapse = "; "), .groups = "drop")
 papers <- tw |> inner_join(by_work, by = "work_id") |>
-  mutate(in_base = leading_researchers != "", link_type = if_else(in_base, 3L, 4L)) |>
-  relocate(in_base, link_type, .before = 1) |> arrange(desc(in_base), desc(year), title)
+  mutate(in_base = TRUE, leading_researcher = leading_researchers != "",   # a mark, not a condition (user, 2026-11-29)
+         link_type = if_else(leading_researcher, 3L, 4L)) |>
+  relocate(in_base, link_type, .before = 1) |> arrange(desc(leading_researcher), desc(year), title)
 write_csv(papers, file.path(out, "papers.csv")); write_csv(res, file.path(out, "researchers.csv"))
 
 # links 1 and 2: do the people of the award and the team have a qualifying paper or patent?

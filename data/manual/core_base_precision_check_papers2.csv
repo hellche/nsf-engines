@@ -1,0 +1,31 @@
+work_id,title,technology,about_the_grant_technologies,note,no_abstract
+W4391898683,Geometry for low-inertia aerosol capture: Lessons from fog-basking beetles,Coatings,no,"fog collection by beetles, not coatings",FALSE
+W4411714498,Assessing the corrosion inhibition potential of novel green and sustainable plant leaf extracts on mild steel in seawater – Preliminary studies,Metals; Coatings,yes,,TRUE
+W4416126010,Sustainability in Polymer Fibers,Polymers,yes,,TRUE
+W4417192124,Efficient turbulent drag reduction using targeted polymer additives,Polymers,borderline,turbulent flow with polymer additives,FALSE
+W3188411029,Oil property sensing array based on a general regression neural network,Chemicals,borderline,sensor of oil properties,TRUE
+W4409501596,Review of the State of the Art of Siliceous Scale Management in Industrial Systems,Metals; Coatings,borderline,silica scale in water systems,FALSE
+W4319265279,The carbon footprint of health system employee commutes,Materials life cycle and recovery,no,"carbon footprint of employee commutes, not materials",FALSE
+W4406696013,"Green Ammonia, Nitric Acid, Advanced Fertilizer and Electricity Production with In Situ CO2 Capture and Utilization by Integrated Intensified Nonthermal Plasma Catalytic Processes: A Technology Transfer Review for Distributed Biorefineries",Chemicals,yes,,FALSE
+W4415302741,"GRX-810: High-temperature behavior, deformation mechanisms, and size effects",Metals,yes,,TRUE
+W4413137916,A Spatiotemporally Controllable DNA Hydrogel Mesh for Focused Antimetastasis Therapy of Cancer,Polymers,no,DNA hydrogel for cancer therapy,FALSE
+W4281479001,Clustering superconductors using unsupervised machine learning,AI/ML for materials design,yes,,TRUE
+W3217394541,In situ alloying of NiTi: Influence of laser powder bed fusion (LBPF) scanning strategy on chemical composition,Metals,yes,,FALSE
+W4406228027,"Phase structure, mechanical properties and failure behavior of compatibilized polylactide/polyamide 11 systems",Polymers,yes,,FALSE
+W4385842030,A review of bio-inspired fouling resistance surfaces,Coatings,yes,,FALSE
+W4396642611,Diffusion models for conditional generation of hypothetical new families of superconductors,AI/ML for materials design,yes,,FALSE
+W4296347347,Electronic structure of α−Al2O3 grain boundaries containing reactive element segregants,Coatings,yes,,FALSE
+W4403420260,Review of methods for lithium extraction from geothermal brines,Metals,yes,,FALSE
+W4414301800,From Ethane to Ethylene: A Review of Vanadium‐ and Molybdenum‐Containing Catalysts for Ethane Oxidative Dehydrogenation,Chemicals,yes,,FALSE
+W4408545135,Corrosion Management: Current Status and Its Relevance for Assets Operating in a Circular Economy,Metals; Coatings,yes,,TRUE
+W4401419364,Wear and neutron shielding resilience of titanium-hexagonal boron nitride coatings against extreme lunar radiation and thermal cycles,Metals; Coatings,yes,,TRUE
+W7128547656,Increasing the Objectivity of the “Objective Evidence” Provided by Surface Insulation Resistance Testing,Metals; Coatings,borderline,"insulation testing of electronics, no abstract",TRUE
+W4416092400,Toughening epoxy resins with epoxidized styrene-butadiene-styrene triblock Co-polymers: The role of molecular topology and epoxidation degree,Polymers,yes,,FALSE
+W3216263724,Flexoelectricity of Multifunctional Polymer Electrolyte Membranes: Effect of Polymer Network Functionality,Polymers,yes,,FALSE
+W4394916483,Pendant Amines in the Hard or Soft Segments of PCL-Polyurethanes Have Contrasting Effects on the Mechanical and Surface Properties,Polymers,yes,,FALSE
+W4382051144,Interactions between Ca2Gd8(SiO4)6O2 apatite and calcium-magnesium-aluminosilicate (CMAS) at elevated temperatures,Coatings,yes,,TRUE
+W4402354396,Large-Scale Numerical Models for Shape Memory Mars Spring Tires: Development and Implementation,Metals,yes,,TRUE
+W3197218396,Parameter Study on Friction Surfacing of AISI316Ti Stainless Steel over EN8 Carbon Steel and Its Effect on Coating Dimensions and Bond Strength,Metals,yes,,FALSE
+W4406125122,"Toughened polyolefin alloys of core‐shell morphology: Correlations among processing, microstructure, micromechanics, and macroscopic mechanical performance",Polymers,yes,,FALSE
+W4287511859,"Age-hardening behavior, corrosion mechanisms, and passive film structure of nanocrystalline Al-V supersaturated solid solution",Metals,yes,,TRUE
+W4309915268,Development of three‐dimensionally printed vascular stents of bioresorbable poly( l ‐lactide‐co‐caprolactone),Polymers,borderline,vascular stents from a biodegradable polymer,FALSE
