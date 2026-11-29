@@ -104,12 +104,12 @@ Publications of companies were not searched.
 ## With the technologies
 
 ```{r patents-tech, fig.width = 10, fig.height = 5}
-p_patents_tech <- plot_bars_tech(patents, "Patents by partner and technology, 2021–2025", "Patents")
+p_patents_tech <- plot_bars_tech(patents, "Patents by partner and main technology, 2021–2025", "Patents")
 p_patents_tech
 ```
 
 ```{r papers-tech, fig.width = 10, fig.height = 4}
-p_papers_tech <- plot_bars_tech(papers, "Publications by partner and technology, Aug 2021–2025", "Publications")
+p_papers_tech <- plot_bars_tech(papers, "Publications by partner and main technology, Aug 2021–2025", "Publications")
 p_papers_tech
 ```
 
