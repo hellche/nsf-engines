@@ -1,0 +1,17 @@
+measure,value
+papers,946
+median_authors,5
+authors_20_plus,6
+no_regional_author,0
+regional_1,369
+regional_2,213
+regional_3_plus,364
+regional_first,518
+regional_last,561
+regional_first_or_last,653
+regional_corresponding,498
+key_role,681
+two_plus_or_key_role,734
+weak,212
+weak_with_leading_researcher,143
+weak_10_plus_authors,40

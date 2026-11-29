@@ -120,6 +120,42 @@ puts B60C1 first and the polymer codes (C08L, C08K) after it.
 (`r paste0(gap_n$partners, " ", gap_n$n, collapse = ", ")`); `r sum(gap$has_c08)` of them also carry a polymer code C08. They are not
 among the `r n_pat`. We did not add the code afterwards, so that the rule stays the same for every patent.
 
+## How strong is the regional link of a paper? {#regional-link}
+
+```{r regional-link}
+ra <- read_csv(here("data", "processed", "core_base", "regional_authorship_summary.csv"), show_col_types = FALSE)
+ra <- setNames(as.list(ra$value), ra$measure)
+pc <- \(k) sprintf("%.0f%%", 100 * k / ra$papers)
+```
+
+A paper enters the base if **at least one author** lists a regional research partner among the affiliations given on that
+paper (OpenAlex `institutions.id`, any author position, all institutions of each author). So one regional co-author in a large
+team is enough. We counted, for every paper of the base, how many authors are regional and where they stand
+(authorships re-read from OpenAlex; `py/07j_regional_authorship.py`).
+
+::: {.no-sort}
+
+| Regional authors on the paper | Papers |
+|---|---|
+| 1 | `r ra$regional_1` |
+| 2 | `r ra$regional_2` |
+| 3 or more | `r ra$regional_3_plus` |
+| none (would break the rule) | `r ra$no_regional_author` |
+
+:::
+
+- A regional author is first or last author in **`r ra$regional_first_or_last`** papers (`r pc(ra$regional_first_or_last)`), and
+  first, last or corresponding author in **`r ra$key_role`** (`r pc(ra$key_role)`). OpenAlex does not always mark the corresponding
+  author, so this is a lower bound.
+- Two or more regional authors, or one in a key position: **`r ra$two_plus_or_key_role`** papers (`r pc(ra$two_plus_or_key_role)`).
+- Weak link, one regional author in a middle position: **`r ra$weak`** papers (`r pc(ra$weak)`). In `r ra$weak_with_leading_researcher`
+  of them that author is a leading researcher, that is, a regular member of an active regional group.
+- The weakest case, the same in a team of ten or more authors: **`r ra$weak_10_plus_authors`** papers (`r pc(ra$weak_10_plus_authors)`).
+- Large collaborations are rare: the median paper has `r ra$median_authors` authors, and only `r ra$authors_20_plus` have 20 or more.
+
+The rule therefore lets in few papers where the region is only a minor contributor. They stay in the base, like the
+off-topic papers above.
+
 ## Why we do not filter them out {#filters}
 
 Two automatic flags would catch these two papers. Used as filters, they would remove mostly good papers.
