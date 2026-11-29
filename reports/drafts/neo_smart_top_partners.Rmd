@@ -59,16 +59,16 @@ plot_bars_tech <- function(d, title, n_lab, n = 10) {
   stopifnot(all(mix$technology %in% tech))
   lab <- c(paste("Technologies,", "% of", tolower(n_lab)), n_lab)
   left  <- mix |> transmute(panel = lab[1], partner, value = share, fill = technology, label = NA_character_)
-  right <- bars |> transmute(panel = lab[2], partner, value = n, fill = if_else(partner == "Other", "other", "all"), label = as.character(n))
+  right <- bars |> transmute(panel = lab[2], partner, value = n, fill = "all", label = as.character(n))
   bind_rows(left, right) |>
     mutate(panel = factor(panel, levels = lab), partner = factor(partner, levels = levels(bars$partner)),
-           fill = factor(fill, levels = c(rev(tech), "all", "other"))) |>
+           fill = factor(fill, levels = c(rev(tech), "all"))) |>
     ggplot(aes(value, partner, fill = fill)) +
     geom_col(data = \(x) filter(x, panel == lab[1]), width = 0.7, colour = "white", linewidth = 0.4) +
     geom_col(data = \(x) filter(x, panel == lab[2]), width = 0.7) +
     geom_text(data = \(x) filter(x, panel == lab[2]), aes(label = label), hjust = -0.3, size = 3.8) +
     facet_wrap(~panel, scales = "free_x") +
-    scale_fill_manual(values = c(tech_cols, all = "grey35", other = "grey70"), breaks = tech, name = NULL) +
+    scale_fill_manual(values = c(tech_cols, all = "grey35"), breaks = tech, name = NULL) +
     scale_x_continuous(expand = expansion(mult = c(0, 0.14))) +
     labs(title = title, x = NULL, y = NULL) +
     theme_minimal(base_size = 13) +
