@@ -1,0 +1,111 @@
+---
+title: "Known noise"
+output:
+  html_document:
+    theme: flatly
+    self_contained: true
+    css: style.css
+    includes:
+      before_body: _navbar.html
+      after_body: _tables.html
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
+library(dplyr); library(readr); library(knitr); library(here)
+esc <- htmltools::htmlEscape
+chk <- read_csv(here("data", "manual", "core_base_precision_check.csv"), show_col_types = FALSE)
+papers <- read_csv(here("data", "processed", "core_base", "papers.csv"), show_col_types = FALSE)
+patents <- read_csv(here("data", "processed", "core_base", "patents.csv"), show_col_types = FALSE)
+flags <- read_csv(here("data", "processed", "core_base", "paper_flags.csv"), show_col_types = FALSE) |> filter(in_base)
+effect <- read_csv(here("data", "processed", "core_base", "paper_flags_effect.csv"), show_col_types = FALSE)
+n_base <- sum(papers$in_base); n_pat <- sum(patents$in_base); n_weld <- sum(patents$in_base & patents$flag_welding)
+wilson <- function(k, n, z = 1.96) { p <- k/n; d <- 1 + z^2/n; m <- (p + z^2/(2*n))/d; h <- z*sqrt(p*(1-p)/n + z^2/(4*n^2))/d
+  sprintf("%.0f%% (%.0f–%.0f%%)", 100*p, 100*(m-h), 100*(m+h)) }
+line <- function(label, d) { v <- d$about_the_grant_technologies; n <- length(v)
+  tibble(` ` = label, Checked = n, `On topic` = sum(v == "yes"), Borderline = sum(v == "borderline"), `Off topic` = sum(v == "no"),
+         `On topic, share` = wilson(sum(v == "yes"), n), `On topic or borderline` = wilson(sum(v != "no"), n)) }
+pa <- filter(chk, kind == "paper"); pt <- filter(chk, kind == "patent")
+off <- sum(pa$about_the_grant_technologies == "no")
+```
+
+The core base of NEO-SMART has **`r n_base` papers** and **`r n_pat` patents**, all chosen by the same rule:
+
+- **Papers:** the primary topic is among the [core codes](methodology.html#version-4); an article, review, conference paper
+  or chapter up to 2025; an author at a partner in the region; at least one leading researcher (an author with five or more
+  such papers).
+- **Patents:** the first CPC code is among the core codes; owned by a partner; an inventor in the region; granted 2021–2025.
+
+The rule lets some off-topic works in. We keep them, so that every work follows the same rule, and report them here.
+
+## How precise is the base? {#precision}
+
+30 random papers and 30 random patents: is the work about the technologies named in the grant?
+In brackets, the 95% interval.
+
+::: {.no-sort}
+
+```{r precision}
+kable(bind_rows(line("Papers", pa), line("Patents", pt), line("Patents without welding", filter(pt, !flag_welding))))
+```
+
+:::
+
+`r off` of the `r nrow(pa)` papers are off topic: `r wilson(off, nrow(pa))`. All off-topic patents are welding equipment and
+software. In the whole base, `r n_weld` of the `r n_pat` patents are marked as welding.
+
+::: {.no-sort}
+
+```{r by-group}
+kable(bind_rows(line("Tyre patents", filter(pt, flag_tyres)), line("Welding patents", filter(pt, flag_welding)),
+                line("Other patents", filter(pt, !flag_tyres, !flag_welding))))
+```
+
+:::
+
+## How two off-topic papers got in {#two-papers}
+
+Both came in through partner organizations. On the author side everything follows the rule; the error is in the topic.
+None of the authors is on the Engine's team or in the grant proposal.
+
+::: {.no-sort}
+
+| | Caves in Brazil | Cold food storage |
+|---|---|---|
+| Paper | [10.3390/min14040425](https://doi.org/10.3390/min14040425) | [10.1016/j.procir.2023.02.105](https://doi.org/10.1016/j.procir.2023.02.105) |
+| Link to the Engine | a leading researcher at the University of Akron | a leading researcher at Case Western Reserve University |
+| Other authors of the partner | 2, not leading researchers | none |
+| Remaining authors | University of Alabama; one without an institution | mostly California State University, Northridge |
+| Primary topic in OpenAlex | Metal Extraction and Bioleaching | Environmental Impact and Sustainability |
+| OpenAlex's score of that topic | 0.23 | 0.89 |
+| Technology it was counted under | Metals | Materials life cycle and recovery |
+| What went wrong | the topic is wrong: the paper is about microbes and cave formation | the topic is right (life cycle assessment), but the subject is food, not materials |
+
+:::
+
+**A weakness of the rule.** A leading researcher is an author with at least five papers in the base topics, and
+off-topic papers count towards the five. Without the cave paper its researcher has four papers; without the two papers on
+cold storage the other one also has four. Neither would pass.
+
+## Why we do not filter them out {#filters}
+
+Two automatic flags would catch these two papers. Used as filters, they would remove mostly good papers.
+
+::: {.no-sort}
+
+```{r filters}
+kable(effect |> transmute(Flag = flag, `Papers flagged` = papers_flagged,
+                          `Papers left if removed` = papers_left))
+```
+
+:::
+
+- **Topic score:** OpenAlex's own score of the paper's primary topic. Half of the papers score above `r sprintf("%.2f", median(flags$topic_score))`.
+  Of the 26 papers below 0.4, two are clearly off topic by title (the caves and one on the fatigue of cortical bone).
+- **Weak link:** only one author is at a regional partner, and that author also lists another institution. Of the
+  `r sum(flags$weak_link)`, one is clearly off topic by title (cold storage).
+- **Papers left** is smaller than the base minus the flagged papers, because some researchers then have fewer than five.
+
+Clearly off topic among the papers we looked at: four (the caves, two on cold food storage, cortical bone). They stay in
+the base. There may be others among the papers we did not read.

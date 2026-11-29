@@ -499,7 +499,7 @@ display: flex; align-items: center; flex-wrap: wrap; gap: 4px 20px; min-height: 
     // Technology profile versions: data pages (Engines, index, publications, patents) exist once per version,
     // v1 in docs/ and v3.1 in docs/v3/ (R/08_render_site.R); pipeline, methodology and compare only in docs/.
     var VERSIONS = { v1: "", v3_1: "v3/" };
-    var SHARED = ["pipeline.html", "analysis.html", "methodology.html", "neighbours.html", "compare.html", "funnel.html"];
+    var SHARED = ["pipeline.html", "analysis.html", "methodology.html", "noise.html", "neighbours.html", "compare.html", "funnel.html"];
     var parts = location.pathname.split("/");
     var page = parts.pop() || "index.html";
     var dir = parts.pop();
@@ -579,7 +579,7 @@ display: flex; align-items: center; flex-wrap: wrap; gap: 4px 20px; min-height: 
     // Technology profile versions: data pages (Engines, index, publications, patents) exist once per version,
     // v1 in docs/ and v3.1 in docs/v3/ (R/08_render_site.R); pipeline, methodology and compare only in docs/.
     var VERSIONS = { v1: "", v3_1: "v3/" };
-    var SHARED = ["pipeline.html", "analysis.html", "methodology.html", "neighbours.html", "compare.html", "funnel.html"];
+    var SHARED = ["pipeline.html", "analysis.html", "methodology.html", "noise.html", "neighbours.html", "compare.html", "funnel.html"];
     var parts = location.pathname.split("/");
     var page = parts.pop() || "index.html";
     var dir = parts.pop();
@@ -7062,6 +7062,8 @@ section</em> = taken whole in all three runs; <em>score</em> = the
 scores of the three runs; <em>added</em> = missed by the steps above,
 found among the 100 nearest codes of the v3.1 embeddings and chosen in a
 check by an LLM (not by the three-run judge).</p>
+<p><small><a href="noise.html">Known noise</a>: how precise the base is,
+and which off-topic works we know about.</small></p>
 <script>
 // Dropdowns: OpenAlex or CPC codes of version 4, one technology or all
 function showV4() {
