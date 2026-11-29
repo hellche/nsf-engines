@@ -1,8 +1,11 @@
 # Diagram of technology profile v4 core (NEO-SMART) with the steps named, and the two classification trees below.
 # Run: python3 reports/drafts/tech_profile_v4_steps.py reports/drafts/tech_profile_v4_steps.svg
+# Slide version (no "v4" header and no arrow from it): add --pres, e.g.
+#   python3 reports/drafts/tech_profile_v4_steps.py reports/drafts/tech_profile_v4_steps_v2_pres.svg --pres
 # All numbers are counted from the data files. v4 fill #8fa8e0 is at least dE 20 from the v1 and v3.1 fills in
 # normal vision and in protan-, deutan- and tritanopia (Machado 2009).
 import csv, html, sys
+PRES = "--pres" in sys.argv
 from collections import Counter
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
@@ -30,12 +33,12 @@ def mini(c, x, y, w, h, t): rect(c, x, y, w, h); text("qs", x + w/2, y + h/2 + 4
 def right(x1, x2, y): path(f"M{x1},{y} H{x2-1}")
 def step_label(x, y, t): text("stp", x, y, t)
 R_ = X0 + FW
-rect("v4", X0, 20, FW, 36); text("th", C, 44, "v4: LLM top-down, no limit per technology (NEO-SMART only)")
+if not PRES: rect("v4", X0, 20, FW, 36); text("th", C, 44, "v4: LLM top-down, no limit per technology (NEO-SMART only)")
 AY, AH = 88, 84
 AW = 206
 box("box", X0, AY, AW, AH, "1 NSF award: NEO-SMART", ["title + abstract", "(NSF website)"])
 o[-1] = o[-1].replace('class="si"', 'class="s"')
-down(X0 + AW/2, 56, AY)
+if not PRES: down(X0 + AW/2, 56, AY)
 TX = X0 + AW + 34
 right(X0 + AW, TX, AY + AH/2)
 rect("box", TX, AY, R_ - TX, AH)
@@ -186,7 +189,8 @@ text { font-family: Helvetica, Arial, "DejaVu Sans", sans-serif; }
 .tag { font-size: 12.5px; font-weight: 700; fill: #111; text-anchor: end; }
 .ln { fill: none; stroke: #222; stroke-width: 1.5; }
 </style></defs>'''
+Y0 = 60 if PRES else 0
 open(sys.argv[1], "w", encoding="utf-8").write("\n".join(
-    [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+    [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {Y0} {W} {H - Y0}" width="{W}" height="{H - Y0}">',
      "<title>Technology profile v4, NEO-SMART core, steps and trees</title>", style, '<rect width="100%" height="100%" fill="#fff"/>'] + o + ["</svg>"]))
 print(W, H)
