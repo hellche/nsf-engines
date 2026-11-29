@@ -79,13 +79,15 @@ FY, FB = 160, 572
 rect(FX, FY, FW, FB - FY, "none", "#222", 1.5)
 text(FX + FW / 2, FY + 34, "Output filter", 22, 700)
 CW, CG = 160, 10
-rows = ((PAP + 8, (("Years", ["Aug 2021", "to 2025"]), ("Place", ["partner in", "the region"]),
-                   ("Topic", ["primary topic", "in the core"]))),
-        (PAT + 8, (("Years", ["2021", "to 2025"]), ("Place", ["an inventor in", "the 18 counties"]),
-                   ("Topic", ["first CPC code", "in the core"]))))
+rows = ((PAP + 8, (("Place", ["partner in", "the region"]), ("Topic", ["primary topic", "in the core"]))),
+        (PAT + 8, (("Place", ["an inventor in", "the 18 counties"]), ("Topic", ["first CPC code", "in the core"]))))
 for ry, cells in rows:
     for i, (t, l) in enumerate(cells):
         cell(FX + 14 + i * (CW + CG), ry, CW, LH - 16, t, l, kind="on")
+# years: one cell for papers and patents, in the last column
+YX, YY, YH = FX + 14 + 2 * (CW + CG), PAP + 8, PAT + LH - 8 - (PAP + 8)
+cell(YX, YY, CW, YH, "Years", [], kind="on")
+text(YX + CW / 2, YY + YH / 2 + 8, "2021 to 2025", 20, 400, "#2d3f5c")
 # 5. knowledge base
 KX, KW = C6
 cell(KX, PAP, KW, PAT + LH - PAP, "Knowledge base", [], kind="kb")
@@ -101,7 +103,7 @@ rect(PX, PY, PW, PH, "#f8dfa6", "#c27c00", 3.5)
 text(PX + PW / 2, PY + 32, "Technology profile", 22, 700, "#6b4100")
 text(PX + PW / 2, PY + 62, "6 grant technologies → 361 codes", 20, 400, "#6b4100")
 text(PX + PW / 2, PY + 88, "OpenAlex topics for papers, CPC classes for patents", 20, 400, "#6b4100")
-TX = FX + 14 + 2 * (CW + CG) + CW / 2                 # under the Topic column
+TX = FX + 14 + (CW + CG) + CW / 2                     # under the Topic column
 line(f"M{TX},{PY} V{FB + 4}", "#222", 2.5, "ak")
 line(f"M{C1[0]},{TOP + TH / 2} H8 V{PY + PH / 2} H{PX - 3}", "#222", 1.5, "ak")
 text(520, PY + PH / 2 - 10, "grant text", 19, 400, "#555", italic=True)
