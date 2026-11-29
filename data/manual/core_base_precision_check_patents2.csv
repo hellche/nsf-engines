@@ -1,0 +1,31 @@
+patent_id,title,technology,about_the_grant_technologies,assigned_technology_right,note,flag_tyres,in_first_sample
+11773238,Accelerator for the vulcanization of rubbery polymers,Polymers,yes,yes,,TRUE,no
+11230132,Composition comprising directly written metal features and method of formation,Polymers,yes,no,"relevant, but to Metals (direct writing of metal), not Polymers",FALSE,yes
+12012647,Additively manufactured oxide dispersion strengthened medium entropy alloys for high temperature applications,Metals,yes,yes,,FALSE,no
+11161928,Star isobutylene-based thermoplastic elastomers,Polymers,yes,yes,,FALSE,no
+11952505,One component self-crosslinking coatings,Polymers,yes,yes,,FALSE,no
+12018154,Rubber composition offering high stiffness and low hysteresis,Polymers,yes,yes,,TRUE,no
+11453161,Processes for producing cured polymeric products by additive manufacturing,Polymers,yes,yes,,TRUE,no
+11473183,Enhanced activation of self-passivating metals,Metals; Coatings,yes,yes,,FALSE,no
+12209183,Pneumatic tire having tread with three elastomers,Polymers,yes,yes,,TRUE,no
+10907025,Polyamide/polyimide aerogels,Polymers,yes,yes,,FALSE,no
+11958107,Tundish funnel,Metals,borderline,yes,"continuous casting machine part (tundish funnel), steel",FALSE,no
+11028195,Hydroxyaryl functionalized polymers,Polymers,yes,yes,,TRUE,no
+11306406,"Electrochemical processing of materials, methods and production",Metals,no,,"electrochemically aligned collagen and other biomolecules, not metals",FALSE,no
+11111606,Production of micro- and nano-fibers by continuous microlayer coextrusion,Polymers,yes,yes,,FALSE,no
+11667796,Gloss removable coating,Coatings,yes,yes,,FALSE,no
+11472089,Mixing element having projections defining channels of varying width and depth for extrusion operations,Polymers,borderline,yes,extruder screw mixing element,FALSE,no
+10947380,"Functionalized polymer, rubber composition and pneumatic tire",Polymers,yes,yes,,TRUE,no
+10975178,"Production of cis-1,4-polydienes with multiple silane functional groups prepared by in-situ hydrosilylation of polymer cement",Polymers,yes,yes,,TRUE,no
+12325797,Tire tread rubber composition and related methods,Polymers,yes,yes,,TRUE,no
+12043735,Resin modified oil extended rubber,Polymers,yes,yes,,TRUE,no
+12264245,Rubber compositions for pneumatic tires,Polymers,yes,yes,,TRUE,no
+12252624,Polymer composition for thin coatings,Coatings,yes,yes,,FALSE,no
+10968331,Shea butter-containing rubber compositions and related methods,Polymers,yes,yes,,TRUE,no
+11111338,Terminal-functionalized polymer and related methods,Polymers,yes,yes,,TRUE,no
+11821077,Sputtering target,Coatings,yes,yes,,FALSE,yes
+11879055,Non-active sulfur containing functional silanes for silica compounds,Polymers,yes,yes,,TRUE,no
+12103028,Application apparatus for a coatings material,Coatings,borderline,yes,roller for applying coatings,FALSE,yes
+11136431,Crystalline thermoplastic polyurethane article,Polymers,yes,yes,,FALSE,no
+12319795,Rubber compositions prepared with a polar polysulfide crosslinking agent,Polymers,yes,yes,,TRUE,no
+11492317,Synthesis of bio-based polyols from epoxidized cardanol and epoxidized triglyceride by using thiol-containing reagents,Chemicals,yes,yes,,FALSE,no

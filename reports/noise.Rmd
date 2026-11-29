@@ -27,6 +27,10 @@ line <- function(label, d) { v <- d$about_the_grant_technologies; n <- length(v)
   tibble(` ` = label, Checked = n, `On topic` = sum(v == "yes"), Borderline = sum(v == "borderline"), `Off topic` = sum(v == "no"),
          `On topic, share` = wilson(sum(v == "yes"), n), `On topic or borderline` = wilson(sum(v != "no"), n)) }
 pa <- filter(chk, kind == "paper"); pt <- filter(chk, kind == "patent")
+# patents of the base: the 23 non-welding patents of the first sample + the second sample (drawn from the 285), each patent once
+chk2 <- read_csv(here("data", "manual", "core_base_precision_check_patents2.csv"), show_col_types = FALSE)
+pb <- bind_rows(pt |> filter(!flag_welding) |> transmute(id = as.character(id), about_the_grant_technologies, flag_tyres),
+                chk2 |> transmute(id = as.character(patent_id), about_the_grant_technologies, flag_tyres)) |> distinct(id, .keep_all = TRUE)
 off <- sum(pa$about_the_grant_technologies == "no")
 ```
 
@@ -42,26 +46,29 @@ The rule lets some off-topic works in. We keep them, so that every work follows 
 
 ## How precise is the base? {#precision}
 
-30 random papers and 30 random patents: is the work about the technologies named in the grant?
-In brackets, the 95% interval. The patents were drawn before welding was removed: 7 of the 30 were welding, the other 23 are
-shown as patents of the base.
+`r nrow(pa)` random papers and `r nrow(pb)` random patents: is the work about the technologies named in the grant?
+In brackets, the 95% interval. The patents come from two random samples: `r sum(!pt$flag_welding)` from a first one (30 patents, of
+which `r sum(pt$flag_welding)` were welding, removed since) and `r nrow(chk2)` from a second one, drawn after welding was removed;
+`r sum(!pt$flag_welding) + nrow(chk2) - nrow(pb)` patents were in both and count once.
 
 ::: {.no-sort}
 
 ```{r precision}
-kable(bind_rows(line("Papers", pa), line("Patents", filter(pt, !flag_welding))))
+kable(bind_rows(line("Papers", pa), line("Patents", pb)))
 ```
 
 :::
 
-`r off` of the `r nrow(pa)` papers are off topic: `r wilson(off, nrow(pa))`. All off-topic patents were welding equipment and
-software, and none of the welding patents was clearly on topic, so welding is out of the base (59 patents; `r n_pat` remain).
+`r off` of the `r nrow(pa)` papers are off topic: `r wilson(off, nrow(pa))`. In the first sample of patents, all off-topic ones were welding
+equipment and software, and none of the welding patents was clearly on topic, so welding is out of the base (59 patents;
+`r n_pat` remain). Besides welding, one sampled patent is off topic: it is on collagen, counted as electroplating; the borderline ones are
+equipment, such as an extruder part or a paint roller.
 
 ::: {.no-sort}
 
 ```{r by-group}
-kable(bind_rows(line("Tyre patents", filter(pt, flag_tyres)), line("Welding patents (removed)", filter(pt, flag_welding)),
-                line("Other patents", filter(pt, !flag_tyres, !flag_welding))))
+kable(bind_rows(line("Tyre patents", filter(pb, flag_tyres)), line("Welding patents (removed)", filter(pt, flag_welding)),
+                line("Other patents", filter(pb, !flag_tyres))))
 ```
 
 :::
