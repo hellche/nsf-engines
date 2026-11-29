@@ -1,0 +1,62 @@
+engine_name,year,works,works_in_region
+BRIDGES,2021,63,35
+BRIDGES,2022,189,113
+BRIDGES,2023,179,86
+BRIDGES,2024,239,122
+BRIDGES,2025,201,101
+BRIDGES,2026,238,125
+Critical Materials Crossroads,2021,107,35
+Critical Materials Crossroads,2022,244,41
+Critical Materials Crossroads,2023,264,43
+Critical Materials Crossroads,2024,298,51
+Critical Materials Crossroads,2025,374,70
+Critical Materials Crossroads,2026,316,62
+Critical Mineral Accelerator,2021,76,15
+Critical Mineral Accelerator,2022,270,37
+Critical Mineral Accelerator,2023,223,22
+Critical Mineral Accelerator,2024,276,31
+Critical Mineral Accelerator,2025,240,35
+Critical Mineral Accelerator,2026,256,45
+FAST,2021,5,5
+FAST,2022,16,16
+FAST,2023,11,11
+FAST,2024,10,10
+FAST,2025,15,15
+FAST,2026,27,27
+NEO-SMART,2021,91,36
+NEO-SMART,2022,220,86
+NEO-SMART,2023,225,86
+NEO-SMART,2024,229,92
+NEO-SMART,2025,244,90
+NEO-SMART,2026,283,101
+Quantum Technologies,2021,36,36
+Quantum Technologies,2022,112,112
+Quantum Technologies,2023,167,167
+Quantum Technologies,2024,163,163
+Quantum Technologies,2025,221,221
+Quantum Technologies,2026,241,240
+Quantum Technologies,2027,1,1
+RETI,2021,238,95
+RETI,2022,753,298
+RETI,2023,702,289
+RETI,2024,762,325
+RETI,2025,788,273
+RETI,2026,574,202
+RuralSTAMINA Biomanufacturing,2021,31,31
+RuralSTAMINA Biomanufacturing,2022,101,101
+RuralSTAMINA Biomanufacturing,2023,73,73
+RuralSTAMINA Biomanufacturing,2024,61,61
+RuralSTAMINA Biomanufacturing,2025,62,62
+RuralSTAMINA Biomanufacturing,2026,69,68
+STELLAR,2021,136,57
+STELLAR,2022,381,111
+STELLAR,2023,362,116
+STELLAR,2024,423,120
+STELLAR,2025,368,135
+STELLAR,2026,441,94
+Seafood,2021,158,134
+Seafood,2022,485,381
+Seafood,2023,495,399
+Seafood,2024,457,363
+Seafood,2025,562,438
+Seafood,2026,614,488

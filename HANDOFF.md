@@ -463,3 +463,197 @@ adapters 1.3, pandas, matplotlib; ускорение Apple MPS. `.venv/` доб�
   и сопоставление с командами (организация, PI, штаты, тема, пересечение коалиций; помечать «вручную»), таблица
   «команда → Type-1 → дальний этап → итог», как предложил профессор; (3) группа сравнения: 59 команд без Engine
   (у всех — ключевые слова и коалиции; текст только у тех, у кого был Type-1).
+
+## 9. NEO-SMART: детальный отчёт по одному Engine, потом масштабировать (2026-11-28, облако) — читать первым
+
+Ветка `claude/eloquent-albattani-b1bjqy`. Цель: вычистить пайплайн на NEO-SMART, собрать все результаты аккуратно, затем
+повторить для остальных 11. В отчёте три профиля: **v1, v3.1, v4** (v4 разрабатываем сейчас).
+
+### Важное несоответствие (найдено)
+Метрики на сайте посчитаны **не по тем профилям, что на схеме Technology profile**:
+- схема v1 = выбор LLM по уровням (`tech_profile_v1_levels.csv`, 162 пункта), а метрики — по старому v1
+  (`tech_profile.csv`, 3–5 утверждений, подклассы CPC);
+- схема v3.1 = эмбеддинги + судья ×3 («простая», `tech_profile_v3_1s.csv`), а метрики — по старому v3.1 core
+  (`tech_profile_v3_1_core.csv`). Читают старые файлы: `R/profile.R`, `R/06a_openalex_works.R`, `reports/engine_report.Rmd`.
+Все цифры, обсуждавшиеся для слайдов (402 патента, 1 342 статьи, LQ 3,3), — по старому v1. Решено: v3.1 = простая
+версия (`v3_1s`); добавить в `R/profile.R` версии `v1_levels` и `v3_1s`, старые оставить для сверки.
+
+### v3.1 по NEO-SMART глазами (все 400 кандидатов)
+Судья работает хорошо; плохи вход и правило отбора:
+1. **Лимит «2 на технологию» + ничьи по эмбеддингам.** Metals CPC: судья дал 3/3/3 18 группам (почти весь C22C), в
+   профиль попали магний и никель, а сталь C22C38 и алюминий C22C21 — нет. Coatings CPC: все 50 кандидатов ≥2 (47 — C09D),
+   в профиле 2 группы. Отсюда 43 патента v3.1 против 402 у старого v1.
+2. **Вход — одно слово** («metals», «polymers», «chemicals and coatings»): эмбеддинги тянут шум (тяжёлые металлы в
+   растениях, приводные ремни); не дотягиваются до C22B, C21, B22F, C08K, C08J, B29, C10M — их нет среди 50 кандидатов.
+3. **Общий шаг потерял жизненный цикл**: фраза гранта «full materials life cycle … recovery» не стала технологией.
+
+### Решения пользователя
+- Жизненный цикл / переработка — **отдельная технология**.
+- Chemicals и coatings — **разделить** (сам Engine везде называет это одним кластером — оговорить в отчёте, метрики
+  показать и раздельно, и вместе).
+- Открыт вопрос: включать ли «green steel» и «bio-based plastics» из Type-1 как подтемы (рекомендация: нет, профиль —
+  по гранту 2026, Type-1 — в отчёт как история).
+
+### Предлагаемый общий шаг NEO-SMART (6 технологий)
+1 Metals; 2 Polymers; 3 Specialty chemicals (+ «low-cost natural gas feedstocks»); 4 Coatings («product durability»);
+5 Materials life cycle & advanced recycling (грант: «full materials life cycle … recovery»; отчёт Type-1: «advanced
+recycling … recycled content … making materials last longer»; полная заявка: keyword Circular Economy);
+6 AI/ML for materials design. Вход — полное предложение гранта, не одно слово.
+
+### v4 (черновик, согласовать)
+Технологии общего шага → кандидаты: всё из v1/v3.1 + темы 200 лучших статей OpenAlex по фразам технологии (здесь) +
+CPC патентов США 2021–25 по тексту, по всей стране (Мак) → **иерархия**: судья решает «весь подкласс / часть / нет»,
+без лимита 2; если признано ≥2 группы подкласса — судье и остальные группы подкласса и соседние подклассы → судья ×3,
+≥2 из 3. Отраслевые CPC партнёров (C10M Lubrizol, B60C шины, B23K Lincoln) — отдельной строкой «контекст», не в профиль.
+Сравнение v1/v3.1/v4 по каждой технологии: пункты, патенты США/региона, LQ, статьи партнёров, **точность** (выборка
+30 статей + 30 патентов, судья «про технологию / нет»). Судью не запускать без явной команды (дорого).
+
+### Воронка NEO-SMART (`data/manual/nsf_engines_c2_*`, `data/manual/type1_awards.csv`)
+- **Type-1 2302943** (май 2023 – апр 2025, $995 904, PI J. Michael Oakes): аннотация про «sustainable manufacturing» —
+  energy science, electrochemistry, green steel, chips, CCUS, альтернативы нефтяным пластикам, material circularity,
+  electrification. Отчёт о результатах (авг 2025): сошлись к 3 кластерам Polymers, Chemicals & Coatings, Metals +
+  сквозное advanced recycling; события с REMADE (Nabil Nasr), обучение в MIT (объясняет ReMADE и MIT Martin Trust в
+  партнёрах). Файл сохранён из PDF страницы NSF (из облака nsf.gov закрыт).
+- **LOI** L02622880: «Northeast Ohio **Sustainable** Manufacturing Technologies», PI **Oakes**, keywords Advanced
+  Manufacturing, Advanced Materials; NAICS **3100, 3251 (Basic Chemical), 3261 (Plastic Product)** — металлов нет.
+- **Предварительная** (авг/ноя 2024): PI Barendt, коалиция 15.
+- **Полная** (апр 2025): название сменилось на «Strengthening Manufacturing for American **Resilience**»; keywords +
+  **Circular Economy**, + **Artificial Intelligence**; Key technology areas: Robotics and Advanced Manufacturing, Advanced
+  Materials, Disaster Prevention and Mitigation (робототехники в аннотации гранта нет — показать как заявленную, не
+  делать технологией); коалиция 67 (новые vs сайт: RIT, SSTI, ReNEW, Southwest Sustainability Engine, 55T1).
+- Финал (сен 2025), визит NSF (янв 2026), Engine 2532460 (старт 2026-08-01).
+
+### Аудит данных NEO-SMART по вопросам пользователя (что править)
+1. **Партнёры.** Сайт 74, в данных 76: лишние — сам «NEO-SMART» (место работы двух людей) и «The Lubrizol Corporation»
+   (дубль «Lubrizol Corporation»); ещё дубль TeamNEO / Team NEO. CWRU и CSU не лишние. **«Только 2 инвестора» неверно**:
+   investor = Fund for Our Economic Future (скорее philanthropy) и Site Readiness Fund (госпрограмма площадок), а
+   JumpStart (венчурный инвестор) помечен intermediary. Флага «в регионе» у партнёра нет; для статей регион = штат Ohio,
+   не 18 округов; Kent State (округ Portage) без страны в ROR → считается вне региона; HAMMER-ERC = Ohio State (Columbus,
+   не NE Ohio), TARDISS-ERC не сопоставлены; у компаний нет ROR/OpenAlex. Вне региона: Argonne, RTI, ReMADE, MIT Martin
+   Trust, NVIDIA, Rockwell, вероятно Elmet; проверить Galvanix, Aeris, Octet, Tillerline, Technology Greenhouse.
+   План: ручной `data/manual/partner_types.csv` (тип, инвестор, округ / вне региона, источник), склейка дублей,
+   исключить сам Engine.
+2. **Люди.** 10: PI Barendt; co-PI Shah, Burke, Ballinger, Dolan; COO Tkachyk; board Edgar (CTO Lubrizol — единственная
+   компания среди названных), Millard, Oakes; steering chair Sridhar (остальные члены не названы). Ложные OpenAlex:
+   Shah (диабетолог, Торонто), Millard (бетон, Ливерпуль), Oakes (NLP, Бирмингем), Dolan (ВИЧ) — отклонить явно в
+   `openalex_rejects.csv`; найти верный профиль Oakes (EVP Research CWRU, PI LOI и Type-1). Barendt: 7 работ, все до 2021.
+3. **Профиль** — см. выше; старый v1 не содержит C10M, C08K/C08L, B60C, B23K, C08F.
+4. **Патенты.** 402 = C09D 173, C08J 127, C22C 86, C22B 22, C23F 11, B29B17 5. 2025 год полный (выдачи до 30 дек), но все
+   патенты региона тоже упали 422 → 342 — сравнить с США (Мак), лучше по году заявки. **Доля партнёров 20% занижена**:
+   SWIMC LLC 27 (Sherwin-Williams), Lubrizol Advanced Materials 7, «United States of America represented by NASA» 4 →
+   ≈30%; Lincoln Electric сопоставлен 2 раза на всю страну (вероятно Lincoln Global, Inc.); проверить PolyOne (Avient),
+   AK Steel (Cleveland-Cliffs). Нужен `data/manual/assignee_aliases.csv`. G16C60: в США всего 101 патент за 2024–25,
+   ожидание для региона ≈4 → ноль слабый вывод.
+5. **Статьи.** Argonne на 884 из 1 342 (66%); без Argonne 458, из них 441 региональная. В 1 342 входят 2026 год (309,
+   после старта гранта) и препринты/тезисы/датасеты (~280). Без Argonne, только article/review/conference-paper/
+   book-chapter, ≤2025: 327. Показывать обе цифры. Ведущие исследователи (Bastidas, Manas-Zloczower, Wnek, Akolkar,
+   French…) правдоподобны, никого нет в команде.
+6. **Экономика.** 18 округов верны; NAICS 325, 3255, 326, 331, 332 (LQ 1,7–4,2); добавить 3251 и 3261 (из LOI) и,
+   возможно, 3252 и 3262 (шины); у каждого кода указать источник.
+7. **Конкуренция** — прямые выгрузки; оговорить, что доли стран при соавторстве могут давать >100%.
+8. **Когорта.** Нули Grid (3 партнёра) и IMPACT (1) — артефакт. Коалиции полных заявок: Grid 127, IMPACT 96, BRIDGES 99,
+   RuralSTAMINA 100, Quantum 51, Seafood 59 → использовать коалицию полной заявки как единый источник партнёров для всех 12.
+9. Exercise 3 — не трогаем.
+
+### Порядок работ
+1. Общий шаг NEO-SMART (6 технологий) → v4 (рубрика и кандидаты показать пользователю до запуска судьи).
+2. Партнёры и люди (не зависят от профиля) — в облаке.
+3. Статьи (06a, 06c, 06e) для v1_levels, v3_1s, v4 — в облаке (OpenAlex доступен).
+4. Патенты и метрики (06b, 06d, 07, 07b) — на Маке (parquet только там; PatentsView, nsf.gov, case.edu из облака закрыты).
+5. Отчёт `reports/engine_report.Rmd` (NEO-SMART по умолчанию), затем масштабирование.
+
+### Окружение
+Облако: доступен api.openalex.org (ключ подставляется прокси). Remote Control к Маку (MacBook-Air-Elena-3, папка
+nsf-engines добавлена) пока не отдаёт папки облачной сессии — вероятно, нужно обновить приложение Claude на Маке.
+
+## 10. Профиль v4 для NEO-SMART (2026-11-29, облако) — продолжение раздела 9
+
+Решения пользователя: общий шаг — 6 технологий (`data/manual/tech_v4_technologies.csv`: Metals, Polymers, Specialty
+chemicals, Coatings, Materials life cycle and recovery, AI/ML for materials design); вход строго по тексту гранта 2026
+(Type-1 — только история в отчёте); эмбеддинги не используются (вариант «б»: иерархия); whole = все 3 прогона.
+
+### Процедура и файлы
+- Этап A (крупные категории, whole/part): промпт `py/prompts/v4_stage_a_coarse.md`, входы `py/05v4a_inputs.py <папка>`,
+  прогоны `data/manual/tech_v4_a_run{1,2,3}.csv`, свод `data/processed/tech_v4_a_consensus.csv`.
+- Этап B (оценка 0–3 групп и тем внутри part + всё, что выбирали v1 и v3.1): промпт `py/prompts/v4_stage_b_fine.md`,
+  входы `py/05v4b_stage_b_inputs.py <папка> --light` (без подгрупп CPC, 3 ключевых слова у тем; полные файлы съели
+  5-часовой лимит), прогоны `data/manual/tech_v4_b_run{1,2,3}_part{1,2,3}.csv` (part1 = Metals+Polymers, part2 =
+  Specialty chemicals, part3 = Coatings+Life cycle+AI/ML), свод и профиль: `python3 py/05v4c_consensus.py` →
+  `data/processed/tech_v4_b_scores.csv`, **`data/processed/tech_profile_v4.csv`** (level: subclass / group / topic).
+- Прогоны — подагенты в чате (не API), по ~120–130 тыс. токенов на часть; запускать по 2–3, проверять, что причины
+  индивидуальные (число уникальных reason ≈ числу строк; один прогон с 58 причинами на 768 строк был отброшен).
+- Проверка фильтра эмбеддингами (`py/05v4_embed_filter_test.py`, `data/processed/tech_v4_embed_rank.csv`): для CPC не
+  годится (группы, оставленные судьёй для chemicals, внизу рейтинга: аммиак 581 из 590); для тем OpenAlex работает,
+  но не используется. Нужен `.venv` (torch CPU, sentence-transformers, adapters) — кэш эмбеддингов в `data/raw/`.
+
+### Итог v4 (до пересчёта chemicals)
+Metals: 16 подклассов целиком (B21*, B22D, B22F, C21B/C/D, C22B/C/F, C25C) + 58 групп + 40 тем; Polymers: весь C08 +
+70 групп + 28 тем; Specialty chemicals: 187 групп + 12 тем — **нестабильно** (одинаковая оценка в 3 прогонах 38%);
+Coatings: C09D + 62 группы + 8 тем; Life cycle: 18 групп (C22B7, C22B3, C22B59, B29B17, C08J11, B09B3, Y02W30…) + 7 тем;
+AI/ML: G16C10/20/60 + 2 темы. Технологии пересекаются (C09D-группы в Polymers и т. п.) — в разбивке по технологиям
+помечать.
+
+### Где остановились
+1. ~~Пересчёт прогона 3 по chemicals на облегчённых файлах~~ — **сделано** (2026-11-29): все три прогона на облегчённых
+   файлах; chemicals теперь 164 группы + 12 тем, одинаковая оценка в 3 прогонах 53% (было 38%), согласие «≥2 / <2» 81%,
+   на грани (2 из 3) 62 пункта. Остальной текст пункта — для истории:
+   **Пересчёт прогона 3 по chemicals на облегчённых файлах** (прогоны 1 и 2 были на облегчённых, 3 — на полных).
+   Старый прогон отложен как `data/manual/tech_v4_b_fullinput_run3_part2.csv` (скрипт свода его не читает). Новый
+   должен лечь в `data/manual/tech_v4_b_run3_part2.csv` (подагент был запущен; если файла нет — запустить заново по
+   тому же промпту на `candidates_light/t3_cpc.txt, t3_oa.txt`), затем `python3 py/05v4c_consensus.py`. Если разброс
+   останется — показывать chemicals отдельно с оговоркой.
+   Входные файлы этапа B лежат во временной папке; пересоздать:
+   `python3 py/05v4a_inputs.py <папка> && python3 py/05v4b_stage_b_inputs.py <папка> --light`.
+2. **Статьи OpenAlex по v1_levels, v3_1s, v4**: добавить эти версии в `R/profile.R` (`load_profile`; отдельный список
+   версий данных, не трогая `PROFILE_VERSIONS` сайта, иначе `08_render_site.R` будет рендерить их без патентов) и
+   прогнать `R/06a_openalex_works.R` (в облаке работает; `data/raw/openalex_topics.json` скачивается из API topics).
+   В v4 у NEO-SMART ~95 тем — укладывается в лимит OpenAlex 100 значений OR-фильтра.
+3. Патенты по v4 (06b, 06d, 07, 07b) — на Маке; подкласс целиком = код из 4 символов (06b это уже понимает), группа =
+   `C22B7` (без `/00`).
+4. Сравнение v1 / v3.1 / v4 по каждой технологии (пункты, статьи, патенты, LQ, точность по выборке), затем отчёт.
+
+### Решение: ядро + широкий (2026-11-28, Мак)
+Пользователь выбрал два уровня. В `data/processed/tech_profile_v4.csv` две новые колонки (пишет `py/05v4c_consensus.py`):
+- `tier`: **core** (все 3 прогона: целиком на этапе A или ≥2 в 3 из 3; 360 пунктов) / **broad** (2 из 3; 135). Широкий
+  профиль = все 495 строк. 28 тем целых подобластей в ядре по этапу A, но поштучно не оценены (есть сомнительные:
+  T11511 «Dyeing and Modifying Textile Fibers») — проверить.
+- `report_line`: main (ядро 246 / широкий 319), Specialty chemicals (114 / 167), C10M lubricants (0 / 9; все на 2 голосах).
+  Chemicals и C10M показывать отдельными строками (предложение Claude, пользователь выбрал вариант «ядро + широкий»).
+
+Проверка на патентах США 2021–25 (разовый скрипт, в репозитории нет; воспроизвёл старый v1: 402 и LQ 3,29). Патенты
+региона / США / LQ: широкий 1 632 / 60 640 / 2,23; ядро 1 432 / 52 680 / 2,26; main широкий с учётом только пересечений
+внутри main 1 384 / 45 682 / 2,51, main ядро 1 311 / 42 338 / 2,57; chemicals с C10M 341 (LQ 1,47), ядро 193 (1,18);
+C10M отдельно 52 / 357 / LQ ≈12. Это патенты без 3 слоёв 06b и без статей.
+
+**Путь к патентам изменился:** файлы лежат в `/Users/elenachechik/Desktop/india/data`, а по умолчанию скрипты ищут в
+`india/patent/data` — задавать `PATENT_DIR`. Черновик схемы v4: `reports/drafts/tech_profile_v4_diagram.py` → `.svg`.
+
+### Метрики v4 подключены (2026-11-28, Мак; часть текста выше уже устарела: ядро теперь 358)
+- `R/profile.R`: `DATA_VERSIONS` = версии сайта + `v1_levels`, `v3_1s`, `v4_core`, `v4_broad`; `PROFILE_VERSIONS` сайта не тронуты.
+  Посчитаны 06a, 06b, 06d, 07, 07b для четырёх новых версий (`data/processed/profile_<версия>/`); 06c и 06e не запускались.
+  Engines, которых нет в профиле (v4: все, кроме NEO-SMART), получают NA, не 0 (правки в 06a, 06b, 06d, 07). Прогон 06b и
+  07 для v1 после правок дал те же файлы байт в байт.
+- `data/manual/tech_v4_overrides.csv`: темы T11511 и T11595 (текстиль) переведены из ядра в широкий. «Specialty chemicals»
+  показываем как «Chemicals» (судья видел старое название, оценки те же). main: ядро 244 / широкий 319.
+- `R/07d_v4_lines.R` → `data/processed/profile_v4_lines.csv`: v4 по технологиям и строкам отчёта (патенты, LQ, статьи).
+- Точность (выборка статей и патентов) не проверялась; судья не запускался.
+- Схемы: `tech_profile_v4_diagram` (полная, без v1 и v3.1) и `tech_profile_v4_simple`.
+
+### Основная база NEO-SMART (2026-11-29, Мак)
+Логика перевёрнута: сначала связь с Engine (партнёр / исследователь партнёра), затем технология как ГЛАВНАЯ (основная тема
+статьи или первый код патента в ядре v4). `R/07e_core_base.R` → `data/processed/core_base/` (колонка `in_base`):
+- `papers.csv` 878, в базе **648** (≥1 ведущий исследователь: ≥5 таких статей с регионального партнёра); ≤2025, только
+  article / review / conference-paper / book-chapter; Argonne и RTI не входят (вне региона).
+- `researchers.csv` 110 (есть дубли OpenAlex: Timothy M. Smith, Yalin Dong; проверить глазами).
+- `patents.csv` 524, в базе **344**; 115 из них пришли через `data/manual/assignee_aliases.csv` (SWIMC, Lincoln Global,
+  Lubrizol Advanced Materials, NASA…). Метки `flag_tyres` 125, `flag_welding` 59, без обеих 160.
+- Люди заявки и команда: 0 статей с основной темой в ядре и 0 патентов → связи 1–2 пусты, остаются 3 и 4.
+- Первый код за все годы взят из `india/data/raw/g_cpc_current.tsv.zip` (он есть на диске).
+- Почему v4 давал тысячи: см. доли второстепенных тем (46% статей) и кодов, Argonne (55% статей).
+- Не сделано: ROR / OpenAlex компаний (их статей нет), точность не измерена, 8 повторов названий в статьях базы.
+- **Решение пользователя (2026-11-29):** шины и сварка остаются в основной базе с пометкой (`flag_tyres`, `flag_welding`); патенты
+  показывать в двух вариантах: 344 (все) и 160 (без шин и сварки).
+- **Сайт (2026-11-29):** страница Technology profile начинается с v4: схема `tech_profile_v4_steps.svg` и таблицы кодов ядра
+  (`core_base/codes_*.csv`, их пишет `reports/drafts/core_codes_tables.py`). В `main` этим отдельным коммитом ушли только
+  файлы страницы; остальная работа v4 в ветке `claude/eloquent-albattani-b1bjqy`. Рендерить с `LC_ALL=en_US.UTF-8`
+  (иначе меняется порядок Engines).

@@ -1,0 +1,181 @@
+engine_name,country,patents,share
+BRIDGES,US,31214,0.707
+BRIDGES,JP,2835,0.064
+BRIDGES,IN,2400,0.054
+BRIDGES,CA,1951,0.044
+BRIDGES,CN,1892,0.043
+BRIDGES,GB,1298,0.029
+BRIDGES,DE,1186,0.027
+BRIDGES,KR,848,0.019
+BRIDGES,IL,847,0.019
+BRIDGES,FR,557,0.013
+BRIDGES,AU,490,0.011
+BRIDGES,NL,470,0.011
+BRIDGES,IE,338,0.008
+BRIDGES,CH,321,0.007
+BRIDGES,SE,246,0.006
+Critical Materials Crossroads,US,4443,0.515
+Critical Materials Crossroads,JP,946,0.11
+Critical Materials Crossroads,CN,710,0.082
+Critical Materials Crossroads,DE,506,0.059
+Critical Materials Crossroads,KR,397,0.046
+Critical Materials Crossroads,CA,311,0.036
+Critical Materials Crossroads,GB,267,0.031
+Critical Materials Crossroads,FR,226,0.026
+Critical Materials Crossroads,IN,219,0.025
+Critical Materials Crossroads,SA,170,0.02
+Critical Materials Crossroads,IL,117,0.014
+Critical Materials Crossroads,NL,116,0.013
+Critical Materials Crossroads,AU,106,0.012
+Critical Materials Crossroads,TW,104,0.012
+Critical Materials Crossroads,CH,100,0.012
+Critical Mineral Accelerator,US,41695,0.622
+Critical Mineral Accelerator,JP,4423,0.066
+Critical Mineral Accelerator,CN,4047,0.06
+Critical Mineral Accelerator,IN,3757,0.056
+Critical Mineral Accelerator,DE,2752,0.041
+Critical Mineral Accelerator,CA,2442,0.036
+Critical Mineral Accelerator,GB,2261,0.034
+Critical Mineral Accelerator,KR,2233,0.033
+Critical Mineral Accelerator,IL,1887,0.028
+Critical Mineral Accelerator,FR,1367,0.02
+Critical Mineral Accelerator,CH,877,0.013
+Critical Mineral Accelerator,TW,815,0.012
+Critical Mineral Accelerator,AU,694,0.01
+Critical Mineral Accelerator,SA,643,0.01
+Critical Mineral Accelerator,IE,610,0.009
+FAST,US,13204,0.431
+FAST,TW,6879,0.225
+FAST,JP,3267,0.107
+FAST,CN,2082,0.068
+FAST,KR,1990,0.065
+FAST,DE,1018,0.033
+FAST,IN,831,0.027
+FAST,GB,629,0.021
+FAST,IL,619,0.02
+FAST,CA,581,0.019
+FAST,FR,572,0.019
+FAST,BE,236,0.008
+FAST,NL,214,0.007
+FAST,AT,195,0.006
+FAST,SG,174,0.006
+Grid Modernization,US,34268,0.577
+Grid Modernization,JP,5926,0.1
+Grid Modernization,CN,4031,0.068
+Grid Modernization,IN,3370,0.057
+Grid Modernization,DE,2447,0.041
+Grid Modernization,GB,2272,0.038
+Grid Modernization,IL,2236,0.038
+Grid Modernization,CA,2188,0.037
+Grid Modernization,KR,2033,0.034
+Grid Modernization,FR,1176,0.02
+Grid Modernization,TW,895,0.015
+Grid Modernization,SE,596,0.01
+Grid Modernization,CH,592,0.01
+Grid Modernization,IT,429,0.007
+Grid Modernization,AU,423,0.007
+IMPACT,US,74479,0.66
+IMPACT,JP,7170,0.064
+IMPACT,DE,5709,0.051
+IMPACT,CN,4824,0.043
+IMPACT,KR,3399,0.03
+IMPACT,GB,3383,0.03
+IMPACT,IL,3329,0.03
+IMPACT,CA,3116,0.028
+IMPACT,FR,2573,0.023
+IMPACT,CH,2272,0.02
+IMPACT,NL,1662,0.015
+IMPACT,IN,1341,0.012
+IMPACT,TW,1321,0.012
+IMPACT,AU,1276,0.011
+IMPACT,IE,1038,0.009
+NEO-SMART,US,4223,0.326
+NEO-SMART,JP,4042,0.312
+NEO-SMART,KR,1307,0.101
+NEO-SMART,CN,951,0.073
+NEO-SMART,DE,802,0.062
+NEO-SMART,FR,494,0.038
+NEO-SMART,GB,266,0.021
+NEO-SMART,CA,261,0.02
+NEO-SMART,NL,223,0.017
+NEO-SMART,CH,181,0.014
+NEO-SMART,TW,136,0.01
+NEO-SMART,BE,134,0.01
+NEO-SMART,IN,130,0.01
+NEO-SMART,AT,123,0.009
+NEO-SMART,SE,122,0.009
+Quantum Technologies,US,24058,0.556
+Quantum Technologies,CN,3715,0.086
+Quantum Technologies,JP,3521,0.081
+Quantum Technologies,DE,2531,0.058
+Quantum Technologies,GB,2099,0.048
+Quantum Technologies,CA,1897,0.044
+Quantum Technologies,IN,1780,0.041
+Quantum Technologies,KR,1331,0.031
+Quantum Technologies,IL,1205,0.028
+Quantum Technologies,FR,1146,0.026
+Quantum Technologies,CH,670,0.015
+Quantum Technologies,TW,572,0.013
+Quantum Technologies,NL,493,0.011
+Quantum Technologies,IT,432,0.01
+Quantum Technologies,IE,340,0.008
+RETI,US,11638,0.331
+RETI,JP,7943,0.226
+RETI,KR,5820,0.166
+RETI,CN,3931,0.112
+RETI,DE,2224,0.063
+RETI,FR,708,0.02
+RETI,GB,690,0.02
+RETI,CA,662,0.019
+RETI,TW,462,0.013
+RETI,IN,412,0.012
+RETI,SA,412,0.012
+RETI,IL,269,0.008
+RETI,SE,237,0.007
+RETI,DK,231,0.007
+RETI,AT,187,0.005
+RuralSTAMINA Biomanufacturing,US,15297,0.606
+RuralSTAMINA Biomanufacturing,JP,2093,0.083
+RuralSTAMINA Biomanufacturing,CN,1865,0.074
+RuralSTAMINA Biomanufacturing,DE,1455,0.058
+RuralSTAMINA Biomanufacturing,KR,927,0.037
+RuralSTAMINA Biomanufacturing,GB,885,0.035
+RuralSTAMINA Biomanufacturing,CA,790,0.031
+RuralSTAMINA Biomanufacturing,FR,634,0.025
+RuralSTAMINA Biomanufacturing,NL,480,0.019
+RuralSTAMINA Biomanufacturing,IL,381,0.015
+RuralSTAMINA Biomanufacturing,CH,375,0.015
+RuralSTAMINA Biomanufacturing,DK,355,0.014
+RuralSTAMINA Biomanufacturing,IN,350,0.014
+RuralSTAMINA Biomanufacturing,AU,272,0.011
+RuralSTAMINA Biomanufacturing,BE,247,0.01
+STELLAR,US,18239,0.405
+STELLAR,JP,8864,0.197
+STELLAR,CN,4378,0.097
+STELLAR,TW,3312,0.074
+STELLAR,KR,3157,0.07
+STELLAR,DE,2562,0.057
+STELLAR,GB,1153,0.026
+STELLAR,CA,1029,0.023
+STELLAR,IL,1011,0.022
+STELLAR,FR,793,0.018
+STELLAR,CH,496,0.011
+STELLAR,NL,453,0.01
+STELLAR,BE,451,0.01
+STELLAR,FI,292,0.006
+STELLAR,IN,287,0.006
+Seafood,US,34124,0.672
+Seafood,JP,4106,0.081
+Seafood,IN,2631,0.052
+Seafood,CN,2387,0.047
+Seafood,CA,1857,0.037
+Seafood,KR,1688,0.033
+Seafood,GB,1557,0.031
+Seafood,DE,1395,0.027
+Seafood,IL,1031,0.02
+Seafood,FR,680,0.013
+Seafood,AU,562,0.011
+Seafood,CH,417,0.008
+Seafood,IE,378,0.007
+Seafood,NL,328,0.006
+Seafood,SE,280,0.006

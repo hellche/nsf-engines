@@ -1,0 +1,181 @@
+engine_name,country,country_name,works,share
+BRIDGES,ID,Indonesia,94470,0.256
+BRIDGES,CN,China,49970,0.135
+BRIDGES,IN,India,44461,0.121
+BRIDGES,US,United States,18464,0.05
+BRIDGES,BR,Brazil,9150,0.025
+BRIDGES,MY,Malaysia,6473,0.018
+BRIDGES,DE,Germany,6230,0.017
+BRIDGES,RU,Russia,6209,0.017
+BRIDGES,IT,Italy,6199,0.017
+BRIDGES,GB,United Kingdom,5621,0.015
+BRIDGES,FR,France,5593,0.015
+BRIDGES,TR,Turkey,5561,0.015
+BRIDGES,JP,Japan,5539,0.015
+BRIDGES,ES,Spain,5391,0.015
+BRIDGES,KR,South Korea,5344,0.014
+Critical Materials Crossroads,CN,China,125273,0.376
+Critical Materials Crossroads,US,United States,26797,0.08
+Critical Materials Crossroads,IN,India,15553,0.047
+Critical Materials Crossroads,KR,South Korea,13803,0.041
+Critical Materials Crossroads,DE,Germany,12862,0.039
+Critical Materials Crossroads,JP,Japan,9726,0.029
+Critical Materials Crossroads,GB,United Kingdom,9106,0.027
+Critical Materials Crossroads,RU,Russia,8737,0.026
+Critical Materials Crossroads,FR,France,7478,0.022
+Critical Materials Crossroads,AU,Australia,6436,0.019
+Critical Materials Crossroads,CA,Canada,5552,0.017
+Critical Materials Crossroads,ID,Indonesia,5203,0.016
+Critical Materials Crossroads,IT,Italy,4181,0.013
+Critical Materials Crossroads,ES,Spain,3990,0.012
+Critical Materials Crossroads,TR,Turkey,3692,0.011
+Critical Mineral Accelerator,CN,China,46769,0.276
+Critical Mineral Accelerator,US,United States,13938,0.082
+Critical Mineral Accelerator,RU,Russia,10764,0.063
+Critical Mineral Accelerator,AU,Australia,5609,0.033
+Critical Mineral Accelerator,IN,India,5448,0.032
+Critical Mineral Accelerator,CA,Canada,5437,0.032
+Critical Mineral Accelerator,DE,Germany,5410,0.032
+Critical Mineral Accelerator,GB,United Kingdom,4623,0.027
+Critical Mineral Accelerator,FR,France,4095,0.024
+Critical Mineral Accelerator,ID,Indonesia,4036,0.024
+Critical Mineral Accelerator,BR,Brazil,3815,0.022
+Critical Mineral Accelerator,JP,Japan,2704,0.016
+Critical Mineral Accelerator,KR,South Korea,2633,0.016
+Critical Mineral Accelerator,IR,Iran,2579,0.015
+Critical Mineral Accelerator,IT,Italy,2477,0.015
+FAST,CN,China,55984,0.309
+FAST,IN,India,20673,0.114
+FAST,US,United States,16082,0.089
+FAST,KR,South Korea,8081,0.045
+FAST,DE,Germany,5886,0.032
+FAST,FR,France,4499,0.025
+FAST,GB,United Kingdom,4093,0.023
+FAST,IT,Italy,3759,0.021
+FAST,TW,Taiwan,3720,0.021
+FAST,JP,Japan,3672,0.02
+FAST,CA,Canada,3095,0.017
+FAST,BR,Brazil,3055,0.017
+FAST,ID,Indonesia,2610,0.014
+FAST,RU,Russia,2546,0.014
+FAST,IR,Iran,2460,0.014
+Grid Modernization,CN,China,95005,0.257
+Grid Modernization,IN,India,53158,0.144
+Grid Modernization,US,United States,29651,0.08
+Grid Modernization,GB,United Kingdom,9631,0.026
+Grid Modernization,SA,Saudi Arabia,8000,0.022
+Grid Modernization,ID,Indonesia,7765,0.021
+Grid Modernization,DE,Germany,6776,0.018
+Grid Modernization,CA,Canada,6706,0.018
+Grid Modernization,KR,South Korea,6562,0.018
+Grid Modernization,BR,Brazil,6541,0.018
+Grid Modernization,IR,Iran,6491,0.018
+Grid Modernization,AU,Australia,6184,0.017
+Grid Modernization,IT,Italy,5833,0.016
+Grid Modernization,ES,Spain,5544,0.015
+Grid Modernization,FR,France,5410,0.015
+IMPACT,US,United States,102852,0.158
+IMPACT,IN,India,71858,0.11
+IMPACT,CN,China,64858,0.1
+IMPACT,GB,United Kingdom,31580,0.049
+IMPACT,DE,Germany,22856,0.035
+IMPACT,ID,Indonesia,21235,0.033
+IMPACT,IT,Italy,17738,0.027
+IMPACT,JP,Japan,16797,0.026
+IMPACT,TR,Turkey,15411,0.024
+IMPACT,CA,Canada,15410,0.024
+IMPACT,FR,France,13947,0.021
+IMPACT,ES,Spain,13179,0.02
+IMPACT,BR,Brazil,12625,0.019
+IMPACT,KR,South Korea,12485,0.019
+IMPACT,AU,Australia,11811,0.018
+NEO-SMART,CN,China,85931,0.256
+NEO-SMART,US,United States,31575,0.094
+NEO-SMART,IN,India,23904,0.071
+NEO-SMART,RU,Russia,14333,0.043
+NEO-SMART,DE,Germany,12587,0.037
+NEO-SMART,JP,Japan,11430,0.034
+NEO-SMART,GB,United Kingdom,8944,0.027
+NEO-SMART,KR,South Korea,8178,0.024
+NEO-SMART,FR,France,7385,0.022
+NEO-SMART,TR,Turkey,6953,0.021
+NEO-SMART,SA,Saudi Arabia,5697,0.017
+NEO-SMART,BR,Brazil,5534,0.016
+NEO-SMART,IR,Iran,5511,0.016
+NEO-SMART,PL,Poland,5210,0.016
+NEO-SMART,CA,Canada,5076,0.015
+Quantum Technologies,US,United States,30877,0.166
+Quantum Technologies,CN,China,29741,0.16
+Quantum Technologies,DE,Germany,13205,0.071
+Quantum Technologies,IN,India,11674,0.063
+Quantum Technologies,GB,United Kingdom,9067,0.049
+Quantum Technologies,JP,Japan,7944,0.043
+Quantum Technologies,FR,France,7131,0.038
+Quantum Technologies,IT,Italy,6548,0.035
+Quantum Technologies,CA,Canada,5302,0.028
+Quantum Technologies,ES,Spain,4884,0.026
+Quantum Technologies,RU,Russia,3733,0.02
+Quantum Technologies,AU,Australia,3331,0.018
+Quantum Technologies,KR,South Korea,3262,0.018
+Quantum Technologies,CH,Switzerland,3142,0.017
+Quantum Technologies,BR,Brazil,2667,0.014
+RETI,CN,China,190458,0.335
+RETI,US,United States,44949,0.079
+RETI,IN,India,42253,0.074
+RETI,DE,Germany,19127,0.034
+RETI,KR,South Korea,18340,0.032
+RETI,GB,United Kingdom,16773,0.029
+RETI,JP,Japan,11740,0.021
+RETI,AU,Australia,11631,0.02
+RETI,FR,France,10478,0.018
+RETI,IT,Italy,10181,0.018
+RETI,CA,Canada,9593,0.017
+RETI,SA,Saudi Arabia,9505,0.017
+RETI,ES,Spain,9296,0.016
+RETI,IR,Iran,9180,0.016
+RETI,RU,Russia,7240,0.013
+RuralSTAMINA Biomanufacturing,CN,China,76394,0.233
+RuralSTAMINA Biomanufacturing,US,United States,29023,0.089
+RuralSTAMINA Biomanufacturing,IN,India,24189,0.074
+RuralSTAMINA Biomanufacturing,BR,Brazil,12700,0.039
+RuralSTAMINA Biomanufacturing,DE,Germany,12289,0.038
+RuralSTAMINA Biomanufacturing,ID,Indonesia,10618,0.032
+RuralSTAMINA Biomanufacturing,GB,United Kingdom,9039,0.028
+RuralSTAMINA Biomanufacturing,JP,Japan,8970,0.027
+RuralSTAMINA Biomanufacturing,FR,France,8123,0.025
+RuralSTAMINA Biomanufacturing,ES,Spain,7678,0.023
+RuralSTAMINA Biomanufacturing,IT,Italy,6999,0.021
+RuralSTAMINA Biomanufacturing,KR,South Korea,6891,0.021
+RuralSTAMINA Biomanufacturing,RU,Russia,5530,0.017
+RuralSTAMINA Biomanufacturing,CA,Canada,4953,0.015
+RuralSTAMINA Biomanufacturing,MY,Malaysia,4336,0.013
+STELLAR,CN,China,36662,0.388
+STELLAR,US,United States,8187,0.087
+STELLAR,DE,Germany,4540,0.048
+STELLAR,RU,Russia,4211,0.045
+STELLAR,JP,Japan,3885,0.041
+STELLAR,IN,India,3703,0.039
+STELLAR,FR,France,3696,0.039
+STELLAR,GB,United Kingdom,2340,0.025
+STELLAR,KR,South Korea,2134,0.023
+STELLAR,IT,Italy,1730,0.018
+STELLAR,PL,Poland,1560,0.017
+STELLAR,ES,Spain,1474,0.016
+STELLAR,TW,Taiwan,1162,0.012
+STELLAR,CA,Canada,973,0.01
+STELLAR,CZ,Czechia,898,0.01
+Seafood,CN,China,62292,0.237
+Seafood,US,United States,18196,0.069
+Seafood,IN,India,17718,0.067
+Seafood,ID,Indonesia,16921,0.064
+Seafood,GB,United Kingdom,7574,0.029
+Seafood,BR,Brazil,7194,0.027
+Seafood,IT,Italy,7149,0.027
+Seafood,FR,France,6929,0.026
+Seafood,DE,Germany,6048,0.023
+Seafood,KR,South Korea,5965,0.023
+Seafood,RU,Russia,5938,0.023
+Seafood,ES,Spain,5902,0.022
+Seafood,JP,Japan,5877,0.022
+Seafood,CA,Canada,4383,0.017
+Seafood,AU,Australia,4295,0.016

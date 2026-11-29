@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 1428" width="920" height="1428">
+<title>Technology profile v4, NEO-SMART (draft)</title>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<style>
+text { font-family: Helvetica, Arial, "DejaVu Sans", sans-serif; }
+.box { fill: #fff; stroke: #222; stroke-width: 1.5; }
+.v4 { fill: #8fa8e0; stroke: #2f4b8f; stroke-width: 2; }
+.v4t { fill: #8fa8e0; stroke: #2f4b8f; stroke-width: 1.2; }
+.pr { fill: #fff; stroke: #999; stroke-width: 1.5; stroke-dasharray: 6 4; }
+.unst { fill: #fff; stroke: #222; stroke-width: 1.5; stroke-dasharray: 6 4; }
+.chosen { fill: #fff; stroke: #111; stroke-width: 3; }
+.out1 { fill: #fff; stroke: #222; stroke-width: 2.5; }
+.q { fill: #fff; stroke: #222; stroke-width: 1.2; }
+.qs { font-size: 12.5px; fill: #222; text-anchor: middle; }
+.qb { font-size: 12.5px; font-weight: 700; fill: #111; text-anchor: middle; }
+.qss { font-size: 11.5px; fill: #555; text-anchor: middle; }
+.sm { font-size: 12.5px; fill: #555; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.sl { font-size: 12px; fill: #555; }
+.th { font-size: 16px; font-weight: 700; fill: #111; text-anchor: middle; }
+.t { font-size: 15px; font-weight: 700; fill: #111; text-anchor: middle; }
+.s { font-size: 12.5px; fill: #555; text-anchor: middle; }
+.bt { font-size: 15px; font-weight: 700; fill: #222; }
+.tag { font-size: 12.5px; font-weight: 700; fill: #111; text-anchor: end; }
+.ln { fill: none; stroke: #222; stroke-width: 1.5; }
+</style></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect class="v4" x="40" y="20" width="840" height="46"/>
+<text class="th" x="460.0" y="49">v4: LLM top-down, no limit per technology (NEO-SMART only)</text>
+<path class="ln" d="M460.0,66 V95" marker-end="url(#a)"/>
+<rect class="box" x="40" y="96" width="840" height="60"/>
+<text class="t" x="460.0" y="120">1 NSF award: NEO-SMART</text>
+<text class="s" x="460.0" y="140">title + abstract (NSF website)</text>
+<path class="ln" d="M460.0,156 V185" marker-end="url(#a)"/>
+<rect class="box" x="40" y="186" width="840" height="104"/>
+<text class="bt" x="58" y="214">6 technologies of the grant</text>
+<rect class="q" x="66" y="232" width="118" height="40"/>
+<text class="qs" x="125.0" y="256.0">Metals</text>
+<rect class="q" x="200" y="232" width="118" height="40"/>
+<text class="qs" x="259.0" y="256.0">Polymers</text>
+<rect class="q" x="334" y="232" width="118" height="40"/>
+<text class="qs" x="393.0" y="256.0">Chemicals</text>
+<rect class="q" x="468" y="232" width="118" height="40"/>
+<text class="qs" x="527.0" y="256.0">Coatings</text>
+<rect class="q" x="602" y="232" width="118" height="40"/>
+<text class="qs" x="661.0" y="256.0">Life cycle</text>
+<rect class="q" x="736" y="232" width="118" height="40"/>
+<text class="qs" x="795.0" y="256.0">AI/ML</text>
+<rect class="box" x="520.0" y="320" width="250" height="76"/>
+<text class="t" x="645.0" y="344">Coarse categories</text>
+<text class="s" x="645.0" y="364">652 CPC subclasses</text>
+<text class="s" x="645.0" y="381">250 OpenAlex subfields</text>
+<path class="ln" d="M275.0,290 V418 H460.0"/>
+<path class="ln" d="M645.0,396 V418 H460.0"/>
+<path class="ln" d="M460.0,418 V439" marker-end="url(#a)"/>
+<rect class="v4" x="230.0" y="440" width="460" height="92"/>
+<text class="t" x="460.0" y="464">LLM prompt: mark coarse categories</text>
+<rect class="q" x="297.0" y="480" width="140" height="34"/>
+<text class="qs" x="367.0" y="501.0">Technology</text>
+<rect class="q" x="483.0" y="480" width="140" height="34"/>
+<text class="qs" x="553.0" y="501.0">Whole / part / no</text>
+<path class="ln" d="M437.0,497 H482.0" marker-end="url(#a)"/>
+<text class="tag" x="676.0" y="502">× 3</text>
+<path class="ln" d="M460.0,532 V560"/>
+<path class="ln" d="M165.0,560 H755.0"/>
+<path class="ln" d="M165.0,560 V587" marker-end="url(#a)"/>
+<path class="ln" d="M460.0,560 V587" marker-end="url(#a)"/>
+<path class="ln" d="M755.0,560 V587" marker-end="url(#a)"/>
+<rect class="box" x="40" y="588" width="250" height="76"/>
+<text class="t" x="165.0" y="612">Whole</text>
+<text class="s" x="165.0" y="632">3 of 3 runs</text>
+<text class="s" x="165.0" y="649">23 CPC subclasses + 2 subfields</text>
+<rect class="chosen" x="335.0" y="588" width="250" height="76"/>
+<text class="t" x="460.0" y="612">Part</text>
+<text class="s" x="460.0" y="632">≥ 2 of 3 runs, not all whole</text>
+<text class="s" x="460.0" y="649">89 CPC subclasses + 36 subfields</text>
+<rect class="pr" x="630" y="588" width="250" height="76"/>
+<text class="t" x="755.0" y="612">No</text>
+<text class="s" x="755.0" y="632">marked by 0 or 1 run</text>
+<text class="s" x="755.0" y="649">dropped</text>
+<path class="ln" d="M460.0,664 V693" marker-end="url(#a)"/>
+<rect class="box" x="295.0" y="694" width="330" height="132"/>
+<text class="t" x="460.0" y="720">2,324 candidates</text>
+<rect class="q" x="400.0" y="736" width="120" height="74"/>
+<rect class="q" x="412.0" y="747" width="12" height="12"/>
+<rect class="q" x="433.0" y="747" width="12" height="12"/>
+<circle class="q" cx="460.0" cy="753" r="6"/>
+<circle class="q" cx="481.0" cy="753" r="6"/>
+<circle class="q" cx="502.0" cy="753" r="6"/>
+<rect class="q" x="412.0" y="767" width="12" height="12"/>
+<rect class="q" x="433.0" y="767" width="12" height="12"/>
+<circle class="q" cx="460.0" cy="773" r="6"/>
+<circle class="q" cx="481.0" cy="773" r="6"/>
+<circle class="q" cx="502.0" cy="773" r="6"/>
+<rect class="q" x="412.0" y="787" width="12" height="12"/>
+<rect class="q" x="433.0" y="787" width="12" height="12"/>
+<circle class="q" cx="460.0" cy="793" r="6"/>
+<circle class="q" cx="481.0" cy="793" r="6"/>
+<circle class="q" cx="502.0" cy="793" r="6"/>
+<text class="qss" x="348.0" y="770">topics</text>
+<text class="qss" x="572.0" y="770">CPC groups</text>
+<path class="ln" d="M460.0,826 V855" marker-end="url(#a)"/>
+<rect class="v4" x="230.0" y="856" width="460" height="92"/>
+<text class="t" x="460.0" y="880">LLM judge: score the candidates</text>
+<rect class="q" x="297.0" y="896" width="140" height="34"/>
+<text class="qs" x="367.0" y="917.0">Candidate</text>
+<rect class="q" x="483.0" y="896" width="140" height="34"/>
+<text class="qs" x="553.0" y="917.0">Score 0–3</text>
+<path class="ln" d="M437.0,913 H482.0" marker-end="url(#a)"/>
+<text class="tag" x="676.0" y="918">× 3</text>
+<path class="ln" d="M460.0,948 V977" marker-end="url(#a)"/>
+<rect class="box" x="295.0" y="978" width="330" height="60"/>
+<text class="t" x="460.0" y="1002">444 kept</text>
+<text class="s" x="460.0" y="1022">score ≥ 2 in ≥ 2 of 3 runs</text>
+<path class="ln" d="M165.0,664 V1073" marker-end="url(#a)"/>
+<path class="ln" d="M460.0,1038 V1073" marker-end="url(#a)"/>
+<rect class="out1" x="40" y="1074" width="840" height="312"/>
+<text class="t" x="460.0" y="1102">Profile v4</text>
+<text class="sl" x="66" y="1132">items per technology: core = kept by all 3 runs, broad = core + kept by 2 of 3 runs + 2 moved by hand</text>
+<rect class="q" x="66" y="1146" width="118" height="106"/>
+<text class="qb" x="125.0" y="1168">Metals</text>
+<rect class="v4t" x="80" y="1180" width="90" height="28"/>
+<text class="qs" x="125.0" y="1198">core 89</text>
+<text class="qs" x="125.0" y="1232">broad 114</text>
+<rect class="q" x="200" y="1146" width="118" height="106"/>
+<text class="qb" x="259.0" y="1168">Polymers</text>
+<rect class="v4t" x="214" y="1180" width="90" height="28"/>
+<text class="qs" x="259.0" y="1198">core 69</text>
+<text class="qs" x="259.0" y="1232">broad 104</text>
+<rect class="unst" x="334" y="1146" width="118" height="106"/>
+<text class="qb" x="393.0" y="1168">Chemicals</text>
+<rect class="v4t" x="348" y="1180" width="90" height="28"/>
+<text class="qs" x="393.0" y="1198">core 114</text>
+<text class="qs" x="393.0" y="1232">broad 176</text>
+<rect class="q" x="468" y="1146" width="118" height="106"/>
+<text class="qb" x="527.0" y="1168">Coatings</text>
+<rect class="v4t" x="482" y="1180" width="90" height="28"/>
+<text class="qs" x="527.0" y="1198">core 63</text>
+<text class="qs" x="527.0" y="1232">broad 71</text>
+<rect class="q" x="602" y="1146" width="118" height="106"/>
+<text class="qb" x="661.0" y="1168">Life cycle</text>
+<rect class="v4t" x="616" y="1180" width="90" height="28"/>
+<text class="qs" x="661.0" y="1198">core 18</text>
+<text class="qs" x="661.0" y="1232">broad 25</text>
+<rect class="q" x="736" y="1146" width="118" height="106"/>
+<text class="qb" x="795.0" y="1168">AI/ML</text>
+<rect class="v4t" x="750" y="1180" width="90" height="28"/>
+<text class="qs" x="795.0" y="1198">core 5</text>
+<text class="qs" x="795.0" y="1232">broad 5</text>
+<text class="sl" x="66" y="1284">reported on separate lines</text>
+<rect class="chosen" x="66.0" y="1296" width="252.0" height="62"/>
+<text class="t" x="192.0" y="1320">Main</text>
+<text class="s" x="192.0" y="1342">core 244, broad 319</text>
+<rect class="unst" x="334.0" y="1296" width="252.0" height="62"/>
+<text class="t" x="460.0" y="1320">Chemicals</text>
+<text class="s" x="460.0" y="1342">core 114, broad 167</text>
+<rect class="unst" x="602.0" y="1296" width="252.0" height="62"/>
+<text class="t" x="728.0" y="1320">C10M lubricants</text>
+<text class="s" x="728.0" y="1342">core 0, broad 9</text>
+<text class="s" x="460.0" y="1408">all items: core 358, broad 495; a technology may share items with another; dashed = apart from the main line</text>
+</svg>

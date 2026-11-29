@@ -122,7 +122,7 @@ works_inst <- producers |>
   group_by(engine_name) |>
   summarise(insts = paste(unique(oa_institution), collapse = "|"), .groups = "drop") |>
   left_join(window, by = "engine_name") |>
-  left_join(topics_by_engine, by = "engine_name") |>
+  inner_join(topics_by_engine, by = "engine_name") |>      # only Engines the profile covers
   pmap_dfr(function(engine_name, insts, window_from, topic_ids, subfield_ids) {
     key <- paste0("inst_", str_replace_all(str_to_lower(engine_name), "[^a-z]+", "-"),
                   if (version == "v1") "" else paste0("__", version))
