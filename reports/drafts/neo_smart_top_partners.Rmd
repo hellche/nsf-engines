@@ -42,7 +42,9 @@ plot_bars <- function(d, title) {
 # The same bars with the technology mix of each partner on the left (each bar = 100%).
 # A work of two technologies counts as a half in each.
 tech <- c("Metals", "Polymers", "Chemicals", "Coatings", "Life cycle", "AI/ML")
-tech_cols <- setNames(c("#deebf7", "#b3d1ea", "#7fb3dc", "#3f8fc9", "#0a5fa5", "#062f5b"), tech)
+# IBM colour-blind safe palette + light grey for AI/ML. The order keeps apart the colours that are close for colour-blind
+# readers where technologies touch (OKLab distance >= 8; magenta and orange, 5, rarely touch)
+tech_cols <- setNames(c("#ffb000", "#785ef0", "#fe6100", "#648fff", "#dc267f", "#e3e3e3"), tech)
 plot_bars_tech <- function(d, title, n_lab, n = 10) {
   bars <- top_n_other(d, n)
   mix <- d |>
