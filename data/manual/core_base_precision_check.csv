@@ -1,0 +1,61 @@
+kind,id,title,technology,about_the_grant_technologies,assigned_technology_right,note,flag_tyres,flag_welding
+paper,W4400207590,Improving performance of TPU by controlled crosslinking of soft segments,Polymers,yes,yes,,,
+paper,W4403441924,Mechanical property improvements of LPBF-AlSi10Mg via forging to modify microstructure and defect characteristics,Metals,yes,yes,,,
+paper,W4385552646,"Thermal, mechanical, and morphological studies of a depolymerizable graft copolymer thermoplastic",Polymers,yes,yes,,,
+paper,W4403339987,Supramolecular purification of aromatic polyester monomers from chemical depolymerization,Polymers,yes,yes,,,
+paper,W4226199576,RHEOMETRY EXPERIMENTAL METHODS,Polymers,borderline,yes,"general rheometry methods, no abstract",,
+paper,W4220722181,Macromolecular Engineering and Additive Manufacturing of Polyisobutylene‐Based Thermoplastic Elastomers. II. The Poly(styrene‐b‐isobutylene‐b‐styrene)/Poly(phenylene oxide) System,Polymers,yes,yes,,,
+paper,W3216395737,Highly thermally stable copolymers of epoxy and trifunctional polybenzoxazine,Polymers,yes,yes,,,
+paper,W4366316617,Life-Cycle Assessment based Energy Consumption Analysis for Cold Food Storage Facilities,Materials life cycle and recovery,no,,"cold food storage energy, not materials",,
+paper,W4412799974,The Use of DSC and Independent Oxygen Analyses to Correlate the β Transus Temperature in CP-Ti Grade 2 Materials Processed via Different Techniques,Metals,yes,yes,,,
+paper,W4401942346,Expanding the Capability of a Legacy Combustion Flametube to Test High Temperature Engine Materials in Relevant Environments,Coatings,yes,yes,,,
+paper,W3211777808,Design principles for creating synthetic underwater adhesives,Polymers,yes,yes,,,
+paper,W4414291038,Thermoresponsive and Flow Behavior of Hyperbranched Polymers From ATRP Inimer,Polymers,yes,yes,,,
+paper,W3201113422,A negative piezo-conductive effect from doped semiconducting polymer thin films,Polymers,yes,yes,,,
+paper,W4366493176,Multi-variate Process Models for Predicting Site-Specific Microstructure and Properties of Inconel 706 Forgings,AI/ML for materials design,yes,yes,,,
+paper,W4411015076,Choline Chloride-Based Water-in-Salt Electrolyte for Efficient Iron Electrodeposition,Metals; Coatings,yes,yes,,,
+paper,W7115020421,Machine learning-driven empirical modeling and optimization in rotary tool micro-ultrasonic machining,Metals,borderline,yes,"micro-ultrasonic machining, material unknown, no abstract",,
+paper,W4297535394,"Microstructural and Mechanical Properties of Multi-Layered Materials Composed of Ti-6al-4v, Vanadium, and 17-4ph Stainless Steel Produced by Directed Energy Deposition",Metals,yes,yes,,,
+paper,W4401748570,Effect of dynamic bond concentration on the mechanical properties of vitrimers,Polymers,yes,yes,,,
+paper,W4322505979,Resolving stress state at crack tip to elucidate nature of elastomeric fracture,Materials life cycle and recovery,yes,no,"relevant, but to Polymers (elastomer fracture), not Life cycle",,
+paper,W4404505703,Decisive Role of the Specific Nanosized Secondary Crystals on the Phase Transition of Poly(vinylidene fluoride) Induced by Melt Memory,Polymers,yes,yes,,,
+paper,W4408125171,Development of Processing Maps for Hot Forging of Cast NiTiHf High-Temperature Shape Memory Alloy,Metals,yes,yes,,,
+paper,W4402440576,Predicting actuation strain in quaternary shape memory alloy NiTiHfX using machine learning,Metals,yes,yes,,,
+paper,W4395011217,"The Influences of O2 Availability on the Microbial Activities and Fe Transformations in the Iron Formation Caves of the Southern Espinhaço Range, Brazil",Metals,no,,"microbes and cave formation, not metals",,
+paper,W4394582639,Progress in the development of acrylic resin-based powder coatings – an overview,Polymers,yes,yes,,,
+paper,W4382051627,Energy landscape in NiCoCr-based middle-entropy alloys,Metals,yes,yes,,,
+paper,W4213269192,Soft Alloys Constructed with Distinct Mesoatoms via Self‐Sorting Assembly of Giant Shape Amphiphiles,Polymers,yes,yes,,,
+paper,W4416126012,Future Perspectives of Polymer Sustainability,Polymers,yes,yes,,,
+paper,W4412525930,Conformation of Ionomers in Uniaxial Elongation Deformation,Polymers,yes,yes,,,
+paper,W4392302986,Atomization of the Fe-rich MnNiCoCr high-entropy alloy for spherical powder production,Metals,yes,yes,,,
+paper,W4213271097,Grain growth and fatigue behaviors of GH4169 superalloy subjected to excessive ultrasonic surface rolling process,Metals,yes,yes,,,
+patent,11267066,Weld signature analysis for weld quality determination,Metals,no,,"weld quality signal analysis, welding equipment",FALSE,TRUE
+patent,11453077,Method and system of using a consumable and a heat source with a weld puddle,Metals,borderline,yes,welding process control,FALSE,TRUE
+patent,12240979,Reinforced rubber composition,Polymers,yes,yes,,FALSE,FALSE
+patent,12479935,"Polymerization processes for the production of cis-1,4-polydienes",Polymers,yes,yes,,TRUE,FALSE
+patent,11827769,Reinforcement of elastomers by reactive ionic surfactant,Polymers,yes,yes,,FALSE,FALSE
+patent,11312884,Two stage methods for processing adhesives and related compositions,Polymers,yes,yes,,FALSE,FALSE
+patent,11821077,Sputtering target,Coatings,yes,yes,,FALSE,FALSE
+patent,12351717,Tread rubber composition with majority renewable content,Polymers,yes,yes,,TRUE,FALSE
+patent,11697237,Dual compound extruder apparatus with rotatable head,Polymers,borderline,yes,rubber extruder apparatus,TRUE,FALSE
+patent,11731208,Systems and methods providing dynamic bead spacing and weave fill in additive manufacturing,Metals,borderline,yes,control software for metal additive manufacturing,FALSE,TRUE
+patent,11339463,Phase transformation strengthened Ni-based disk superalloy,Metals,yes,yes,,FALSE,FALSE
+patent,11639409,"Terminal-functionalized polymer, rubber composition containing same and related processes",Polymers,yes,yes,,TRUE,FALSE
+patent,11007594,Systems and methods providing location feedback for additive manufacturing,Metals,borderline,yes,control software for metal additive manufacturing,FALSE,TRUE
+patent,11787969,"Non-skid, textured protective coating compositions for vehicle surfaces",Coatings,yes,yes,,FALSE,FALSE
+patent,11028208,"Terminal-functionalized polymer, rubber composition containing same and related processes",Polymers,yes,yes,,TRUE,FALSE
+patent,12410263,"Modified high-Cis polybutadiene polymer, related methods and rubber compositions",Polymers,yes,yes,,TRUE,FALSE
+patent,11441018,Pneumatic tire having tread with three elastomers,Polymers,yes,yes,,TRUE,FALSE
+patent,12054630,Modified cardanol as the reactive diluents for alkyd coating,Coatings,yes,yes,,FALSE,FALSE
+patent,11931832,Welding system with wire electrode contact detection,Metals,no,,welding power supply and wire feeder control,FALSE,TRUE
+patent,12103028,Application apparatus for a coatings material,Coatings,borderline,yes,roller for applying coatings,FALSE,FALSE
+patent,11530326,Aqueous coating compositions for abatement of airborne pollutants,Coatings,yes,yes,,FALSE,FALSE
+patent,12391837,Composite particles for water-based coating compositions,Coatings,yes,yes,,FALSE,FALSE
+patent,11220616,Barrier films,Polymers,yes,yes,,FALSE,FALSE
+patent,11224930,Weld sequencer part and statistical limits analyzer,Metals,no,,weld sequencer software,FALSE,TRUE
+patent,10961372,"Rubber composition containing dual polybutadiene elastomers with balanced filler reinforcement network, preparation and tire with component",Polymers,yes,yes,,TRUE,FALSE
+patent,12011868,High elastomeric modulus and strength polymer constructs and methods of forming,Polymers,yes,yes,,FALSE,FALSE
+patent,12091494,Flexible coating composition,Polymers,yes,yes,,FALSE,FALSE
+patent,11738410,Brazed electrode for plasma cutting torch,Metals,borderline,yes,"plasma cutting electrode, brazed silver-copper",FALSE,TRUE
+patent,12410274,Anionic dispersion polymerization process to make random copolymer rubber,Polymers,yes,yes,,TRUE,FALSE
+patent,11230132,Composition comprising directly written metal features and method of formation,Polymers,yes,no,"relevant, but to Metals (direct writing of metal), not Polymers",FALSE,FALSE

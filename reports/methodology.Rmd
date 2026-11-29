@@ -75,6 +75,8 @@ document.getElementById("v4-kind").addEventListener("change", showV4);
 document.getElementById("v4-tech").addEventListener("change", showV4);
 </script>
 
+# [ARCHIVE] {#archive}
+
 ## What is the technology profile {#what-is-the-technology-profile}
 
 What an Engine works on, in two vocabularies: **OpenAlex topics** for papers and **CPC groups** for patents.
