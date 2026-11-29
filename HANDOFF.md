@@ -785,3 +785,10 @@ Electric (7 сварочных: 0 да, 4 спорно, 3 нет), без сва
     clusters, type1, 283e8cb8) и скриншотов слайда q04.
   - Остаётся то же: Competition, Success/failure, Downside пусты; Open в Coordination и Incentives; источник $46B / 250,000;
     «only two investors» проверить; слайд 15 презентации со старой строкой про Argonne (в документе исправлено).
+- **Заметки RU и картинки (2026-11-29):** в документ под Competition, Incentives, Coordination, Success/failure, Downside добавлены
+  блоки «Заметки (RU, черновик)» с идеями, хайлайтами и что проверить (competition-цифры из `competition_*.csv` посчитаны по старому
+  профилю v1 — пересчитать по ядру 361). Раздел 1 «Why…» переписан: хронология Type-1 (май 2023 $995,904 → авг 2024 → апр 2025 →
+  авг 2026), воронка конкурса, четыре воркшопа, карта фабрик Figure 1 (слайд 283e8cb8), Figure 2 (три кластера) и Figure 3 (четыре
+  цели: materials innovation, integrated networks, market development, expanded workforce → четыре программных направления).
+  Во Introduction вставлены два скриншота сайта (слайд q01) и три картинки кластеров (слайд clusters). Не перенесены: отдельная
+  легенда карты (283e8cb8) и скриншоты слайда q04.
