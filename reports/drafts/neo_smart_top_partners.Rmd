@@ -1,0 +1,210 @@
+---
+title: "NEO-SMART: patents and publications of the partners"
+output:
+  html_document:
+    theme: flatly
+    self_contained: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.width = 8, fig.height = 4.8, dpi = 200)
+library(dplyr); library(tidyr); library(readr); library(ggplot2); library(here)
+
+read_base <- function(file, id) {
+  read_csv(here("data", "processed", "core_base", file), show_col_types = FALSE) |>
+    filter(in_base) |>
+    transmute(id = as.character(.data[[id]]), partner = partners, technologies) |>
+    separate_longer_delim(partner, "; ")
+}
+
+# Top n partners; all the others together as "Other" (a work counts once per bar)
+top_n_other <- function(d, n = 10) {
+  top <- d |> count(partner, sort = TRUE) |> slice_head(n = n) |> pull(partner)
+  d |>
+    mutate(partner = if_else(partner %in% top, partner, "Other")) |>
+    distinct(id, partner) |>
+    count(partner) |>
+    arrange(partner == "Other", desc(n)) |>
+    mutate(partner = factor(partner, levels = rev(partner)))     # ggplot draws from the bottom: "Other" last
+}
+
+plot_bars <- function(d, title) {
+  ggplot(d, aes(n, partner, fill = partner == "Other")) +
+    geom_col(width = 0.7) +
+    geom_text(aes(label = n), hjust = -0.3, size = 3.8) +
+    scale_fill_manual(values = c(`FALSE` = "#0072b2", `TRUE` = "grey70"), guide = "none") +
+    scale_x_continuous(expand = expansion(mult = c(0, 0.1))) +
+    labs(title = title, x = NULL, y = NULL) +
+    theme_minimal(base_size = 13) +
+    theme(panel.grid = element_blank(), axis.text.x = element_blank(), plot.title.position = "plot")
+}
+
+# The same bars with the technology mix of each partner on the left (each bar = 100%).
+# A work of two technologies counts as a half in each.
+tech <- c("Metals", "Polymers", "Chemicals", "Coatings", "Life cycle", "AI/ML")
+# IBM colour-blind safe palette + light grey for AI/ML. The order keeps apart the colours that are close for colour-blind
+# readers where technologies touch (OKLab distance >= 8; magenta and orange, 5, rarely touch)
+tech_cols <- setNames(c("#ffb000", "#785ef0", "#fe6100", "#648fff", "#dc267f", "#e3e3e3"), tech)
+plot_bars_tech <- function(d, title, n_lab, n = 10) {
+  bars <- top_n_other(d, n)
+  mix <- d |>
+    mutate(partner = if_else(partner %in% levels(bars$partner), partner, "Other")) |>
+    distinct(id, partner, technologies) |>
+    separate_longer_delim(technologies, "; ") |>
+    group_by(id, partner) |> mutate(w = 1 / n()) |> ungroup() |>
+    mutate(technology = recode(technologies, "Materials life cycle and recovery" = "Life cycle",
+                               "AI/ML for materials design" = "AI/ML")) |>
+    count(partner, technology, wt = w) |>
+    group_by(partner) |> mutate(share = n / sum(n)) |> ungroup()
+  stopifnot(all(mix$technology %in% tech))
+  lab <- c(paste("Technologies,", "% of", tolower(n_lab)), n_lab)
+  left  <- mix |> transmute(panel = lab[1], partner, value = share, fill = technology, label = NA_character_)
+  right <- bars |> transmute(panel = lab[2], partner, value = n, fill = "all", label = as.character(n))
+  bind_rows(left, right) |>
+    mutate(panel = factor(panel, levels = lab), partner = factor(partner, levels = levels(bars$partner)),
+           fill = factor(fill, levels = c(rev(tech), "all"))) |>
+    ggplot(aes(value, partner, fill = fill)) +
+    geom_col(data = \(x) filter(x, panel == lab[1]), width = 0.7, colour = "white", linewidth = 0.4) +
+    geom_col(data = \(x) filter(x, panel == lab[2]), width = 0.7) +
+    geom_text(data = \(x) filter(x, panel == lab[2]), aes(label = label), hjust = -0.3, size = 3.8) +
+    facet_wrap(~panel, scales = "free_x") +
+    scale_fill_manual(values = c(tech_cols, all = "grey35"), breaks = tech, name = NULL) +
+    scale_x_continuous(expand = expansion(mult = c(0, 0.14))) +
+    labs(title = title, x = NULL, y = NULL) +
+    theme_minimal(base_size = 13) +
+    theme(panel.grid = element_blank(), axis.text.x = element_blank(), plot.title.position = "plot",
+          strip.text = element_text(hjust = 0, face = "bold"), legend.position = "bottom",
+          legend.key.size = unit(0.4, "cm"), legend.text = element_text(size = 10)) +
+    guides(fill = guide_legend(nrow = 1))
+}
+
+patents <- read_base("patents.csv", "patent_id")
+papers  <- read_base("papers.csv", "work_id")
+```
+
+## Patents
+
+```{r patents}
+p_patents <- plot_bars(top_n_other(patents), "Patents by partner, 2021–2025")
+p_patents
+```
+
+`r n_distinct(patents$id)` patents. A patent with several partners counts for each of them.
+
+## Publications
+
+```{r papers, fig.height = 3.6}
+p_papers <- plot_bars(top_n_other(papers), "Publications by partner, Aug 2021–2025")
+p_papers
+```
+
+`r n_distinct(papers$id)` publications. A publication with several partners counts for each of them.
+Publications of companies were not searched.
+
+## With the technologies
+
+```{r patents-tech, fig.width = 10, fig.height = 5}
+p_patents_tech <- plot_bars_tech(patents, "Patents by partner and main technology, 2021–2025", "Patents")
+p_patents_tech
+```
+
+```{r papers-tech, fig.width = 10, fig.height = 4}
+p_papers_tech <- plot_bars_tech(papers, "Publications by partner and main technology, Aug 2021–2025", "Publications")
+p_papers_tech
+```
+
+A work of two technologies counts as a half in each. Shares of partners with few works rest on few works.
+
+```{r multi-data}
+cb <- function(f) read_csv(here("data", "processed", "core_base", f), show_col_types = FALSE)
+multi <- cb("multi_codes.csv"); hid <- cb("hidden_ai.csv"); aip <- cb("ai_patents.csv")
+n_ai <- hid$papers[hid$main_technology == "AI/ML itself"]
+hid <- filter(hid, main_technology != "AI/ML itself"); n_hid <- sum(hid$papers)
+us_ai <- as.integer(aip$patents[2]); us_first <- as.integer(aip$patents[3])
+```
+
+**Note: where AI/ML is.**
+
+- **Publications.** Some AI/ML publications are hidden in other technologies, because only the primary topic counts, and it is
+  often metals or polymers. AI/ML is the primary topic of `r n_ai` publications; in `r n_hid` more it is a secondary topic
+  (main technology: `r paste0(hid$main_technology, " ", hid$papers, collapse = ", ")`).
+- **Patents.** Only the first code counts, and AI/ML here means computational materials science only: G16C10, G16C20, G16C60.
+  Such patents are very few: `r us_ai` in the whole US in 2021–2025 (`r us_first` as the first code), none in the base.
+- Counting several topics and codes of each work would solve this. For now only the first (main) one counts.
+
+## How often a work has several core codes
+
+Often, but most works still stay within one technology.
+
+```{r multi-table}
+pct <- function(n, all) sprintf("%d (%.0f%%)", n, 100 * n / all)
+knitr::kable(multi |> slice(-1) |>
+  transmute(` ` = measure, Publications = pct(papers, multi$papers[1]), Patents = pct(patents, multi$patents[1])),
+  col.names = c("", sprintf("Publications (%d)", multi$papers[1]), sprintf("Patents (%d)", multi$patents[1])), align = "lrr")
+```
+
+In `r multi$papers[5]` publications and `r multi$patents[5]` patents the secondary codes point to one more technology, which the charts do not
+show. For example, a polymer patent with an additional code for coatings counts as polymers only. The same rule selects
+the works for the base, so the charts answer the question "what is the work mainly about".
+
+## Patents of the companies: found and kept
+
+```{r companies, fig.height = 4.4}
+companies <- read_csv(here("data", "processed", "core_base", "partner_patents.csv"), show_col_types = FALSE) |>
+  filter(org_class == "company", in_base > 0)
+parts <- c("In the base", "Core code, inventor not in the region or place unknown", "Other patents")
+p_companies <- companies |>
+  transmute(partner = reorder(partner, in_base), found, in_base, not_region = outside_region + region_unknown, other) |>
+  pivot_longer(c(in_base, not_region, other), names_to = "part", values_to = "n") |>
+  mutate(part = factor(part, levels = c("other", "not_region", "in_base"), labels = rev(parts))) |>
+  ggplot(aes(n, partner, fill = part)) +
+  geom_col(width = 0.7) +
+  geom_text(data = companies |> mutate(partner = reorder(partner, in_base)), inherit.aes = FALSE,
+            aes(found, partner, label = sprintf("%d + %d of %d", in_base, outside_region + region_unknown, found)), hjust = -0.1, size = 3.5) +
+  scale_fill_manual(values = setNames(c("#0072b2", "#7fb8de", "grey85"), parts), breaks = parts, name = NULL) +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.28))) +
+  labs(title = "Company partners: patents found and kept, 2021–2025", x = NULL, y = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(panel.grid = element_blank(), axis.text.x = element_blank(), plot.title.position = "plot",
+        legend.position = "bottom", legend.justification = "left", legend.location = "plot", legend.direction = "vertical",
+        legend.text = element_text(size = 10), legend.key.size = unit(0.4, "cm"))
+p_companies
+```
+
+Companies with at least one patent in the base. Labels: in the base + core code outside the region (or place unknown), of all
+patents found. Aliases of the names (such as SWIMC for Sherwin-Williams) were searched in the region only, so for some
+companies the number found is too low. Welding is not counted.
+
+## Research organizations: publications and patents
+
+```{r organizations, fig.height = 3.8}
+org <- c("University of Akron", "Case Western Reserve University", "NASA Glenn Research Center", "Cleveland State University",
+         "Kent State University", "Youngstown State University", "Walsh University")
+p_org <- bind_rows(papers |> mutate(kind = "Publications"), patents |> mutate(kind = "Patents")) |>
+  filter(partner %in% org) |>
+  distinct(kind, id, partner) |>
+  count(kind, partner) |>
+  complete(kind, partner = org, fill = list(n = 0)) |>
+  mutate(kind = factor(kind, levels = c("Publications", "Patents")), partner = factor(partner, levels = rev(org))) |>
+  ggplot(aes(n, partner)) +
+  geom_col(width = 0.7, fill = "#0072b2") +
+  geom_text(aes(label = n), hjust = -0.3, size = 3.8) +
+  facet_wrap(~kind, scales = "free_x") +
+  scale_x_continuous(expand = expansion(mult = c(0, 0.18))) +
+  labs(title = "Research partners in the region", x = NULL, y = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(panel.grid = element_blank(), axis.text.x = element_blank(), plot.title.position = "plot",
+        strip.text = element_text(hjust = 0, face = "bold"))
+p_org
+```
+
+The two panels have different scales. A work with several partners counts for each of them.
+
+```{r save, include=FALSE}
+ggsave(here("reports", "drafts", "neo_smart_top_patents.png"), p_patents, width = 8, height = 4.8, dpi = 300, bg = "white")
+ggsave(here("reports", "drafts", "neo_smart_top_publications.png"), p_papers, width = 8, height = 3.6, dpi = 300, bg = "white")
+ggsave(here("reports", "drafts", "neo_smart_top_patents_tech.png"), p_patents_tech, width = 10, height = 5, dpi = 300, bg = "white")
+ggsave(here("reports", "drafts", "neo_smart_top_publications_tech.png"), p_papers_tech, width = 10, height = 4, dpi = 300, bg = "white")
+ggsave(here("reports", "drafts", "neo_smart_companies.png"), p_companies, width = 8, height = 4.4, dpi = 300, bg = "white")
+ggsave(here("reports", "drafts", "neo_smart_organizations.png"), p_org, width = 8, height = 3.8, dpi = 300, bg = "white")
+```

@@ -1,0 +1,27 @@
+partner,org_class,found,in_base,outside_region,region_unknown,other
+Bridgestone,company,858,76,32,39,711
+Goodyear Tire & Rubber,company,286,49,12,8,217
+Sherwin-Williams,company,80,41,10,1,28
+University of Akron,university,105,35,2,0,68
+Case Western Reserve University,university,409,25,0,0,384
+Lubrizol Corporation,company,100,20,0,0,80
+Avery Dennison,company,319,10,15,2,292
+Swagelok,company,67,9,0,0,58
+NASA Glenn Research Center,national_lab,15,9,0,0,6
+Avient Corporation,company,22,6,14,1,1
+Youngstown State University,university,2,2,0,0,0
+Parker Hannifin,company,280,1,0,0,279
+Kent State University,university,30,1,0,0,29
+Cleveland State University,university,20,1,0,0,19
+Cleveland-Cliffs Inc.,company,18,1,10,0,7
+Babcock & Wilcox,company,11,1,0,0,10
+NVIDIA,company,1770,0,1,0,1769
+Rockwell Automation,company,780,0,1,0,779
+GOJO Industries,company,125,0,0,0,125
+Lincoln Electric,company,79,0,0,0,79
+Timken Company,company,20,0,0,0,20
+Kent Displays,company,7,0,0,0,7
+Octet Scientific,company,3,0,0,0,3
+State of Ohio,government,2,0,0,0,2
+RTI International,research_institute,2,0,0,0,2
+Lorain County Community College,community_college,1,0,0,0,1
