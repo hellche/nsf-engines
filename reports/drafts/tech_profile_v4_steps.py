@@ -26,64 +26,67 @@ def box(c, x, y, w, h, title, lines=()):
     for i, l in enumerate(lines): text("si" if l.startswith("(") else "s", x + w/2, y + 44 + i*17, l)
 def mini(c, x, y, w, h, t): rect(c, x, y, w, h); text("qs", x + w/2, y + h/2 + 4, t)
 
-# header, grant
-rect("v4", X0, 20, FW, 46); text("th", C, 49, "v4: LLM top-down, no limit per technology (NEO-SMART only)")
-down(C, 66, 96)
-box("box", X0, 96, FW, 60, "1 NSF award: NEO-SMART", ["title + abstract (NSF website)"])
-down(C, 156, 186)
+# header; award -> technologies (one row)
+def right(x1, x2, y): path(f"M{x1},{y} H{x2-1}")
+def step_label(x, y, t): text("stp", x, y, t)
+R_ = X0 + FW
+rect("v4", X0, 20, FW, 36); text("th", C, 44, "v4: LLM top-down, no limit per technology (NEO-SMART only)")
+AY, AH = 88, 84
+AW = 206
+box("box", X0, AY, AW, AH, "1 NSF award: NEO-SMART", ["title + abstract", "(NSF website)"])
+o[-1] = o[-1].replace('class="si"', 'class="s"')
+down(X0 + AW/2, 56, AY)
+TX = X0 + AW + 34
+right(X0 + AW, TX, AY + AH/2)
+rect("box", TX, AY, R_ - TX, AH)
+text("bt", TX + 14, AY + 24, "6 technologies of the grant")
+tw_ = (R_ - TX - 28 - 5*8)/6
+for k, t in enumerate(TECH): mini("q", TX + 14 + k*(tw_ + 8), AY + 38, tw_, 32, t)
+step_label(TX, AY - 9, "Step 1")
 
-# technologies of the grant
-TY, TH = 186, 104
-rect("box", X0, TY, FW, TH)
-text("bt", X0 + 18, TY + 28, "6 technologies of the grant")
-cw, step = 118, 134
-tx = [X0 + 26 + i*step for i in range(6)]; tc = [x + cw/2 for x in tx]
-for i, t in enumerate(TECH): mini("q", tx[i], TY + 46, cw, 40, t)
-
-# technologies + coarse lists -> stage A
-KY = TY + TH + 30
-box("box", C + 60, KY, 250, 76, "Coarse categories", ["652 CPC subclasses", "250 OpenAlex subfields"])
-JY = KY + 76 + 44
-bx = C + 185
-path(f"M{C-185},{TY+TH} V{JY-22} H{C}", False); path(f"M{bx},{KY+76} V{JY-22} H{C}", False)
-down(C, JY - 22, JY)
-SX, SW = C - 230, 460
-QW, QH, QG = 140, 34, 46
-def stage(y, title, a, b):
-    rect("v4", SX, y, SW, 92); text("t", C, y + 24, title)
-    q = C - QW - QG/2
-    mini("q", q, y + 40, QW, QH, a); mini("q", q + QW + QG, y + 40, QW, QH, b)
-    path(f"M{q+QW},{y+57} H{q+QW+QG-1}"); text("tag", SX + SW - 14, y + 62, "× 3")
-stage(JY, "LLM prompt: mark coarse categories", "Technology", "Whole / part / no")
+# coarse categories -> Step 2
+QW, QH, QG = 126, 32, 40
+SH = 80
+def stage(x, w, y, title, a, b):
+    rect("v4", x, y, w, SH); text("t", x + w/2, y + 23, title)
+    q = x + w/2 - QW - QG/2 - 8
+    mini("q", q, y + 36, QW, QH, a); mini("q", q + QW + QG, y + 36, QW, QH, b)
+    path(f"M{q+QW},{y+52} H{q+QW+QG-1}"); text("tag", x + w - 8, y + 57, "× 3")
+JY = AY + AH + 30
+JX, JW = C - 185, 370
+box("box", X0, JY + 2, AW, 76, "Coarse categories", ["652 CPC subclasses", "250 OpenAlex subfields"])
+right(X0 + AW, JX, JY + SH/2)
+down(C, AY + AH, JY)
+stage(JX, JW, JY, "LLM prompt: mark coarse categories", "Technology", "Whole / part / no")
+step_label(JX + JW + 14, JY + SH/2 + 5, "Step 2")
 
 # three answers
-BY = JY + 92 + 56
-bw = 250; bxs = [X0, C - bw/2, X0 + FW - bw]; bc = [x + bw/2 for x in bxs]
-path(f"M{C},{JY+92} V{BY-28}", False)
-path(f"M{bc[0]},{BY-28} H{bc[2]}", False)
-for x in bc: down(x, BY - 28, BY)
+BY, BH = JY + SH + 34, 74
+bw = 250; bxs = [X0, C - bw/2, R_ - bw]; bc = [x + bw/2 for x in bxs]
+path(f"M{C},{JY+SH} V{BY-17}", False)
+path(f"M{bc[0]},{BY-17} H{bc[2]}", False)
+for x in bc: down(x, BY - 17, BY)
 pl = lambda s: f"{A[(s,'cpc')]} CPC subclasses + {A[(s,'oa')]} subfields"
-box("box", bxs[0], BY, bw, 76, "Whole", ["3 of 3 runs", pl("whole")])
-box("chosen", bxs[1], BY, bw, 76, "Part", ["≥ 2 of 3 runs, not all whole", pl("part")])
-box("pr", bxs[2], BY, bw, 76, "No", ["marked by 0 or 1 run", "dropped"])
+box("box", bxs[0], BY, bw, BH, "Whole", ["3 of 3 runs", pl("whole")])
+box("chosen", bxs[1], BY, bw, BH, "Part", ["≥ 2 of 3 runs, not all whole", pl("part")])
+box("pr", bxs[2], BY, bw, BH, "No", ["marked by 0 or 1 run", "dropped"])
 
-# candidates of stage B
-PY = BY + 76 + 30
-down(C, BY + 76, PY)
-FRW = 400
+# candidates -> Step 3 (one row)
+PY = BY + BH + 30
 K = Counter(r["kind"] for r in scB)
-box("box", C - FRW/2, PY, FRW, 80, f"{len(scB):,} candidates",
+CX_, CW_ = X0 + 70, 366
+box("box", CX_, PY, CW_, SH, f"{len(scB):,} candidates",
     [f"OpenAlex topics ({K['oa']:,}) + Patent CPC groups ({K['cpc']:,})",
      "(see what topics/groups, subfields/subclasses are below)"])
+down(C, BY + BH, PY)
+LX, LW = R_ - 366, 366
+right(CX_ + CW_, LX, PY + SH/2)
+stage(LX, LW, PY, "LLM judge: score the candidates", "Candidate", "Score 0–3")
+step_label(LX, PY - 9, "Step 3")
 
-J2 = PY + 80 + 30
-down(C, PY + 80, J2)
-stage(J2, "LLM judge: score the candidates", "Candidate", "Score 0–3")
-# core profile
+# core profile, with the check against the v3.1 embeddings beside it
 core = [r for r in prof if r["tier"] == "core"]
 LC = Counter(r["level"] for r in core)
-RY = J2 + 92 + 36
-path(f"M{bc[0]},{BY+76} V{RY-1}"); down(C, J2 + 92, RY)
 # main groups inside the whole subclasses, as in py/05v1a_level_files.py (without indexing groups 2000+ and 99/00)
 import gzip, re
 whole_sc = {r["item_id"] for r in core if r["level"] == "subclass"}
@@ -92,13 +95,25 @@ with gzip.open(ROOT / "data/reference/cpc_titles_202608.csv.gz", "rt", encoding=
                  and int(re.match(r"[A-HY]\d\d[A-Z](\d+)/", r["code"]).group(1)) < 2000
                  and "/".join(r["code"][4:].split("/")[:1]) != "99")
 tw = sum("whole subfield" in r["basis"] for r in core)
-rect("out1", X0, RY, FW, 96)
-text("t", C, RY + 32, f"Core: {len(core)} codes")
-text("s", C, RY + 54, f"CPC: {LC['subclass']} whole subclasses ({inside} groups inside) + {LC['group']} groups")
-text("s", C, RY + 74, f"OpenAlex: {LC['topic']} topics = {tw} from {A[('whole','oa')]} whole subfields + {LC['topic']-tw} scored topics")
-# step names: left of the boxes they belong to
-def step_label(y, t): text("stp", X0, y, t)
-step_label(TY - 8, "Step 1"); step_label(JY + 51, "Step 2"); step_label(J2 + 51, "Step 3"); step_label(RY - 12, "Step 4")
+na = sum(r["basis"].startswith("added") for r in core)
+RY, RH = PY + SH + 38, 106
+EW = 262
+OW = FW - EW - 34
+WX = X0 + 36                                   # whole categories go straight down, left of the candidates
+path(f"M{WX},{BY+BH} V{RY-1}"); down(LX + 40, PY + SH, RY)
+rect("out1", X0, RY, OW, RH)
+OC = X0 + OW/2
+text("t", OC, RY + 26, f"Core: {len(core)} codes")
+text("s", OC, RY + 49, f"CPC: {LC['subclass']} whole subclasses ({inside} groups inside) + {LC['group']} groups")
+text("s", OC, RY + 70, f"OpenAlex: {LC['topic']} topics = {tw} from {A[('whole','oa')]} whole subfields")
+text("s", OC, RY + 88, f"+ {LC['topic']-tw-na} scored topics + {na} added after the check")
+step_label(WX + 12, RY - 11, "Step 4")
+chk = read("manual/tech_v4_embedding_check.csv")
+EX = R_ - EW
+path(f"M{EX},{RY+RH/2} H{X0+OW+2}")
+box("v3", EX, RY, EW, RH, "Check with v3.1 embeddings",
+    ["geometric closeness: what did v4 miss?", "top 100 per technology: 800 codes", f"{len(chk)} not in the core; LLM check (Claude,",
+     f"titles + sampled papers): {na} topics added"])
 
 # classification trees: an indented outline, one line per level; the steps stand in a column on the right
 def tree(y0, title, rows):
@@ -120,7 +135,7 @@ def tree(y0, title, rows):
         last[depth] = y
         y += 36
     return y
-T1 = RY + 96 + 56
+T1 = RY + RH + 50
 e1 = tree(T1, "CPC (patents)", [
     (0, "C", "Section: Chemistry; metallurgy", 0, ""),
     (1, "C22", "Class: Metallurgy", 0, ""),
@@ -145,6 +160,7 @@ style = '''<defs>
 <marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
 <style>
 text { font-family: Helvetica, Arial, "DejaVu Sans", sans-serif; }
+.v3 { fill: #c2e4f7; stroke: #0072b2; stroke-width: 2; }
 .box { fill: #fff; stroke: #222; stroke-width: 1.5; }
 .v4 { fill: #8fa8e0; stroke: #2f4b8f; stroke-width: 2; }
 .v4t { fill: #8fa8e0; stroke: #2f4b8f; stroke-width: 1.2; }

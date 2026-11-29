@@ -12,7 +12,7 @@
 #
 # Input:  profile_v4_core/patents_engine.csv, data/raw/openalex_works/inst_neo-smart__v4_core.json, tech_profile_v4.csv,
 #         partners.csv, people_roles_evidence.csv, works_people.csv, assignee_aliases.csv, PATENT_DIR
-# Output: data/processed/core_base/{papers,patents,researchers}.csv
+# Output: data/processed/core_base/{papers,patents,researchers,patents_c10m}.csv (C10M: a line apart, not in in_base)
 
 library(dplyr)
 library(tidyr)
@@ -98,6 +98,24 @@ patents <- pat |> left_join(first_code, by = "patent_id") |> left_join(titles, b
             flag_welding = patent_id %in% has("B23K") | str_detect(partners, "Lincoln Electric"),
             code_found = !is.na(first_code)) |> arrange(desc(in_base), desc(grant_year), title)
 write_csv(patents, file.path(out, "patents.csv"))
+
+# ---- C10M (lubricants): a separate line, not part of in_base ----------------------------------------------
+# first CPC code C10M, owned by a partner (or an alias), an inventor in the counties; from all partner patents, since C10M is not in the core
+pb <- read_csv(here("data", "processed", "profile_v4_broad", "patents_engine.csv"), col_types = cols(patent_id = "c", .default = col_guess())) |>
+  filter(engine_name == N, coalesce(invented_in_region, FALSE))
+alb <- pb |> select(patent_id, assignees) |> separate_longer_delim(assignees, ";") |> mutate(k = norm_org(assignees)) |>
+  inner_join(alias, by = c(k = "assignee_key")) |> group_by(patent_id) |> summarise(alias_partner = paste(unique(alias_partner), collapse = "; "))
+pb <- pb |> left_join(alb, by = "patent_id") |> filter(partner_assignee | !is.na(alias_partner)) |>
+  mutate(partners = clean(paste(coalesce(partner_matched, ""), coalesce(alias_partner, ""), sep = "; ")))
+writeLines(pb$patent_id, ids)
+fc <- system(sprintf("unzip -p '%s' | awk -F'\\t' 'NR==FNR{a[$1];next}{p=$1;gsub(/\"/,\"\",p); if(FNR==1||((p in a)&&$2+0==0))print}' '%s' -",
+                     file.path(patent_dir, "raw", "g_cpc_current.tsv.zip"), ids), intern = TRUE)
+c10m <- read_tsv(I(fc), col_types = cols(.default = "c")) |> filter(cpc_sequence == "0", cpc_subclass == "C10M") |>
+  distinct(patent_id, .keep_all = TRUE) |> transmute(patent_id, first_code = cpc_group) |>
+  inner_join(pb |> select(patent_id, grant_year, assignees, partners), by = "patent_id")
+stopifnot(!any(c10m$patent_id %in% patents$patent_id[patents$in_base]))
+write_csv(c10m, file.path(out, "patents_c10m.csv"))
+cat("C10M line:", nrow(c10m), "\n")
 
 cat("award/team people: papers with primary core topic", nrow(wp), "| patents", sum(pe$team_inventor), "\n")
 cat("papers", nrow(papers), "base", sum(papers$in_base), "| researchers", nrow(res), "\n")

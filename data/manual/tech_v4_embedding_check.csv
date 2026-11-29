@@ -1,0 +1,570 @@
+engine_name,v3_1_technology,kind,item_id,item_title,embedding_rank,v4_scores_by_tech_id,decision
+NEO-SMART,Metals,oa,T11746,Inorganic and Organometallic Chemistry,2,,not added
+NEO-SMART,Metals,oa,T10139,Heavy metals in environment,3,,not added
+NEO-SMART,Metals,oa,T10192,Catalytic Processes in Materials Science,4,1: 0/0/0,not added
+NEO-SMART,Metals,oa,T13079,Heavy Metals in Plants,5,,not added
+NEO-SMART,Metals,oa,T13910,Computational and Text Analysis Methods,6,,not added
+NEO-SMART,Metals,oa,T13742,Metallurgy and Cultural Artifacts,7,,not added
+NEO-SMART,Metals,oa,T11825,Catalysis and Oxidation Reactions,8,,not added
+NEO-SMART,Metals,oa,T12143,Place Attachment and Urban Studies,10,,not added
+NEO-SMART,Metals,oa,T11933,Mining and Resource Management,11,,not added
+NEO-SMART,Metals,oa,T13940,Philosophy and Literary Analysis,12,,not added
+NEO-SMART,Metals,oa,T14250,Energy and Environmental Systems,15,,not added
+NEO-SMART,Metals,oa,T11972,Chromium effects and bioremediation,16,,not added
+NEO-SMART,Metals,oa,T10297,Philosophical Ethics and Theory,17,,not added
+NEO-SMART,Metals,oa,T10790,Heavy Metal Exposure and Toxicity,18,,not added
+NEO-SMART,Metals,oa,T11550,Text and Document Classification Technologies,19,,not added
+NEO-SMART,Metals,oa,T10377,Metal and Thin Film Mechanics,20,1: 1/1/2,not added
+NEO-SMART,Metals,oa,T12078,Environmental remediation with nanomaterials,21,,not added
+NEO-SMART,Metals,oa,T10075,Atmospheric chemistry and aerosols,22,,not added
+NEO-SMART,Metals,oa,T10163,Metal complexes synthesis and properties,23,,not added
+NEO-SMART,Metals,oa,T11644,Spam and Phishing Detection,24,,not added
+NEO-SMART,Metals,oa,T10915,Trace Elements in Health,25,,not added
+NEO-SMART,Metals,oa,T10664,Sentiment Analysis and Opinion Mining,26,,not added
+NEO-SMART,Metals,oa,T12380,Authorship Attribution and Profiling,27,,not added
+NEO-SMART,Metals,oa,T12262,Hate Speech and Cyberbullying Detection,28,,not added
+NEO-SMART,Metals,oa,T11704,Mobile Crowdsensing and Crowdsourcing,30,,not added
+NEO-SMART,Metals,oa,T10806,Energetic Materials and Combustion,31,1: 0/0/0,not added
+NEO-SMART,Metals,oa,T12482,Tunneling and Rock Mechanics,32,,not added
+NEO-SMART,Metals,oa,T10632,Housing Market and Economics,33,,not added
+NEO-SMART,Metals,oa,T12557,Inorganic Chemistry and Materials,34,,not added
+NEO-SMART,Metals,oa,T11907,Copper-based nanomaterials and applications,35,1: 0/0/1,not added
+NEO-SMART,Metals,oa,T10318,Criminal Justice and Corrections Analysis,36,,not added
+NEO-SMART,Metals,oa,T10612,Magnetism in coordination complexes,38,,not added
+NEO-SMART,Metals,oa,T14006,"Linguistics, Language Diversity, and Identity",39,,not added
+NEO-SMART,Metals,oa,T10787,Lightning and Electromagnetic Phenomena,41,,not added
+NEO-SMART,Metals,oa,T10574,Crime Patterns and Interventions,42,,not added
+NEO-SMART,Metals,oa,T13108,Therapeutic Uses of Natural Elements,44,,not added
+NEO-SMART,Metals,oa,T13129,Material Properties and Applications,45,1: 0/0/1,not added
+NEO-SMART,Metals,oa,T13743,Italian Literature and Culture,46,,not added
+NEO-SMART,Metals,oa,T10495,Catalysts for Methane Reforming,48,,not added
+NEO-SMART,Metals,oa,T10203,Recommender Systems and Techniques,49,,not added
+NEO-SMART,Metals,oa,T13909,Environmental Quality and Pollution,50,,not added
+NEO-SMART,Metals,oa,T12200,Heusler alloys: electronic and magnetic properties,51,,not added
+NEO-SMART,Metals,oa,T13694,Immigration Law and Human Rights,52,,not added
+NEO-SMART,Metals,oa,T11224,Electromagnetic wave absorption materials,53,,not added
+NEO-SMART,Metals,oa,T12252,Mechanical stress and fatigue analysis,54,1: 1/1/1,not added
+NEO-SMART,Metals,oa,T12458,Organometallic Compounds Synthesis and Characterization,55,,not added
+NEO-SMART,Metals,oa,T13305,Teacher Professional Development and Motivation,56,,not added
+NEO-SMART,Metals,oa,T13316,"Crafts, Textile, and Design",57,,not added
+NEO-SMART,Metals,oa,T12364,Archaeological Research and Protection,58,,not added
+NEO-SMART,Metals,oa,T12488,Mental Health via Writing,59,,not added
+NEO-SMART,Metals,oa,T11857,Archaeology of Roman Hispania and Gaul,60,,not added
+NEO-SMART,Metals,oa,T11740,Geochemistry and Elemental Analysis,61,,not added
+NEO-SMART,Metals,oa,T14110,Islamic Studies and Radicalism,62,,not added
+NEO-SMART,Metals,oa,T10219,Mechanical Behavior of Composites,63,1: 0/0/0,not added
+NEO-SMART,Metals,oa,T12982,Legal principles and applications,64,,not added
+NEO-SMART,Metals,oa,T10383,"Language, Discourse, Communication Strategies",65,,not added
+NEO-SMART,Metals,oa,T11309,Music and Audio Processing,66,,not added
+NEO-SMART,Metals,oa,T10180,Analytical chemistry methods development,67,,not added
+NEO-SMART,Metals,oa,T14460,"Literary, Cultural, Historical Analysis",68,,not added
+NEO-SMART,Metals,oa,T10883,Ethics and Social Impacts of AI,69,,not added
+NEO-SMART,Metals,oa,T10396,Fatigue and fracture mechanics,70,1: 1/2/1,not added
+NEO-SMART,Metals,oa,T12944,Animal Nutrition and Health,71,,not added
+NEO-SMART,Metals,oa,T14211,Diverse academic research themes,72,,not added
+NEO-SMART,Metals,oa,T13621,Ancient and Medieval Archaeology Studies,73,,not added
+NEO-SMART,Metals,oa,T11418,Plant Micronutrient Interactions and Effects,74,,not added
+NEO-SMART,Metals,oa,T12017,Recycling and Waste Management Techniques,75,,not added
+NEO-SMART,Metals,oa,T11699,High-Velocity Impact and Material Behavior,76,1: 1/1/1,not added
+NEO-SMART,Metals,oa,T11606,Infrastructure Maintenance and Monitoring,77,,not added
+NEO-SMART,Metals,oa,T11281,Asymmetric Hydrogenation and Catalysis,78,,not added
+NEO-SMART,Metals,oa,T10591,Theoretical and Computational Physics,79,,not added
+NEO-SMART,Metals,oa,T12736,Criminal Justice and Penology,80,,not added
+NEO-SMART,Metals,oa,T13260,Linguistics and Language Studies,81,,not added
+NEO-SMART,Metals,oa,T10461,Gas Sensing Nanomaterials and Sensors,82,,not added
+NEO-SMART,Metals,oa,T14513,"Leadership, Courage, and Heroism Studies",83,,not added
+NEO-SMART,Metals,oa,T10006,Job Satisfaction and Organizational Behavior,84,,not added
+NEO-SMART,Metals,oa,T12240,Nanomaterials for catalytic reactions,85,,not added
+NEO-SMART,Metals,oa,T11989,Oxidative Organic Chemistry Reactions,86,,not added
+NEO-SMART,Metals,oa,T10942,"Sports, Gender, and Society",87,,not added
+NEO-SMART,Metals,oa,T13398,Data Analysis with R,88,,not added
+NEO-SMART,Metals,oa,T10314,Social and Intergroup Psychology,90,,not added
+NEO-SMART,Metals,oa,T13689,Underground infrastructure and sustainability,91,,not added
+NEO-SMART,Metals,oa,T13772,Geomechanics and Mining Engineering,92,1: 0/0/0,not added
+NEO-SMART,Metals,oa,T14350,"Innovation, Sustainability, Human-Machine Systems",94,,not added
+NEO-SMART,Metals,oa,T10470,Usability and User Interface Design,95,,not added
+NEO-SMART,Metals,oa,T14520,Sustainable Urban and Rural Development,96,,not added
+NEO-SMART,Metals,oa,T10002,Advanced Chemical Physics Studies,97,,not added
+NEO-SMART,Metals,oa,T10161,Rock Mechanics and Modeling,99,1: 0/0/0,not added
+NEO-SMART,Metals,oa,T10447,Environmental Toxicology and Ecotoxicology,100,,not added
+NEO-SMART,Polymers,oa,T10474,Material Dynamics and Properties,9,2: 1/1/1,not added
+NEO-SMART,Polymers,oa,T11608,Dielectric materials and actuators,11,,added
+NEO-SMART,Polymers,oa,T12274,Electrostatics and Colloid Interactions,13,,not added
+NEO-SMART,Polymers,oa,T13129,Material Properties and Applications,14,,not added
+NEO-SMART,Polymers,oa,T14055,Consumer Packaging Perceptions and Trends,16,,not added
+NEO-SMART,Polymers,oa,T12526,Antimicrobial agents and applications,17,,not added
+NEO-SMART,Polymers,oa,T10092,Organometallic Complex Synthesis and Catalysis,19,2: 2/1/1,not added
+NEO-SMART,Polymers,oa,T10045,Organic Electronics and Photovoltaics,21,,not added
+NEO-SMART,Polymers,oa,T12044,Advanced Physical and Chemical Molecular Interactions,22,,not added
+NEO-SMART,Polymers,oa,T11419,Supramolecular Self-Assembly in Materials,23,2: 1/1/1,not added
+NEO-SMART,Polymers,oa,T11379,Rheology and Fluid Dynamics Studies,26,,added
+NEO-SMART,Polymers,oa,T12642,Polymer-Based Agricultural Enhancements,27,,not added
+NEO-SMART,Polymers,oa,T10264,Asphalt Pavement Performance Evaluation,28,,not added
+NEO-SMART,Polymers,oa,T11737,Advanced Materials and Mechanics,29,,not added
+NEO-SMART,Polymers,oa,T12362,Tribology and Wear Analysis,31,2: 1/1/1,not added
+NEO-SMART,Polymers,oa,T10479,Structural Behavior of Reinforced Concrete,32,,not added
+NEO-SMART,Polymers,oa,T11511,Dyeing and Modifying Textile Fibers,34,,not added
+NEO-SMART,Polymers,oa,T12514,Fashion and Cultural Textiles,35,,not added
+NEO-SMART,Polymers,oa,T11277,Thermal properties of materials,36,2: 0/0/1,not added
+NEO-SMART,Polymers,oa,T13013,Free Radicals and Antioxidants,37,2: 0/0/0,not added
+NEO-SMART,Polymers,oa,T10903,Porphyrin and Phthalocyanine Chemistry,38,2: 0/0/0,not added
+NEO-SMART,Polymers,oa,T13159,Structural mechanics and materials,39,2: 1/1/1,not added
+NEO-SMART,Polymers,oa,T12192,Polysaccharides Composition and Applications,40,,not added
+NEO-SMART,Polymers,oa,T13496,Advertising and Communication Studies,42,,not added
+NEO-SMART,Polymers,oa,T10578,Supramolecular Chemistry and Complexes,43,2: 0/0/0,not added
+NEO-SMART,Polymers,oa,T14204,Railway Systems and Materials Science,44,2: 0/0/0,not added
+NEO-SMART,Polymers,oa,T10219,Mechanical Behavior of Composites,45,2: 2/1/2,not added
+NEO-SMART,Polymers,oa,T13053,SMEs Development and Digital Marketing,46,,not added
+NEO-SMART,Polymers,oa,T11664,Fiber-reinforced polymer composites,47,,not added
+NEO-SMART,Polymers,oa,T14233,Diverse Topics in Contemporary Research,48,,not added
+NEO-SMART,Polymers,oa,T12036,Argentine historical studies,49,,not added
+NEO-SMART,Polymers,oa,T11593,Carbon dioxide utilization in catalysis,50,,not added
+NEO-SMART,Polymers,oa,T14297,Plant-Derived Bioactive Compounds,51,,not added
+NEO-SMART,Polymers,oa,T10108,Electoral Systems and Political Participation,52,,not added
+NEO-SMART,Polymers,oa,T11298,Synthesis and Properties of Aromatic Compounds,53,2: 0/0/0,not added
+NEO-SMART,Polymers,oa,T10753,Microplastics and Plastic Pollution,54,,not added
+NEO-SMART,Polymers,oa,T12327,Various Chemistry Research Topics,55,,not added
+NEO-SMART,Polymers,oa,T13757,Graphic Design and Typography,56,,not added
+NEO-SMART,Polymers,oa,T13135,"Communism, Protests, Social Movements",57,,not added
+NEO-SMART,Polymers,oa,T12893,Organic Chemistry Cycloaddition Reactions,58,2: 0/0/0,not added
+NEO-SMART,Polymers,oa,T11935,"Literacy, Media, and Education",59,,not added
+NEO-SMART,Polymers,oa,T10058,Entrepreneurship Studies and Influences,60,,not added
+NEO-SMART,Polymers,oa,T11025,Nonlinear Optical Materials Research,61,,not added
+NEO-SMART,Polymers,oa,T12736,Criminal Justice and Penology,62,,not added
+NEO-SMART,Polymers,oa,T11120,Nonprofit Sector and Volunteering,63,,not added
+NEO-SMART,Polymers,oa,T12330,Botanical Research and Applications,64,,not added
+NEO-SMART,Polymers,oa,T10281,Advanced Battery Materials and Technologies,65,,not added
+NEO-SMART,Polymers,oa,T12038,Covalent Organic Framework Applications,66,2: 1/1/1,not added
+NEO-SMART,Polymers,oa,T12648,Academic Writing and Publishing,67,,not added
+NEO-SMART,Polymers,oa,T10113,Dental materials and restorations,68,,not added
+NEO-SMART,Polymers,oa,T13061,Literacy and Educational Practices,69,,not added
+NEO-SMART,Polymers,oa,T13566,Global Educational Reforms and Inequalities,71,,not added
+NEO-SMART,Polymers,oa,T14153,Social Development and Education Research,72,,not added
+NEO-SMART,Polymers,oa,T12877,Social Issues in Poland,75,,not added
+NEO-SMART,Polymers,oa,T10517,"Financial Literacy, Pension, Retirement Analysis",76,,not added
+NEO-SMART,Polymers,oa,T13766,"Media, Journalism, and Communication History",77,,not added
+NEO-SMART,Polymers,oa,T10267,Higher Education Research Studies,79,,not added
+NEO-SMART,Polymers,oa,T10609,Digital Marketing and Social Media,80,,not added
+NEO-SMART,Polymers,oa,T11549,Synthetic Organic Chemistry Methods,81,2: 1/1/0,not added
+NEO-SMART,Polymers,oa,T10473,Postharvest Quality and Shelf Life Management,82,,not added
+NEO-SMART,Polymers,oa,T10938,Phase Change Materials Research,83,,not added
+NEO-SMART,Polymers,oa,T10306,Liquid Crystal Research Advancements,84,,not added
+NEO-SMART,Polymers,oa,T14322,"Art, Aesthetics, and Perception",85,,not added
+NEO-SMART,Polymers,oa,T11397,"Populism, Right-Wing Movements",86,,not added
+NEO-SMART,Polymers,oa,T13743,Italian Literature and Culture,87,,not added
+NEO-SMART,Polymers,oa,T12908,"Media, Gender, and Advertising",88,,not added
+NEO-SMART,Polymers,oa,T10557,Social Media and Politics,89,,not added
+NEO-SMART,Polymers,oa,T12971,Material Properties and Processing,90,,not added
+NEO-SMART,Polymers,oa,T13786,Diverse Academic Research Studies,91,,not added
+NEO-SMART,Polymers,oa,T11831,Chemical Synthesis and Reactions,92,2: 0/0/0,not added
+NEO-SMART,Polymers,oa,T14125,"Education, Sociology, Communication Studies",93,,not added
+NEO-SMART,Polymers,oa,T13632,Marriage and Sexual Relationships,94,,not added
+NEO-SMART,Polymers,oa,T14389,"Innovation, Technology, and Society",95,,not added
+NEO-SMART,Polymers,oa,T12638,Pomegranate: compositions and health benefits,96,,not added
+NEO-SMART,Polymers,oa,T12335,"Sexuality, Behavior, and Technology",97,,not added
+NEO-SMART,Polymers,oa,T11595,Textile materials and evaluations,98,,not added
+NEO-SMART,Polymers,oa,T10869,Polysaccharides and Plant Cell Walls,99,,not added
+NEO-SMART,Polymers,oa,T10153,"Education, sociology, and vocational training",100,,not added
+NEO-SMART,Chemicals and coatings,oa,T10075,Atmospheric chemistry and aerosols,2,,not added
+NEO-SMART,Chemicals and coatings,oa,T14097,Chemistry Education and Research,3,,not added
+NEO-SMART,Chemicals and coatings,oa,T12526,Antimicrobial agents and applications,4,,not added
+NEO-SMART,Chemicals and coatings,oa,T11033,Contact Dermatitis and Allergies,5,,not added
+NEO-SMART,Chemicals and coatings,oa,T13104,Chemical and Physical Properties of Materials,6,3: 0/1/0; 4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T13129,Material Properties and Applications,7,,not added
+NEO-SMART,Chemicals and coatings,oa,T11117,Drug-Induced Adverse Reactions,8,,not added
+NEO-SMART,Chemicals and coatings,oa,T10377,Metal and Thin Film Mechanics,9,,not added
+NEO-SMART,Chemicals and coatings,oa,T11360,Flame retardant materials and properties,10,4: 1/1/1,not added
+NEO-SMART,Chemicals and coatings,oa,T12327,Various Chemistry Research Topics,11,,not added
+NEO-SMART,Chemicals and coatings,oa,T12930,Biomedical and Chemical Research,12,,not added
+NEO-SMART,Chemicals and coatings,oa,T13171,Polymer Science and PVC,13,4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T12163,Aerosol Filtration and Electrostatic Precipitation,14,,not added
+NEO-SMART,Chemicals and coatings,oa,T13217,Pigment Synthesis and Properties,15,3: 2/1/2,not added
+NEO-SMART,Chemicals and coatings,oa,T11511,Dyeing and Modifying Textile Fibers,16,4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T14184,Metallurgy and Material Science,19,,not added
+NEO-SMART,Chemicals and coatings,oa,T10192,Catalytic Processes in Materials Science,20,3: 1/2/1; 4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T13889,Advanced Materials and Semiconductor Technologies,21,3: 0/0/0; 4: 1/2/1,not added
+NEO-SMART,Chemicals and coatings,oa,T12938,Material Selection and Properties,22,,not added
+NEO-SMART,Chemicals and coatings,oa,T11472,Analytical Chemistry and Sensors,23,,not added
+NEO-SMART,Chemicals and coatings,oa,T10225,Essential Oils and Antimicrobial Activity,24,,not added
+NEO-SMART,Chemicals and coatings,oa,T13840,Chemical Safety and Risk Management,25,,not added
+NEO-SMART,Chemicals and coatings,oa,T12959,Engineering and Materials Science Studies,26,,not added
+NEO-SMART,Chemicals and coatings,oa,T13180,Chemistry and Chemical Engineering,27,,not added
+NEO-SMART,Chemicals and coatings,oa,T12570,Photopolymerization techniques and applications,28,3: 2/0/1,not added
+NEO-SMART,Chemicals and coatings,oa,T10721,Surfactants and Colloidal Systems,29,,not added
+NEO-SMART,Chemicals and coatings,oa,T13159,Structural mechanics and materials,30,3: 0/0/0; 4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T12299,Radiation Shielding Materials Analysis,31,3: 0/0/0; 4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T12274,Electrostatics and Colloid Interactions,32,,not added
+NEO-SMART,Chemicals and coatings,oa,T14303,Polymer Synthesis and Characterization,33,4: 1/1/1,not added
+NEO-SMART,Chemicals and coatings,oa,T12527,Chemistry and Stereochemistry Studies,35,3: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T13859,Organic Chemistry Synthesis Methods,36,3: 0/1/0,not added
+NEO-SMART,Chemicals and coatings,oa,T14055,Consumer Packaging Perceptions and Trends,37,,not added
+NEO-SMART,Chemicals and coatings,oa,T13477,Sustainable Design and Development,38,,not added
+NEO-SMART,Chemicals and coatings,oa,T11145,Epoxy Resin Curing Processes,39,4: 1/1/1,not added
+NEO-SMART,Chemicals and coatings,oa,T10806,Energetic Materials and Combustion,40,3: 1/0/1; 4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T10464,Crystal structures of chemical compounds,41,3: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T12195,Aerogels and thermal insulation,42,3: 0/0/0; 4: 0/1/0,not added
+NEO-SMART,Chemicals and coatings,oa,T11790,N-Heterocyclic Carbenes in Organic and Inorganic Chemistry,44,3: 1/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T13169,Consumer Perception and Purchasing Behavior,45,,not added
+NEO-SMART,Chemicals and coatings,oa,T11553,Acne and Rosacea Treatments and Effects,46,,not added
+NEO-SMART,Chemicals and coatings,oa,T12796,Dermatological and COVID-19 studies,47,,not added
+NEO-SMART,Chemicals and coatings,oa,T11831,Chemical Synthesis and Reactions,48,3: 2/1/2,not added
+NEO-SMART,Chemicals and coatings,oa,T11611,Cyclopropane Reaction Mechanisms,49,3: 1/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T13092,Environmental Chemistry and Analysis,50,,not added
+NEO-SMART,Chemicals and coatings,oa,T13921,Biological Stains and Phytochemicals,51,,not added
+NEO-SMART,Chemicals and coatings,oa,T10115,Corporate Social Responsibility Reporting,54,,not added
+NEO-SMART,Chemicals and coatings,oa,T11557,Lubricants and Their Additives,56,,added
+NEO-SMART,Chemicals and coatings,oa,T12416,Polymer Nanocomposite Synthesis and Irradiation,57,4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T13154,Legal and Regulatory Analysis,58,,not added
+NEO-SMART,Chemicals and coatings,oa,T10488,Nanocomposite Films for Food Packaging,59,,not added
+NEO-SMART,Chemicals and coatings,oa,T10354,Catalytic C–H Functionalization Methods,60,3: 1/1/1,not added
+NEO-SMART,Chemicals and coatings,oa,T13515,Cultural and Communication Design Research,61,,not added
+NEO-SMART,Chemicals and coatings,oa,T11784,CO2 Reduction Techniques and Catalysts,62,,not added
+NEO-SMART,Chemicals and coatings,oa,T14454,Polymer Science and Applications,63,4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T11493,Water Treatment and Disinfection,64,,not added
+NEO-SMART,Chemicals and coatings,oa,T12971,Material Properties and Processing,65,,not added
+NEO-SMART,Chemicals and coatings,oa,T14445,Transportation Safety and Impact Analysis,66,,not added
+NEO-SMART,Chemicals and coatings,oa,T14150,Biochemical and biochemical processes,67,,not added
+NEO-SMART,Chemicals and coatings,oa,T12071,Marine Biology and Environmental Chemistry,68,,not added
+NEO-SMART,Chemicals and coatings,oa,T11595,Textile materials and evaluations,69,4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T12897,Structural Analysis of Composite Materials,70,,not added
+NEO-SMART,Chemicals and coatings,oa,T10967,Carbon Dioxide Capture Technologies,71,3: 1/1/1,not added
+NEO-SMART,Chemicals and coatings,oa,T11972,Chromium effects and bioremediation,72,,not added
+NEO-SMART,Chemicals and coatings,oa,T12514,Fashion and Cultural Textiles,73,,not added
+NEO-SMART,Chemicals and coatings,oa,T12102,Fire effects on concrete materials,74,,not added
+NEO-SMART,Chemicals and coatings,oa,T13467,Drug-Induced Ocular Toxicity,75,,not added
+NEO-SMART,Chemicals and coatings,oa,T13023,Synthesis of Organic Compounds,76,3: 0/1/0,not added
+NEO-SMART,Chemicals and coatings,oa,T11320,Atmospheric Ozone and Climate,77,,not added
+NEO-SMART,Chemicals and coatings,oa,T10798,Crystallography and molecular interactions,78,,not added
+NEO-SMART,Chemicals and coatings,oa,T14068,Organic and Inorganic Chemical Reactions,79,3: 1/1/1,not added
+NEO-SMART,Chemicals and coatings,oa,T12669,Comparative International Legal Studies,80,,not added
+NEO-SMART,Chemicals and coatings,oa,T10219,Mechanical Behavior of Composites,81,,not added
+NEO-SMART,Chemicals and coatings,oa,T12240,Nanomaterials for catalytic reactions,82,3: 1/1/1,not added
+NEO-SMART,Chemicals and coatings,oa,T13338,Pharmacological Effects and Assays,83,,not added
+NEO-SMART,Chemicals and coatings,oa,T12496,Color perception and design,84,,not added
+NEO-SMART,Chemicals and coatings,oa,T12893,Organic Chemistry Cycloaddition Reactions,85,3: 1/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T11746,Inorganic and Organometallic Chemistry,86,3: 1/1/0,not added
+NEO-SMART,Chemicals and coatings,oa,T11224,Electromagnetic wave absorption materials,87,,not added
+NEO-SMART,Chemicals and coatings,oa,T11172,Dermatologic Treatments and Research,88,,not added
+NEO-SMART,Chemicals and coatings,oa,T11826,Ocular Infections and Treatments,89,,not added
+NEO-SMART,Chemicals and coatings,oa,T13325,Dye analysis and toxicity,90,,not added
+NEO-SMART,Chemicals and coatings,oa,T12208,Occupational exposure and asthma,91,,not added
+NEO-SMART,Chemicals and coatings,oa,T13604,"Adsorption, diffusion, and thermodynamic properties of materials",92,,not added
+NEO-SMART,Chemicals and coatings,oa,T10002,Advanced Chemical Physics Studies,93,,not added
+NEO-SMART,Chemicals and coatings,oa,T11386,Bee Products Chemical Analysis,94,,not added
+NEO-SMART,Chemicals and coatings,oa,T12084,Synthesis and properties of polymers,95,4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,oa,T11958,Dental Erosion and Treatment,96,,not added
+NEO-SMART,Chemicals and coatings,oa,T13809,"Philosophy, Health, and Society",97,,not added
+NEO-SMART,Chemicals and coatings,oa,T10060,Smoking Behavior and Cessation,98,,not added
+NEO-SMART,Chemicals and coatings,oa,T10461,Gas Sensing Nanomaterials and Sensors,99,,not added
+NEO-SMART,Chemicals and coatings,oa,T10347,Atmospheric aerosols and clouds,100,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13518,Architecture and Computational Design,2,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13307,Diverse Scientific and Engineering Research,3,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10806,Energetic Materials and Combustion,4,6: 0/0/0,not added
+NEO-SMART,AI/ML computational materials design,oa,T13917,Engineering and Material Science Research,5,6: 0/0/0,not added
+NEO-SMART,AI/ML computational materials design,oa,T11100,Intermetallics and Advanced Alloy Properties,6,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10384,Laser-Plasma Interactions and Diagnostics,7,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12100,Advanced Mathematical Modeling in Engineering,8,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13650,Computational Physics and Python Applications,9,,not added
+NEO-SMART,AI/ML computational materials design,oa,T14079,Mathematics Education and Programs,10,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10533,Teaching and Learning Programming,11,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10413,High-pressure geophysics and materials,12,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12959,Engineering and Materials Science Studies,13,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10592,Fusion materials and technologies,14,6: 1/1/1,not added
+NEO-SMART,AI/ML computational materials design,oa,T10339,Advanced Numerical Methods in Computational Mathematics,15,6: 1/1/1,not added
+NEO-SMART,AI/ML computational materials design,oa,T12044,Advanced Physical and Chemical Molecular Interactions,16,6: 1/1/1,not added
+NEO-SMART,AI/ML computational materials design,oa,T12378,Accounting Education and Careers,17,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10707,Cellular and Composite Structures,18,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11143,High Entropy Alloys Studies,19,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13683,"Architecture, Art, Education",20,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13020,Heat Transfer and Mathematical Modeling,21,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12931,Educational Methods and Outcomes,22,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11558,Composite Material Mechanics,23,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10204,Microstructure and mechanical properties,24,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10670,Aluminum Alloy Microstructure Properties,25,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10002,Advanced Chemical Physics Studies,26,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12522,Mathematics Education and Pedagogy,27,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11699,High-Velocity Impact and Material Behavior,28,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11245,Advanced Numerical Analysis Techniques,29,6: 0/1/0,not added
+NEO-SMART,AI/ML computational materials design,oa,T14138,Life Cycle Costing Analysis,30,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13772,Geomechanics and Mining Engineering,31,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10211,Computational Drug Discovery Methods,32,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13440,Electromagnetic Effects on Materials,33,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10130,Mathematics Education and Teaching Techniques,34,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10963,Advanced Optimization Algorithms Research,35,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10996,Computational Geometry and Mesh Generation,36,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11012,Gas Dynamics and Kinetic Theory,37,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10018,Advancements in Battery Materials,38,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10840,High Temperature Alloys and Creep,39,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12139,Advanced Thermodynamic Systems and Engines,40,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10247,Perovskite Materials and Applications,41,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13734,Advanced Computational Techniques and Applications,42,6: 0/0/0,not added
+NEO-SMART,AI/ML computational materials design,oa,T11367,Particle accelerators and beam dynamics,43,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12513,Rocket and propulsion systems research,44,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10054,Parallel Computing and Optimization Techniques,45,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13312,Mechanical and Thermal Properties Analysis,46,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12875,Thermal Expansion and Ionic Conductivity,47,6: 0/0/0,not added
+NEO-SMART,AI/ML computational materials design,oa,T10264,Asphalt Pavement Performance Evaluation,48,,not added
+NEO-SMART,AI/ML computational materials design,oa,T14211,Diverse academic research themes,49,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10566,Laser-Matter Interactions and Applications,50,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13123,Advances in Oncology and Radiotherapy,51,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13159,Structural mechanics and materials,52,6: 0/0/0,not added
+NEO-SMART,AI/ML computational materials design,oa,T12270,Microwave-Assisted Synthesis and Applications,53,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10132,Advanced ceramic materials synthesis,54,,not added
+NEO-SMART,AI/ML computational materials design,oa,T14097,Chemistry Education and Research,55,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11751,Lattice Boltzmann Simulation Studies,56,6: 0/0/0,not added
+NEO-SMART,AI/ML computational materials design,oa,T12105,Hygrothermal properties of building materials,57,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13523,"Mathematics, Computing, and Information Processing",58,,not added
+NEO-SMART,AI/ML computational materials design,oa,T14204,Railway Systems and Materials Science,59,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11126,Metallurgical Processes and Thermodynamics,60,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10717,Aluminum Alloys Composites Properties,61,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10358,Advanced Radiotherapy Techniques,62,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12056,Markov Chains and Monte Carlo Methods,63,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12299,Radiation Shielding Materials Analysis,64,6: 0/0/0,not added
+NEO-SMART,AI/ML computational materials design,oa,T10093,Nuclear physics research studies,65,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10642,Atmospheric-Pressure Plasma Applications,66,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12179,Art Education and Development,67,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12228,Coordination Chemistry and Organometallics,68,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12560,Nuclear Engineering Thermal-Hydraulics,69,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13236,Geotechnical and construction materials studies,70,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10512,Orthopaedic implants and arthroplasty,71,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13129,Material Properties and Applications,72,6: 0/0/0,not added
+NEO-SMART,AI/ML computational materials design,oa,T11682,Advanced Condensed Matter Physics,73,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10938,Phase Change Materials Research,74,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10597,Nuclear reactor physics and engineering,75,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11195,Simulation Techniques and Applications,76,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11176,Radiation Therapy and Dosimetry,77,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11301,Advanced Surface Polishing Techniques,78,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12099,Advanced materials and composites,79,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11206,Model Reduction and Neural Networks,80,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10726,Career Development and Diversity,81,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12940,Structural Engineering and Materials Analysis,82,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12821,Geological Formations and Processes Exploration,83,,not added
+NEO-SMART,AI/ML computational materials design,oa,T14263,Professional Masters Programs Analysis,84,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12699,Electromagnetic Launch and Propulsion Technology,85,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10700,Metal Forming Simulation Techniques,86,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13862,"Soil, Finite Element Methods",87,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13856,Advanced Power Generation Technologies,88,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11636,Artificial Intelligence in Healthcare and Education,89,,not added
+NEO-SMART,AI/ML computational materials design,oa,T14254,Digital Media and Visual Art,90,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13190,Engineering and Environmental Studies,91,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11087,Solidification and crystal growth phenomena,92,6: 1/1/1,not added
+NEO-SMART,AI/ML computational materials design,oa,T14096,Advancements in Materials Engineering,93,,not added
+NEO-SMART,AI/ML computational materials design,oa,T14363,Optical properties and cooling technologies in crystalline materials,94,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13812,AI and HR Technologies,95,,not added
+NEO-SMART,AI/ML computational materials design,oa,T11044,Particle Detector Development and Performance,96,,not added
+NEO-SMART,AI/ML computational materials design,oa,T10732,Laser Material Processing Techniques,97,,not added
+NEO-SMART,AI/ML computational materials design,oa,T14296,Climate Change and Sustainable Development,98,,not added
+NEO-SMART,AI/ML computational materials design,oa,T13771,Advanced Research in Science and Engineering,99,,not added
+NEO-SMART,AI/ML computational materials design,oa,T12168,Health and Medical Research Impacts,100,,not added
+NEO-SMART,Metals,cpc,B23P19/00,"Machines for simply fitting together or separating metal parts or objects, or metal and non-metal parts, whether or not involving some deformation; Tools or devices therefor so far as not provided for in other classes",1,1: 0/0/1,not added
+NEO-SMART,Metals,cpc,B23P15/00,Making specific metal objects by operations not covered by a single other subclass or a group in this subclass,2,1: 1/1/2,not added
+NEO-SMART,Metals,cpc,B23P5/00,"Setting gems or the like on metal parts, e.g. diamonds on tools",4,1: 0/0/0,not added
+NEO-SMART,Metals,cpc,B23P6/00,Restoring or reconditioning objects,5,1: 1/1/2,not added
+NEO-SMART,Metals,cpc,C01F5/00,Compounds of magnesium,6,,not added
+NEO-SMART,Metals,cpc,C01F7/00,Compounds of aluminium,8,,not added
+NEO-SMART,Metals,cpc,B23P9/00,"Treating or finishing surfaces mechanically, with or without calibrating, primarily to resist wear or impact, e.g. smoothing or roughening turbine blades or bearings; Features of such surfaces not otherwise provided for, their treatment being unspecified",10,1: 1/2/2,not added
+NEO-SMART,Metals,cpc,B23P13/00,Making metal objects by operations essentially involving machining but not covered by a single other subclass,11,1: 1/1/2,not added
+NEO-SMART,Metals,cpc,B23P17/00,"Metal-working operations, not covered by a single other subclass or another group in this subclass",12,1: 1/1/2,not added
+NEO-SMART,Metals,cpc,C01F15/00,Compounds of thorium,16,,not added
+NEO-SMART,Metals,cpc,C01F13/00,Compounds of radium,21,,not added
+NEO-SMART,Metals,cpc,B23H11/00,"Auxiliary apparatus or details, not otherwise provided for",23,1: 1/1/1,not added
+NEO-SMART,Metals,cpc,B23P25/00,"Auxiliary treatment of workpieces, before or during machining operations, to facilitate the action of the tool or the attainment of a desired final condition of the work, e.g. relief of internal stress",28,1: 1/2/2,not added
+NEO-SMART,Metals,cpc,B23P11/00,Connecting or disconnecting metal parts or objects by metal-working techniques not otherwise provided for,29,1: 1/1/2,not added
+NEO-SMART,Metals,cpc,B65D7/00,"Containers having bodies formed by interconnecting or uniting two or more rigid, or substantially rigid, components made wholly or mainly of metal",40,,not added
+NEO-SMART,Metals,cpc,B21G1/00,Making needles used for performing operations,41,1: 1/1/1,not added
+NEO-SMART,Metals,cpc,C01D17/00,"Rubidium, caesium or francium compounds",42,,not added
+NEO-SMART,Metals,cpc,B23H5/00,Combined machining,43,1: 1/2/1,not added
+NEO-SMART,Metals,cpc,C01F1/00,"Methods of preparing compounds of the metals beryllium, magnesium, aluminium, calcium, strontium, barium, radium, thorium, or the rare earths, in general",44,,not added
+NEO-SMART,Metals,cpc,B21G5/00,Making pins or nails with attached caps or with coated heads,50,1: 1/1/1,not added
+NEO-SMART,Metals,cpc,B23P21/00,"Machines for assembling a multiplicity of different parts to compose units, with or without preceding or subsequent working of such parts, e.g. with program control",51,1: 0/0/1,not added
+NEO-SMART,Metals,cpc,B21L11/00,Making chains or chain links of special shape,52,1: 1/1/1,not added
+NEO-SMART,Metals,cpc,C23D17/00,De-enamelling,56,1: 0/0/1,not added
+NEO-SMART,Metals,cpc,B65D63/00,"Flexible elongated elements, e.g. straps, for bundling or supporting articles",57,,not added
+NEO-SMART,Metals,cpc,C01G1/00,"Methods of preparing compounds of metals not covered by subclasses C01B, C01C, C01D, or C01F, in general",62,,not added
+NEO-SMART,Metals,cpc,B23P23/00,Machines or arrangements of machines for performing specified combinations of different metal-working operations not covered by a single other subclass,66,1: 1/1/1,not added
+NEO-SMART,Metals,cpc,C01D1/00,"Oxides or hydroxides of sodium, potassium or alkali metals in general",73,,not added
+NEO-SMART,Metals,cpc,B21L5/00,"Making chains or chain links by working the starting material in such a way that integral, i.e. jointless, chains links are formed",75,1: 1/1/1,not added
+NEO-SMART,Metals,cpc,B21L9/00,"Making chains or chain links, the links being composed of two or more different parts, e.g. drive chains",76,1: 1/1/1,not added
+NEO-SMART,Metals,cpc,B21L1/00,"Making chains or chain links by bending workpieces of rod, wire, or strip to form links of oval or other simple shape",77,1: 1/1/1,not added
+NEO-SMART,Metals,cpc,C01G3/00,Compounds of copper,79,,not added
+NEO-SMART,Metals,cpc,B23H7/00,Processes or apparatus applicable to both electrical discharge machining and electrochemical machining,81,1: 1/2/2,not added
+NEO-SMART,Metals,cpc,C01F3/00,Compounds of beryllium,83,,not added
+NEO-SMART,Metals,cpc,C01F17/00,Compounds of rare earth metals,91,,not added
+NEO-SMART,Metals,cpc,C01G39/00,Compounds of molybdenum,92,,not added
+NEO-SMART,Metals,cpc,C01G49/00,Compounds of iron,93,,not added
+NEO-SMART,Polymers,cpc,F16G1/00,Driving-belts,1,,not added
+NEO-SMART,Polymers,cpc,C09J167/00,Adhesives based on polyesters obtained by reactions forming a carboxylic ester link in the main chain; Adhesives based on derivatives of such polymers,2,2: 2/1/2,not added
+NEO-SMART,Polymers,cpc,C09D145/00,"Coating compositions based on homopolymers or copolymers of compounds having no unsaturated aliphatic radicals in a side chain, and having one or more carbon-to-carbon double bonds in a carbocyclic or in a heterocyclic system; Coating compositions based on derivatives of such polymers",3,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,D06N1/00,"Linoleum , e.g. linoxyn, polymerised or oxidised resin",4,2: 1/0/1,not added
+NEO-SMART,Polymers,cpc,F16G5/00,"V-belts, i.e. belts of tapered cross-section",5,,not added
+NEO-SMART,Polymers,cpc,C09J145/00,"Adhesives based on homopolymers or copolymers of compounds having no unsaturated aliphatic radicals in a side chain, and having one or more carbon-to-carbon double bonds in a carbocyclic or in a heterocyclic system; Adhesives based on derivatives of such polymers",6,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09J135/00,"Adhesives based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by a carboxyl radical, and containing at least another carboxyl radical in the molecule, or of salts, anhydrides, esters, amides, imides or nitriles thereof; Adhesives based on derivatives of such polymers",7,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09J125/00,"Adhesives based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by an aromatic carbocyclic ring; Adhesives based on derivatives of such polymers",8,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,D06N7/00,"Flexible sheet materials not otherwise provided for, e.g. textile threads, filaments, yarns or tow, glued on macromolecular material",9,2: 1/0/1,not added
+NEO-SMART,Polymers,cpc,C09J171/00,Adhesives based on polyethers obtained by reactions forming an ether link in the main chain; Adhesives based on derivatives of such polymers,11,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,D06N5/00,"Roofing materials comprising a fibrous web coated with bitumen or another polymer, e.g. pitch",13,2: 0/0/0,not added
+NEO-SMART,Polymers,cpc,C09J165/00,Adhesives based on macromolecular compounds obtained by reactions forming a carbon-to-carbon link in the main chain; Adhesives based on derivatives of such polymers,14,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09J151/00,Adhesives based on graft polymers in which the grafted component is obtained by reactions only involving carbon-to-carbon unsaturated bonds; Adhesives based on derivatives of such polymers,15,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09J161/00,Adhesives based on condensation polymers of aldehydes or ketones; Adhesives based on derivatives of such polymers,19,2: 2/1/2,not added
+NEO-SMART,Polymers,cpc,C09J139/00,"Adhesives based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by a single or double bond to nitrogen or by a heterocyclic ring containing nitrogen; Adhesives based on derivatives of such polymers",20,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09J131/00,"Adhesives based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by an acyloxy radical of a saturated carboxylic acid, of carbonic acid, or of a haloformic acid; Adhesives based on derivatives of such polymers",21,2: 2/1/2,not added
+NEO-SMART,Polymers,cpc,A41F3/00,Braces,24,,not added
+NEO-SMART,Polymers,cpc,C09D171/00,Coating compositions based on polyethers obtained by reactions forming an ether link in the main chain; Coating compositions based on derivatives of such polymers,25,2: 2/1/2,not added
+NEO-SMART,Polymers,cpc,A47C5/00,Chairs of special materials,27,,not added
+NEO-SMART,Polymers,cpc,B65D11/00,"Containers having bodies formed by interconnecting or uniting two or more rigid, or substantially rigid, components made wholly or mainly of plastics material",29,,not added
+NEO-SMART,Polymers,cpc,D06N3/00,"Artificial leather, oilcloth or other material obtained by covering fibrous webs with macromolecular material, e.g. resins, rubber or derivatives thereof",32,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09J181/00,"Adhesives based on macromolecular compounds obtained by reactions forming in the main chain of the macromolecule a linkage containing sulfur, with or without nitrogen, oxygen, or carbon only; Adhesives based on polysulfones; Adhesives based on derivatives of such polymers",34,2: 2/0/1,not added
+NEO-SMART,Polymers,cpc,C09J155/00,"Adhesives based on homopolymers or copolymers, obtained by polymerisation reactions only involving carbon-to-carbon unsaturated bonds, not provided for in groups C09J123/00 - C09J153/00",36,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09J137/00,"Adhesives based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by a heterocyclic ring containing oxygen; Adhesives based on derivatives of such polymers",37,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09J141/00,"Adhesives based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by a bond to sulfur or by a heterocyclic ring containing sulfur; Adhesives based on derivatives of such polymers",40,2: 2/0/1,not added
+NEO-SMART,Polymers,cpc,C09D125/00,"Coating compositions based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by an aromatic carbocyclic ring; Coating compositions based on derivatives of such polymers",41,2: 2/1/2,not added
+NEO-SMART,Polymers,cpc,D07B1/00,Constructional features of ropes or cables,44,,not added
+NEO-SMART,Polymers,cpc,C09D165/00,Coating compositions based on macromolecular compounds obtained by reactions forming a carbon-to-carbon link in the main chain; Coating compositions based on derivatives of such polymers,46,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09D135/00,"Coating compositions based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by a carboxyl radical, and containing at least another carboxyl radical in the molecule, or of salts, anhydrides, esters, amides, imides or nitriles thereof; Coating compositions based on derivatives of such polymers",49,2: 2/1/2,not added
+NEO-SMART,Polymers,cpc,C09J157/00,Adhesives based on unspecified polymers obtained by reactions only involving carbon-to-carbon unsaturated bonds,50,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09D161/00,Coating compositions based on condensation polymers of aldehydes or ketones; Coating compositions based on derivatives of such polymers,52,2: 2/1/2,not added
+NEO-SMART,Polymers,cpc,C09J129/00,"Adhesives based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by an alcohol, ether, aldehydo, ketonic, acetal, or ketal radical; Adhesives based on hydrolysed polymers of esters of unsaturated alcohols with saturated carboxylic acids; Adhesives based on derivatives of such polymers",53,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,F16L47/00,Connecting arrangements or other fittings specially adapted to be made of plastics or to be used with pipes made of plastics,55,,not added
+NEO-SMART,Polymers,cpc,B60C9/00,Reinforcements or ply arrangement of pneumatic tyres,56,,not added
+NEO-SMART,Polymers,cpc,Y10S525/00,Synthetic resins or natural rubbers -- part of the class 520 series,57,,not added
+NEO-SMART,Polymers,cpc,C09J143/00,"Adhesives based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and containing boron, silicon, phosphorus, selenium, tellurium, or a metal; Adhesives based on derivatives of such polymers",58,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09J173/00,"Adhesives based on macromolecular compounds obtained by reactions forming a linkage containing oxygen or oxygen and carbon in the main chain, not provided for in groups C09J159/00 - C09J171/00; Adhesives based on derivatives of such polymers",60,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,F16L11/00,"Hoses, i.e. flexible pipes",61,,not added
+NEO-SMART,Polymers,cpc,B29D5/00,Producing elements of slide fasteners; Combined making and attaching of elements of slide fasteners,62,2: 0/0/0,not added
+NEO-SMART,Polymers,cpc,C09D139/00,"Coating compositions based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by a single or double bond to nitrogen or by a heterocyclic ring containing nitrogen; Coating compositions based on derivatives of such polymers",63,2: 2/1/2,not added
+NEO-SMART,Polymers,cpc,C09D151/00,Coating compositions based on graft polymers in which the grafted component is obtained by reactions only involving carbon-to-carbon unsaturated bonds; Coating compositions based on derivatives of such polymers,64,2: 2/1/2,not added
+NEO-SMART,Polymers,cpc,C09D157/00,Coating compositions based on unspecified polymers obtained by reactions only involving carbon-to-carbon unsaturated bonds,65,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,B32B23/00,"Layered products comprising a layer of cellulosic plastic substances , i.e. substances obtained by chemical modification of cellulose, e.g. cellulose ethers, cellulose esters, viscose",68,2: 1/1/1,not added
+NEO-SMART,Polymers,cpc,C09D155/00,"Coating compositions based on homopolymers or copolymers, obtained by polymerisation reactions only involving carbon-to-carbon unsaturated bonds, not provided for in groups C09D123/00 - C09D153/00",70,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,C09D173/00,"Coating compositions based on macromolecular compounds obtained by reactions forming a linkage containing oxygen or oxygen and carbon in the main chain, not provided for in groups C09D159/00 - C09D171/00; Coating compositions based on derivatives of such polymers",72,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,F16G9/00,"Ropes or cables specially adapted for driving, or for being driven by, pulleys or other gearing elements",74,,not added
+NEO-SMART,Polymers,cpc,A44B17/00,Press-button or snap fasteners,76,,not added
+NEO-SMART,Polymers,cpc,C09D181/00,"Coating compositions based on macromolecular compounds obtained by reactions forming in the main chain of the macromolecule a linkage containing sulfur, with or without nitrogen, oxygen, or carbon only; Coating compositions based on polysulfones; Coating compositions based on derivatives of such polymers",79,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,B29D23/00,Producing tubular articles,80,2: 1/1/1,not added
+NEO-SMART,Polymers,cpc,C09D131/00,"Coating compositions based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by an acyloxy radical of a saturated carboxylic acid, of carbonic acid, or of a haloformic acid; Coating compositions based on derivatives of such polymers",84,2: 2/1/2,not added
+NEO-SMART,Polymers,cpc,C09J127/00,"Adhesives based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by a halogen; Adhesives based on derivatives of such polymers",86,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,A45B13/00,Umbrellas made of paper,88,,not added
+NEO-SMART,Polymers,cpc,C09J187/00,"Adhesives based on unspecified macromolecular compounds, obtained otherwise than by polymerisation reactions only involving unsaturated carbon-to-carbon bonds",92,2: 2/1/1,not added
+NEO-SMART,Polymers,cpc,Y10S526/00,Synthetic resins or natural rubbers -- part of the class 520 series,95,,not added
+NEO-SMART,Polymers,cpc,B65H57/00,Guides for filamentary materials; Supports therefor,97,,not added
+NEO-SMART,Polymers,cpc,C10M119/00,Lubricating compositions characterised by the thickener being a macromolecular compound,99,,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M141/00,"Lubricating compositions characterised by the additive being a mixture of two or more compounds covered by more than one of the main groups C10M125/00 - C10M139/00, each of these compounds being essential",68,3: 2/1/2,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M111/00,"Lubrication compositions characterised by the base-material being a mixture of two or more compounds covered by more than one of the main groups C10M101/00 - C10M109/00, each of these compounds being essential",77,3: 1/0/1,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M157/00,"Lubricating compositions characterised by the additive being a mixture of two or more macromolecular compounds covered by more than one of the main groups C10M143/00 - C10M155/00, each of these compounds being essential",78,3: 1/0/1,not added
+NEO-SMART,Chemicals and coatings,cpc,A62D7/00,"Composition of materials for transparent parts of gas-masks, respirators, breathing bags, or helmets",79,,not added
+NEO-SMART,Chemicals and coatings,cpc,C09G3/00,Ski waxes,80,,not added
+NEO-SMART,Chemicals and coatings,cpc,A62D5/00,Composition of materials for coverings or clothing affording protection against harmful chemical agents,82,,not added
+NEO-SMART,Chemicals and coatings,cpc,C03C21/00,"Treatment of glass, not in the form of fibres or filaments, by diffusing ions or metals in the surface",84,4: 1/1/1,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M125/00,Lubricating compositions characterised by the additive being an inorganic material,85,3: 2/1/1,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M169/00,"Lubricating compositions characterised by containing as components a mixture of at least two types of ingredient selected from base-materials, thickeners or additives, covered by the preceding groups, each of these compounds being essential",87,3: 1/1/1,not added
+NEO-SMART,Chemicals and coatings,cpc,B21F19/00,Metallic coating of wire,88,,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M113/00,Lubricating compositions characterised by the thickening agent being an inorganic material,89,3: 1/0/1,not added
+NEO-SMART,Chemicals and coatings,cpc,C03C27/00,Joining pieces of glass to pieces of other inorganic material; Joining glass to glass other than by fusing,90,4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M123/00,"Lubricating compositions characterised by the thickener being a mixture of two or more compounds covered by more than one of the main groups C10M113/00 - C10M121/00, each of these compounds being essential",91,3: 1/0/1,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M139/00,Lubricating compositions characterised by the additive being an organic non-macromolecular compound containing atoms of elements not provided for in groups C10M127/00 - C10M137/00,92,3: 2/1/2,not added
+NEO-SMART,Chemicals and coatings,cpc,C03C15/00,"Surface treatment of glass, not in the form of fibres or filaments, by etching",93,4: 0/1/1,not added
+NEO-SMART,Chemicals and coatings,cpc,C08K13/00,"Use of mixtures of ingredients not covered by one single of the preceding main groups, each of these compounds being essential",94,,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M161/00,"Lubricating compositions characterised by the additive being a mixture of a macromolecular compound and a non-macromolecular compound, each of these compounds being essential",95,3: 1/0/1,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M131/00,Lubricating compositions characterised by the additive being an organic non-macromolecular compound containing halogen,96,3: 2/1/2,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M101/00,Lubricating compositions characterised by the base-material being a mineral or fatty oil,97,3: 1/1/1,not added
+NEO-SMART,Chemicals and coatings,cpc,A61L26/00,"Chemical aspects of, or use of materials for, wound dressings or bandages in liquid, gel or powder form",98,,not added
+NEO-SMART,Chemicals and coatings,cpc,C03C29/00,Joining metals with the aid of glass,99,4: 0/0/0,not added
+NEO-SMART,Chemicals and coatings,cpc,C10M117/00,Lubricating compositions characterised by the thickener being a non-macromolecular carboxylic acid or salt thereof,100,3: 1/0/2,not added
+NEO-SMART,AI/ML computational materials design,cpc,B05C13/00,"Means for manipulating or holding work, e.g. for separate articles",2,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G06N20/00,Machine learning,3,6: 1/1/1,not added
+NEO-SMART,AI/ML computational materials design,cpc,B05C15/00,Enclosures for apparatus; Booths,4,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N11/00,"Investigating flow properties of materials, e.g. viscosity, plasticity; Analysing materials by determining flow properties",5,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B31F1/00,"Mechanical deformation without removing material, e.g. in combination with laminating",6,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D01D1/00,Treatment of filament-forming or like material,7,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D03D7/00,"Woven fabrics designed to be resilient, i.e. to recover from compressive stress",8,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D03D21/00,Lappet- or swivel-woven fabrics,9,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D01D13/00,Complete machines for producing artificial threads,10,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G06N3/00,Computing arrangements based on biological models,11,6: 1/1/1,not added
+NEO-SMART,AI/ML computational materials design,cpc,C14B11/00,"Finishing the edges of leather pieces, e.g. by folding, by burning",12,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D03D31/00,"Lappet, swivel or other looms for forming embroidery-like decoration on fabrics",13,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D01D10/00,"Physical treatment of artificial filaments or the like during manufacture, i.e. during a continuous production process before the filaments have been collected",14,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G06N7/00,Computing arrangements based on specific mathematical models,15,6: 1/1/1,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H27/00,"Special constructions, e.g. surface features, of feed or guide rollers for webs",17,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D01B5/00,Hackling or heckling machines,18,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B63B71/00,Designing vessels; Predicting their performance,19,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B31F7/00,Processes not otherwise provided for,20,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D01D11/00,Other features of manufacture,21,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N3/00,Investigating strength properties of solid materials by application of mechanical stress,22,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H13/00,Lifting the ends of piles to facilitate the formation of overlapped piles,23,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N35/00,Automatic analysis not limited to methods or materials provided for in any single one of groups G01N1/00 - G01N33/00; Handling materials therefor,24,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D06C25/00,"Treating selvedges or other edges, e.g. stiffening",25,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B05D5/00,"Processes for applying liquids or other fluent materials to surfaces to obtain special surface effects, finishes or structures",26,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B21D49/00,Sheathing or stiffening objects,27,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H61/00,Applications of devices for metering predetermined lengths of running material,28,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H41/00,Machines for separating superposed webs,29,,not added
+NEO-SMART,AI/ML computational materials design,cpc,C14B7/00,Special leathers and their manufacture,30,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G06N5/00,Computing arrangements using knowledge-based models,31,6: 1/1/1,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N5/00,"Analysing materials by weighing, e.g. weighing small particles separated from a gas or liquid",32,,not added
+NEO-SMART,AI/ML computational materials design,cpc,C14B3/00,Milling leather,33,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G06C5/00,Non-functional elements,34,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H45/00,Folding thin material,35,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B05D7/00,"Processes, other than flocking, specially adapted for applying liquids or other fluent materials to particular surfaces or for applying particular liquids or other fluent materials",36,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H73/00,"Stripping waste material from cores or formers, e.g. to permit their re-use",37,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N9/00,Investigating density or specific gravity of materials; Analysing materials by determining density or specific gravity,38,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N21/00,"Investigating or analysing materials by the use of optical means, i.e. using sub-millimetre waves, infrared, visible or ultraviolet light",39,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D03D37/00,Circular looms,40,,not added
+NEO-SMART,AI/ML computational materials design,cpc,C14B15/00,Mechanical treatment of furs,41,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D06C19/00,Breaking or softening of fabrics,42,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D03D19/00,Gauze or leno-woven fabrics,43,,not added
+NEO-SMART,AI/ML computational materials design,cpc,C14B19/00,"Hand tools specially adapted for the treatment of hides, skins, or leather in the manufacture of leather and furs",44,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H47/00,Unfolding thin limp material,45,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B21D13/00,"Corrugating sheet metal, rods or profiles; Bending sheet metal, rods or profiles into wave form",46,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H21/00,Apparatus for splicing webs,47,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G06T19/00,Manipulating three-dimensional [3D] models or images for computer graphics,48,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B28B1/00,Producing shaped prefabricated articles from the material,49,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D03D9/00,Open-work fabrics,50,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D01B3/00,Mechanical removal of impurities from animal fibres,51,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B81C1/00,Manufacture or treatment of devices or systems in or on a substrate,52,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B44F7/00,Designs imitating three-dimensional [3D] effects,53,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N7/00,Analysing materials by measuring the pressure or volume of a gas or vapour,54,,not added
+NEO-SMART,AI/ML computational materials design,cpc,C14B13/00,Shredding hides or leather,55,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H65/00,Securing material to cores or formers,56,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N19/00,Investigating materials by mechanical methods,57,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B43K15/00,"Assembling, finishing, or repairing pens",58,,not added
+NEO-SMART,AI/ML computational materials design,cpc,C03B18/00,Shaping glass in contact with the surface of a liquid,59,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B21D5/00,"Bending sheet metal along straight lines, e.g. to form simple curves",60,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H11/00,Feed tables,61,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G06T9/00,Image coding,62,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B21D41/00,Application of procedures in order to alter the diameter of tube ends,63,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D03D33/00,"Multiple looms, i.e. two or more looms assembled together, whether or not they have mechanisms in common",64,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G06F30/00,Computer-aided design [CAD],65,6: 1/1/1,not added
+NEO-SMART,AI/ML computational materials design,cpc,G06T13/00,Animation,66,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B68F3/00,Machines or equipment specially adapted for saddle-making,67,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B31C9/00,"Simultaneous forming of cylindrical and conical shapes by winding separate webs, e.g. forming bottles",68,,not added
+NEO-SMART,AI/ML computational materials design,cpc,C14B9/00,Making driving belts or other leather belts or strips,69,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B05C1/00,"Apparatus in which liquid or other fluent material is applied to the surface of the work by contact with a member carrying the liquid or other fluent material, e.g. a porous member loaded with a liquid to be applied as a coating",70,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B31C5/00,Making tubes or pipes without using mandrels,71,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B21D22/00,"Shaping without cutting, by stamping, spinning, or deep-drawing",72,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B21D47/00,"Making rigid structural elements or units, e.g. honeycomb structures",73,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D03D17/00,Woven fabrics having elastic or stretch properties due to manner of weaving,74,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B21D33/00,"Special measures in connection with working metal foils, e.g. gold foils",75,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B21D26/00,"Shaping without cutting otherwise than using rigid devices or tools or yieldable or resilient pads, i.e. applying fluid pressure or magnetic forces",76,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D06B13/00,"Treatment of textile materials with liquids, gases or vapours with aid of vibration",77,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N1/00,Sampling; Preparing specimens for investigation,78,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D05C15/00,Making pile fabrics or articles having similar surface features by inserting loops into a base material,79,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H18/00,Winding webs,80,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G06G5/00,Devices in which the computing operation is performed by means of fluid-pressure elements,81,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65B47/00,"Apparatus or devices for forming pockets or receptacles in or from sheets, blanks, or webs, comprising essentially a die into which the material is pressed or a folding die through which the material is moved",82,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D06Q1/00,Decorating textiles,83,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B21F41/00,Making umbrella frames or members from wire,84,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H29/00,Delivering or advancing articles from machines; Advancing articles to or into piles,85,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B05C7/00,Apparatus specially designed for applying liquid or other fluent material to the inside of hollow work,86,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B27J5/00,Mechanical working of cork,87,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N13/00,"Investigating surface or boundary effects, e.g. wetting power; Investigating diffusion effects; Analysing materials by determining surface, boundary, or diffusion effects",88,,not added
+NEO-SMART,AI/ML computational materials design,cpc,A43D59/00,Machines for rasping the lasting-margins of shoes which are sewn through,89,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N24/00,"Investigating or analyzing materials by the use of nuclear magnetic resonance, electron paramagnetic resonance or other spin effects",90,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65B1/00,"Packaging fluent solid material, e.g. powders, granular or loose fibrous material, loose masses of small articles, in individual containers or receptacles, e.g. bags, sacks, boxes, cartons, cans, or jars",91,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H85/00,"Recirculating articles, i.e. feeding each article to, and delivering it from, the same machine work-station more than once",92,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D21B1/00,Fibrous raw materials or their mechanical treatment,93,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B21D15/00,Corrugating tubes,94,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D01B7/00,Obtaining silk fibres or filaments,95,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D01D5/00,"Formation of filaments, threads, or the like",96,,not added
+NEO-SMART,AI/ML computational materials design,cpc,B65H15/00,Overturning articles,97,,not added
+NEO-SMART,AI/ML computational materials design,cpc,D06C11/00,"Teasing, napping or otherwise roughening or raising pile of textile fabrics",98,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N22/00,"Investigating or analysing materials by the use of microwaves or radio waves, i.e. electromagnetic waves with a wavelength of one millimetre or more",99,,not added
+NEO-SMART,AI/ML computational materials design,cpc,G01N15/00,"Investigating characteristics of particles; Investigating permeability, pore-volume or surface-area of porous materials",100,,not added

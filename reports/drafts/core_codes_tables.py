@@ -8,7 +8,7 @@ R = Path(__file__).resolve().parents[2]; D = R / "data/processed"
 rd = lambda p: list(csv.DictReader(open(D / p, encoding="utf-8")))
 prof = [r for r in rd("tech_profile_v4.csv") if r["tier"] == "core"]
 order = {"1": "Metals", "2": "Polymers", "3": "Chemicals", "4": "Coatings", "5": "Life cycle", "6": "AI/ML"}
-why = lambda r: "whole section" if "stage A" in r["basis"] else "score " + "/".join(r[f"score{k}"][:1] for k in (1, 2, 3))
+why = lambda r: r["basis"] if r["basis"].startswith("added") else "whole section" if "stage A" in r["basis"] else "score " + "/".join(r[f"score{k}"][:1] for k in (1, 2, 3))
 def rows(kind):
     out = []
     for r in prof:

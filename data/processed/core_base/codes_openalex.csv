@@ -48,7 +48,9 @@ Polymers,T10810,Polymer composites and self-healing,topic,whole section
 Polymers,T10859,Polymer Surface Interaction Studies,topic,score 2/2/2
 Polymers,T11145,Epoxy Resin Curing Processes,topic,whole section
 Polymers,T11360,Flame retardant materials and properties,topic,whole section
+Polymers,T11379,Rheology and Fluid Dynamics Studies,topic,"added: v3.1 embeddings, rank 26 of 100, LLM check"
 Polymers,T11471,Block Copolymer Self-Assembly,topic,score 3/3/3
+Polymers,T11608,Dielectric materials and actuators,topic,"added: v3.1 embeddings, rank 11 of 100, LLM check"
 Polymers,T11686,Dendrimers and Hyperbranched Polymers,topic,whole section
 Polymers,T12084,Synthesis and properties of polymers,topic,whole section
 Polymers,T12416,Polymer Nanocomposite Synthesis and Irradiation,topic,whole section
@@ -61,6 +63,7 @@ Polymers,T14318,Polydiacetylene-based materials and applications,topic,score 2/2
 Polymers,T14454,Polymer Science and Applications,topic,whole section
 Chemicals,T10353,Zeolite Catalysis and Synthesis,topic,score 2/2/2
 Chemicals,T10495,Catalysts for Methane Reforming,topic,score 3/3/3
+Chemicals,T11557,Lubricants and Their Additives,topic,"added: v3.1 embeddings, rank 56 of 100, LLM check"
 Chemicals,T11593,Carbon dioxide utilization in catalysis,topic,score 2/2/2
 Chemicals,T11825,Catalysis and Oxidation Reactions,topic,score 3/2/3
 Chemicals,T12112,Ammonia Synthesis and Nitrogen Reduction,topic,score 2/2/2
