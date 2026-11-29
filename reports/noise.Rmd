@@ -20,7 +20,7 @@ papers <- read_csv(here("data", "processed", "core_base", "papers.csv"), show_co
 patents <- read_csv(here("data", "processed", "core_base", "patents.csv"), show_col_types = FALSE)
 flags <- read_csv(here("data", "processed", "core_base", "paper_flags.csv"), show_col_types = FALSE) |> filter(in_base)
 effect <- read_csv(here("data", "processed", "core_base", "paper_flags_effect.csv"), show_col_types = FALSE)
-n_base <- sum(papers$in_base); n_pat <- sum(patents$in_base); n_weld <- sum(patents$in_base & patents$flag_welding)
+n_base <- sum(papers$in_base); n_pat <- sum(patents$in_base)
 wilson <- function(k, n, z = 1.96) { p <- k/n; d <- 1 + z^2/n; m <- (p + z^2/(2*n))/d; h <- z*sqrt(p*(1-p)/n + z^2/(4*n^2))/d
   sprintf("%.0f%% (%.0f–%.0f%%)", 100*p, 100*(m-h), 100*(m+h)) }
 line <- function(label, d) { v <- d$about_the_grant_technologies; n <- length(v)
@@ -35,30 +35,32 @@ The core base of NEO-SMART has **`r n_base` papers** and **`r n_pat` patents**, 
 - **Papers:** the primary topic is among the [core codes](methodology.html#version-4); an article, review, conference paper
   or chapter up to 2025; an author at a partner in the region; at least one leading researcher (an author with five or more
   such papers).
-- **Patents:** the first CPC code is among the core codes; owned by a partner; an inventor in the region; granted 2021–2025.
+- **Patents:** the first CPC code is among the core codes; owned by a partner; an inventor in the region; granted 2021–2025; not a welding patent
+  (removed after the check below).
 
 The rule lets some off-topic works in. We keep them, so that every work follows the same rule, and report them here.
 
 ## How precise is the base? {#precision}
 
 30 random papers and 30 random patents: is the work about the technologies named in the grant?
-In brackets, the 95% interval.
+In brackets, the 95% interval. The patents were drawn before welding was removed: 7 of the 30 were welding, the other 23 are
+shown as patents of the base.
 
 ::: {.no-sort}
 
 ```{r precision}
-kable(bind_rows(line("Papers", pa), line("Patents", pt), line("Patents without welding", filter(pt, !flag_welding))))
+kable(bind_rows(line("Papers", pa), line("Patents", filter(pt, !flag_welding))))
 ```
 
 :::
 
-`r off` of the `r nrow(pa)` papers are off topic: `r wilson(off, nrow(pa))`. All off-topic patents are welding equipment and
-software. In the whole base, `r n_weld` of the `r n_pat` patents are marked as welding.
+`r off` of the `r nrow(pa)` papers are off topic: `r wilson(off, nrow(pa))`. All off-topic patents were welding equipment and
+software, and none of the welding patents was clearly on topic, so welding is out of the base (59 patents; `r n_pat` remain).
 
 ::: {.no-sort}
 
 ```{r by-group}
-kable(bind_rows(line("Tyre patents", filter(pt, flag_tyres)), line("Welding patents", filter(pt, flag_welding)),
+kable(bind_rows(line("Tyre patents", filter(pt, flag_tyres)), line("Welding patents (removed)", filter(pt, flag_welding)),
                 line("Other patents", filter(pt, !flag_tyres, !flag_welding))))
 ```
 

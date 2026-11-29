@@ -3,7 +3,6 @@ TRUE,4,12312432,"Actinic radiation curable polymeric mixtures, cured polymeric m
 TRUE,4,12435406,Activation of self-passivating metals using reagent coatings for low temperature nitrocarburization in the presence of oxygen-containing gas,2025,SWAGELOK COMPANY,Swagelok,FALSE,C23C8/02,inventional,Metals; Coatings,C23C8; C21D,FALSE,FALSE,TRUE
 TRUE,4,12371516,"Aged lanthanide-based catalyst systems and their use in the preparation of cis-1,4-polydienes",2025,Bridgestone Corporation,Bridgestone,FALSE,C08F136/06,inventional,Polymers,C08F; C08L,TRUE,FALSE,TRUE
 TRUE,4,12410274,Anionic dispersion polymerization process to make random copolymer rubber,2025,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08F297/044,inventional,Polymers,C08F,TRUE,FALSE,TRUE
-TRUE,4,12337425,Arc welding adjustable short circuit threshold,2025,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,12187844,Block copolymers of lactones and poly(propylene fumarate),2025,The University of Akron,University of Akron,FALSE,C08G63/52,inventional,Polymers,C08G; C08L,FALSE,FALSE,TRUE
 TRUE,4,12286563,Butyl rubber based pressure sensitive adhesives,2025,Avery Dennison Corporation,Avery Dennison,FALSE,C09J123/22,inventional,Polymers,C09J123,FALSE,FALSE,TRUE
 TRUE,4,12421402,Coating compositions containing low molecular weight chitosan composition,2025,SWIMC LLC,Sherwin-Williams,TRUE,C09D7/65,inventional,Coatings,C09D; C08K; C08L,FALSE,FALSE,TRUE
@@ -14,12 +13,10 @@ TRUE,4,12480002,Direct-to-metal coating composition,2025,SWIMC LLC,Sherwin-Willi
 TRUE,4,12404608,Dyeable fabric comprising melt-spun thermoplastic polyurethane fibers,2025,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,D01F6/70,inventional,Polymers,D01F6,FALSE,FALSE,TRUE
 TRUE,4,12503559,Elastomeric nanocomposite hydrogels,2025,CASE WESTERN RESERVE UNIVERSITY,Case Western Reserve University,FALSE,C08J3/075,inventional,Polymers,C08J; C08K; C08L,FALSE,FALSE,TRUE
 TRUE,4,12187870,Electrically conductive polymer adhesives with complex dimensional filters,2025,The University of Akron,University of Akron,FALSE,C08K13/04,inventional,Polymers,C08K; C08J,FALSE,FALSE,TRUE
-TRUE,4,12202084,Electrode metal preheating for arc start improvement,2025,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/186,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,12371774,Enhanced activation of self-passivating metals,2025,SWAGELOK COMPANY,Swagelok,FALSE,C23C8/02,inventional,Metals; Coatings,C23C8,FALSE,FALSE,TRUE
 TRUE,4,12509556,Functionalized hydrogenated interpolymer with non-hydrogenated segment,2025,Bridgestone Corporation,Bridgestone,FALSE,C08G77/18,inventional,Polymers,C08G; C08K,TRUE,FALSE,TRUE
 TRUE,4,12258474,"Functionalized polymer, rubber composition and pneumatic tire",2025,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,C08L9/06,inventional,Polymers,C08L; C07F7; C08C; C08F,TRUE,FALSE,TRUE
 TRUE,4,12319804,High internal phase emulsion foam having cellulose nanoparticles,2025,The Procter & Gamble Company; Case Western Reserve University,Case Western Reserve University,FALSE,C08J9/0061,inventional,Polymers,C08J; C08F,FALSE,FALSE,TRUE
-TRUE,4,12427596,Hybrid projected and streaming pulse welding,2025,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/092,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,12240994,"Low environmental impact, non-flammable aerosol coatings",2025,SWIMC LLC,Sherwin-Williams,TRUE,C09D5/021,inventional,Coatings,C09D; B05D1,FALSE,FALSE,TRUE
 TRUE,4,12351773,Lubricious thermoplastic compounds and thermoplastic articles made therefrom,2025,Avient Corporation,Avient Corporation,FALSE,C08L75/08,inventional,Polymers,C08L; C08G; C08K,FALSE,FALSE,TRUE
 TRUE,4,12378327,Method of making a silica/cellulose hybrid,2025,The Goodyear Tire & Rubber Company,Goodyear Tire & Rubber,FALSE,C08B15/05,inventional,Polymers,C08B15; C08J; C08L; C09C1; C09C3,TRUE,FALSE,TRUE
@@ -45,7 +42,6 @@ TRUE,4,12240981,Rubber tire compound containing IPN-promoting resin,2025,THE GOO
 TRUE,4,12281489,Swimming pool with composite wall,2025,"Wilbar International, Inc.; Avient Corporation",Avient Corporation,FALSE,B29C70/682,inventional,Polymers,B29C70,FALSE,FALSE,TRUE
 TRUE,4,12503578,Syndiotactic polybutadiene in non-tire applications,2025,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08L9/00,inventional,Polymers,C08L; C08K,TRUE,FALSE,TRUE
 TRUE,4,12297347,Synthesis and characterization of well defined poly(propylene fumarate) and poly (ethylene glycol) block copolymers,2025,The University of Akron,University of Akron,FALSE,C08L67/025,inventional,Polymers,C08L; C08G; C08J,FALSE,FALSE,TRUE
-TRUE,4,12194574,System and method for adapting break point for short circuit welding,2025,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/092,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,12479964,"System and method for polymer synthesis, rubber formulation, and characterization",2025,Bridgestone Corporation,Bridgestone,FALSE,C08J3/2053,inventional,Polymers,C08J; C08L,TRUE,FALSE,TRUE
 TRUE,4,12331188,Temperature stable polymeric blends for use in non-pneumatic tires,2025,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,B29B7/007,inventional,Polymers,B29B7; C08L; C08K,TRUE,FALSE,TRUE
 TRUE,4,12215231,Tire tread rubber composition,2025,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08L7/00,inventional,Polymers,C08L; C08C,TRUE,FALSE,TRUE
@@ -56,7 +52,6 @@ TRUE,4,12351717,Tread rubber composition with majority renewable content,2025,TH
 TRUE,4,12331224,Two-part epoxy compositions for adherent coatings of storage articles,2025,SWIMC LLC,Sherwin-Williams,TRUE,C08G59/245,inventional,Polymers,C08G; C09J163; B05D7,FALSE,FALSE,TRUE
 TRUE,4,12330187,UV-overprotecting iridescent colored contact lenses,2025,The University of Akron,University of Akron,FALSE,B05D3/002,inventional,Coatings,B05D3; B05D1; C23C18,FALSE,FALSE,TRUE
 TRUE,4,12338367,Water-based coating compositions for scuff and scratch resistance,2025,SWIMC LLC,Sherwin-Williams,TRUE,C09D7/65,inventional,Coatings,C09D,FALSE,FALSE,TRUE
-TRUE,4,12350763,Welding system device detection,2025,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0956,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11926688,"Actinic radiation curable polymeric mixtures, cured polymeric mixtures and related processes",2024,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08F290/048,inventional,Polymers,C08F; B29C64; C08K,TRUE,FALSE,TRUE
 TRUE,4,11885027,Activation of self-passivating metals using reagent coatings for low temperature nitrocarburization,2024,SWAGELOK COMPANY,Swagelok,FALSE,C23C8/02,inventional,Metals; Coatings,C23C8,FALSE,FALSE,TRUE
 TRUE,4,12138852,Additive manufacturing cartridges and processes for producing cured polymeric products by additive manufacturing,2024,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,B29C64/124,inventional,Polymers,B29C64,TRUE,FALSE,TRUE
@@ -69,9 +64,7 @@ TRUE,4,11866604,Coating compositions including urethane alkyd and acrlic latex r
 TRUE,4,11917802,Conductive long fiber thermoplastic compounds for electromagnetic shielding,2024,Avient Corporation,Avient Corporation,FALSE,B29B9/06,inventional,Polymers,B29B9; B29B7; C08K,FALSE,FALSE,TRUE
 TRUE,4,12006422,"Coupled polymer products, methods of making and compositions containing",2024,Bridgestone Corporation,Bridgestone,FALSE,C08L21/00,inventional,Polymers,C08L; C08C; C08F; C08K,TRUE,FALSE,TRUE
 TRUE,4,12173116,Degradable polymer structures from carbon dioxide and olefin and corresponding method,2024,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C08G63/08,inventional,Polymers,C08G,FALSE,FALSE,TRUE
-TRUE,4,11964346,Dual wire welding or additive manufacturing system and method,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0017,inventional,Metals,B23K9; B22F; Y02P10,FALSE,TRUE,TRUE
 TRUE,4,12000058,"Electrochemically produced materials, devices and methods for production",2024,CASE WESTERN RESERVE UNIVERSITY,Case Western Reserve University,FALSE,C25D1/04,inventional,Metals,C25D1; D01D5,FALSE,FALSE,TRUE
-TRUE,4,11897061,Engine driven welder,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1006,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,12104259,"Erosive wear and corrosion resistant coatings including metal carbide, metal boride, metal nitride, and corresponding methods",2024,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C23C8/40,inventional,Metals; Coatings,C23C8; C23C12; C09D,FALSE,FALSE,TRUE
 TRUE,4,11859315,Fabrication of multifunctional BN fine fibers by force spinning method,2024,United States of America as Represented by the Administrator of National Aeronautics and Space Administration,NASA Glenn Research Center,TRUE,D01D5/18,inventional,Polymers,D01D5; D01F6,FALSE,FALSE,TRUE
 TRUE,4,11987690,Fatty acid-modified vegetable oils in rubber compositions and tires,2024,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,C08K5/09,inventional,Polymers,C08K; C08L,TRUE,FALSE,TRUE
@@ -85,7 +78,6 @@ TRUE,4,12018173,High physical durability coating compositions,2024,SWIMC LLC,She
 TRUE,4,11859272,In situ alloying of Cu—Cr—Nb alloys using selective laser melting,2024,United States of America as Represented by the Administrator of National Aeronautics and Space Administration,NASA Glenn Research Center,TRUE,C22C9/00,inventional,Metals,C22C; B22F,FALSE,FALSE,TRUE
 TRUE,4,12173171,Low migration UV-LED curable ink formulations,2024,Avery Dennison Corporation,Avery Dennison,FALSE,C09D11/40,inventional,Coatings,C09D,FALSE,FALSE,TRUE
 TRUE,4,12109773,Method and apparatus for forming an apex,2024,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,B29C48/07,inventional,Polymers,B29C48,TRUE,FALSE,TRUE
-TRUE,4,11980976,Method for a welding sequencer,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0956,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,12091474,Method for producing polydienes with reduced cold flow,2024,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08F136/06,inventional,Polymers,C08F; C08K; C08L,TRUE,FALSE,TRUE
 TRUE,4,11858821,Method of silica pretreatment,2024,The Goodyear Tire & Rubber Company,Goodyear Tire & Rubber,FALSE,C01B33/18,inventional,Chemicals,C01B33; C09C1; B01J31; C08K,TRUE,FALSE,TRUE
 TRUE,4,11993000,Methods of using thermoplastic polyurethanes in fused deposition modeling and systems and articles thereof,2024,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,B29C64/118,inventional,Polymers,B29C64; C08J; C08L,FALSE,FALSE,TRUE
@@ -99,8 +91,6 @@ TRUE,4,11912901,Polymer latex for matte films,2024,SWIMC LLC,Sherwin-Williams,TR
 TRUE,4,11932759,Polymer-filler composites with guayule rubber,2024,Bridgestone Corporation,Bridgestone,FALSE,C08L7/00,inventional,Polymers,C08L; C08J,TRUE,FALSE,TRUE
 TRUE,4,12180323,Polymerization catalyst composition and method of employing same,2024,"Bridgestone Corporation; Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08F4/545,inventional,Polymers,C08F,TRUE,FALSE,TRUE
 TRUE,4,11920054,Reactive extrusion of hydrophobically modified urethane thickeners and methods of manufacturing the same,2024,SWIMC LLC,Sherwin-Williams,TRUE,C08G18/757,inventional,Polymers,C08G; C09D,FALSE,FALSE,TRUE
-TRUE,4,11969834,Real time resistance monitoring of an arc welding circuit,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,12168268,Reduction of droplet size for CO,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/093,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,12043735,Resin modified oil extended rubber,2024,The Goodyear Tire & Rubber Company,Goodyear Tire & Rubber,FALSE,C08L7/00,inventional,Polymers,C08L,TRUE,FALSE,TRUE
 TRUE,4,12018154,Rubber composition offering high stiffness and low hysteresis,2024,The Goodyear Tire & Rubber Company,Goodyear Tire & Rubber,FALSE,C08L9/06,inventional,Polymers,C08L,TRUE,FALSE,TRUE
 TRUE,4,11999830,Rubber compositions containing carbon black and whey protein,2024,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08J5/005,inventional,Polymers,C08J; C08K; C08L,TRUE,FALSE,TRUE
@@ -109,15 +99,11 @@ TRUE,4,11912798,Rubber with backbone and end-group functionalization,2024,THE GO
 TRUE,4,12104038,Silica reinforced rubber,2024,The Goodyear Tire & Rubber Company,Goodyear Tire & Rubber,FALSE,C08K3/06,inventional,Polymers,C08K; C08L,TRUE,FALSE,TRUE
 TRUE,4,12157795,Synthesis of Mg(BHT),2024,The University of Akron,University of Akron,FALSE,C08G63/823,inventional,Polymers,C08G; B01J31,FALSE,FALSE,TRUE
 TRUE,4,11981777,Synthesis of hyperbranched polymethacrylates and polyacrylates by a haloinimer approach,2024,The University of Akron,University of Akron,FALSE,C08G83/005,inventional,Polymers,C08G; C08F; C09D,FALSE,FALSE,TRUE
-TRUE,4,11897060,Systems and methods for welding torch weaving,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,12162974,Thermoplastic polyurethanes with high moisture vapor transmission and low water absorption,2024,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C08G18/4238,inventional,Polymers,C08G; C08L; D01D5; D01F6,FALSE,FALSE,TRUE
-TRUE,4,11969835,Tip saver for a welding system,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/073,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11970610,Tire rubber composition using pyrazalone-based compound,2024,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,C08L7/00,inventional,Polymers,C08L; C08K,TRUE,FALSE,TRUE
 TRUE,4,11958107,Tundish funnel,2024,Cleveland-Cliffs Steel Properties Inc.,Cleveland-Cliffs Inc.,FALSE,B22D41/54,inventional,Metals,B22D,FALSE,FALSE,TRUE
 TRUE,4,12065588,Two stage methods for processing adhesives and related compositions,2024,Avery Dennison Corporation,Avery Dennison,FALSE,C09J133/08,inventional,Polymers,C09J133; C08F,FALSE,FALSE,TRUE
 TRUE,4,11932774,Waterborne isocyanate-free polyurethane epoxy hybrid coatings,2024,The University of Akron,University of Akron,FALSE,C09D175/12,inventional,Coatings,C09D; C08G,FALSE,FALSE,TRUE
-TRUE,4,11931835,Welding system for mitigating gun damage in pulsed arc welding,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/09,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,11931832,Welding system with wire electrode contact detection,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,12054610,Wire coat rubber composition for a tire and a tire comprising a wire coat rubber composition,2024,The Goodyear Tire & Rubber Company,Goodyear Tire & Rubber,FALSE,C08L7/00,inventional,Polymers,C08L; C09D,TRUE,FALSE,TRUE
 TRUE,4,11773238,Accelerator for the vulcanization of rubbery polymers,2023,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,C08K13/02,inventional,Polymers,C08K; C08L,TRUE,FALSE,TRUE
 TRUE,4,11679988,Ammonia synthesis using plasma-produced electrons,2023,Case Western Reserve University,Case Western Reserve University,FALSE,C01C1/022,inventional,Chemicals,Y02P20; C25B1; C01C1,FALSE,FALSE,TRUE
@@ -125,8 +111,6 @@ TRUE,4,11674885,Apparatus and methods to detect and assess microorganism influen
 TRUE,4,11752480,Apparatus for enclosing a chemical looping process,2023,The Babcock & Wilcox Company,Babcock & Wilcox,FALSE,B01J8/24,inventional,Chemicals,C01B3; B01J8,FALSE,FALSE,TRUE
 TRUE,4,11684944,Application apparatus for a coatings material,2023,SWIMC LLC,Sherwin-Williams,TRUE,B05C1/0808,inventional,Coatings,B05C1,FALSE,FALSE,TRUE
 TRUE,4,11802337,Atmospheric pressure plasma based fabrication process of printable electronics and functional coatings,2023,United States of America represented by the Administrator of NASA,NASA Glenn Research Center,TRUE,C23C16/453,inventional,Coatings,C23C16; B05D3; B05D1,FALSE,FALSE,TRUE
-TRUE,4,11554449,Brazed electrode for plasma cutting torch,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K35/22,inventional,Metals,B23K1; B23K35,FALSE,TRUE,TRUE
-TRUE,4,11738410,Brazed electrode for plasma cutting torch,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K35/22,inventional,Metals,B23K35; B23K1,FALSE,TRUE,TRUE
 TRUE,4,11649538,Chemical activation of self-passivating metals,2023,Swagelok Company,Swagelok,FALSE,C23C8/02,inventional,Metals; Coatings,C21D; C23C8,FALSE,FALSE,TRUE
 TRUE,4,11673989,Chemical and stain resistant thermoplastic polyurethane composition,2023,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C08G18/4277,inventional,Polymers,C08G; C08L,FALSE,FALSE,TRUE
 TRUE,4,11560487,Coating compositions containing low molecular weight chitosan composition,2023,SWIMC LLC,Sherwin-Williams,TRUE,C09D7/65,inventional,Coatings,C09D; C08K; C08L,FALSE,FALSE,TRUE
@@ -146,7 +130,6 @@ TRUE,4,11739402,Magnetic particles or wires for electrical machinery,2023,THE UN
 TRUE,4,11597838,Matted polyamide-pud,2023,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C08G69/44,inventional,Polymers,C08G; C09J175; C08J; C08L; C09D; C08F,FALSE,FALSE,TRUE
 TRUE,4,11685806,Melt processable thermoplastic polyurethane-urea elastomers,2023,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C08G18/7671,inventional,Polymers,C08G; C08J; B29C48; B29B9,FALSE,FALSE,TRUE
 TRUE,4,11685095,Method and apparatus for forming tire components using a coextruded strip,2023,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,B29C48/49,inventional,Polymers,B29C48,TRUE,FALSE,TRUE
-TRUE,4,11623294,Methods and systems using a smart torch with positional tracking in robotic welding,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/126,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11717877,Methods for fabrication of an electrode delivery system,2023,Case Western Reserve University,Case Western Reserve University,FALSE,B21F9/002,inventional,Metals,B21F,FALSE,FALSE,TRUE
 TRUE,4,11673990,Methods of using thermoplastic polyurethanes in selective laser sintering and systems and articles thereof,2023,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C08G18/48,inventional,Polymers,C08G; B29C64; C08L,FALSE,FALSE,TRUE
 TRUE,4,11773494,Modified oxide surface treatment layer for alloys and corresponding methods,2023,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C23C30/005,inventional,Metals; Coatings,C22C; C23C30; C01B21; C23C8,FALSE,FALSE,TRUE
@@ -159,7 +142,6 @@ TRUE,4,11820845,Polyamine additive,2023,"Lubrizol Advanced Materials, Inc.",Lubr
 TRUE,4,11584808,Polymerization catalyst composition and method of employing same,2023,"BRIDGESTONE CORPORATION; Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08F4/545,inventional,Polymers,C08F,TRUE,FALSE,TRUE
 TRUE,4,11718698,"Polyolefin grafted polydiene polymers, and methods of making and using same",2023,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08F279/02,inventional,Polymers,C08G; C08L; C08F; C08K,TRUE,FALSE,TRUE
 TRUE,4,11834526,Processes for the removal of rubber from non-,2023,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08C3/02,inventional,Polymers,C08G; C08C; C08L; C08J,TRUE,FALSE,TRUE
-TRUE,4,11623292,Real time resistance monitoring of an arc welding circuit,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11773230,Refresh agent,2023,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08J7/065,inventional,Polymers,C08J; C08K; C08L; C08C; B32B25,TRUE,FALSE,TRUE
 TRUE,4,11827769,Reinforcement of elastomers by reactive ionic surfactant,2023,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C08K5/521,inventional,Polymers,C08J; C08K; B29B7; C08L,FALSE,FALSE,TRUE
 TRUE,4,11834573,Resin-extended rubber and process for preparing,2023,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08L9/00,inventional,Polymers,C08J; C08L; C08K; C08F,TRUE,FALSE,TRUE
@@ -176,16 +158,11 @@ TRUE,4,11597790,Synthesis of isoprene-butadiene copolymer rubbers,2023,THE GOODY
 TRUE,4,11591428,Synthesis of low molecular weight tapered styrene-butadiene copolymer and its use in tires,2023,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08F236/10,inventional,Polymers,C08F; C08L; C08K,TRUE,FALSE,TRUE
 TRUE,4,11767380,System and method for processing guayule rubber,2023,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,C08F36/08,inventional,Polymers,C08C; C08F,TRUE,FALSE,TRUE
 TRUE,4,11565235,System and method for removing contaminants,2023,YOUNGSTOWN STATE UNIVERSITY,Youngstown State University,FALSE,B01J20/226,inventional,Chemicals,B01J20; C07F7,FALSE,FALSE,TRUE
-TRUE,4,11731209,System and method providing rapid decay of peak pulse current,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/092,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,11731208,Systems and methods providing dynamic bead spacing and weave fill in additive manufacturing,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0216,inventional,Metals,B23K9; Y02P10,FALSE,TRUE,TRUE
 TRUE,4,11639409,"Terminal-functionalized polymer, rubber composition containing same and related processes",2023,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08F257/02,inventional,Polymers,C08L; C08K; C08F; C08C,TRUE,FALSE,TRUE
 TRUE,4,11827737,Thermoplastic polyurethanes with high moisture vapor transmission and low water absorption,2023,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C08G18/4238,inventional,Polymers,D01F6; D01D5; C08G; C08L,FALSE,FALSE,TRUE
 TRUE,4,11718763,Tung oil-based non-lapping water-compatible wood stain,2023,The Sherwin-Williams Company,Sherwin-Williams,FALSE,C09D15/00,inventional,Coatings,C09D; C08F; C08L; C08K; C09K23,FALSE,FALSE,TRUE
-TRUE,4,11673202,Welding system and method of welding,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1075,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11261279,"Actinic radiation curable polymeric mixtures, cured polymeric mixtures and related processes",2022,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08F290/048,inventional,Polymers,B29C64; C08F; C08K,TRUE,FALSE,TRUE
-TRUE,4,11529697,Additive manufacturing using aluminum-containing wire,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/044,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11504741,Aligned boron nitride nanotube films,2022,CLEVELAND STATE UNIVERSITY,Cleveland State University,FALSE,B05D7/24,inventional,Coatings,B05D7; C01B21; B05D3,FALSE,FALSE,TRUE
-TRUE,4,11426824,Aluminum-containing welding electrode,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K35/3093,inventional,Metals,B23K35; B23K9,FALSE,TRUE,TRUE
 TRUE,4,11401440,Amino alkoxy-modified silsesquioxane adhesives for adhering steel alloy to rubber,2022,"BRIDGESTONE CORPORATION; Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C09D183/08,inventional,Coatings,C09D; C08L; C08G; C09J183,TRUE,FALSE,TRUE
 TRUE,4,11267930,Antimicrobial thermoplastic polyuethanes,2022,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C08G18/6415,inventional,Polymers,C08L; C08G; C08K; C09D,FALSE,FALSE,TRUE
 TRUE,4,11485062,Apparatus for forming an encapsulated strip,2022,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,B29C48/304,inventional,Polymers,B29C48,TRUE,FALSE,TRUE
@@ -197,11 +174,6 @@ TRUE,4,11230132,Composition comprising directly written metal features and metho
 TRUE,4,11396589,Coupled uracil compound for vinyl chloride polymer resins,2022,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C08K5/3462,inventional,Polymers,C08K,FALSE,FALSE,TRUE
 TRUE,4,11518904,Curable coating compositions,2022,SWIMC LLC,Sherwin-Williams,TRUE,C09D133/12,inventional,Coatings,C09D; C08K; C08L,FALSE,FALSE,TRUE
 TRUE,4,11421048,Dual activated microgel,2022,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C08F2/18,inventional,Polymers,C08F,FALSE,FALSE,TRUE
-TRUE,4,11484960,Dual wire welding or additive manufacturing contact tip and diffuser,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/123,inventional,Metals,B23K35; B23K9,FALSE,TRUE,TRUE
-TRUE,4,11285557,Dual wire welding or additive manufacturing system,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B23K9; B23H1; B23K35,FALSE,TRUE,TRUE
-TRUE,4,11440121,Dual wire welding or additive manufacturing system and method,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/123,inventional,Metals,B23K35; B23K9,FALSE,TRUE,TRUE
-TRUE,4,11498146,Dual wire welding or additive manufacturing system and method,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/042,inventional,Metals,B23K9; B22F; Y02P10; B29C64,FALSE,TRUE,TRUE
-TRUE,4,11504788,Dual wire welding or additive manufacturing system and method,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/067,inventional,Metals,B23K9; B22F; Y02P10,FALSE,TRUE,TRUE
 TRUE,4,11306406,"Electrochemical processing of materials, methods and production",2022,Case Western Reserve University,Case Western Reserve University,FALSE,C25D1/18,inventional,Metals,B05D1; C25D1; D01D5,FALSE,FALSE,TRUE
 TRUE,4,11473183,Enhanced activation of self-passivating metals,2022,Swagelok Company,Swagelok,FALSE,C23C8/02,inventional,Metals; Coatings,C23C8,FALSE,FALSE,TRUE
 TRUE,4,11383180,Fractionator for separating solubilized rubber from a co-solvent based miscella and related processes,2022,BRIDGESTONE CORPORATION,Bridgestone,FALSE,B01D11/02,inventional,Chemicals,C08C; B01D11; C07B63,TRUE,FALSE,TRUE
@@ -211,12 +183,10 @@ TRUE,4,11492426,"Functionalized polymer, rubber composition and pneumatic tire",
 TRUE,4,11230622,"High cis-1,4 block copolymers of polybutadiene and polyisoprene",2022,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08F293/00,inventional,Polymers,C08F; C08K; C08L,TRUE,FALSE,TRUE
 TRUE,4,11414726,Inhibitor-containing metal particles by mechanical alloying,2022,THE UNIVERSITY OF AKRON,University of Akron,FALSE,B22F9/04,inventional,Metals,B22F,FALSE,FALSE,TRUE
 TRUE,4,11359090,Matted polyamide-pud,2022,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C08G69/44,inventional,Polymers,C09J175; C08G; C09D; C08L; C08J; C08F,FALSE,FALSE,TRUE
-TRUE,4,11453077,Method and system of using a consumable and a heat source with a weld puddle,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/095,inventional,Metals,B23K9; B23K35,FALSE,TRUE,TRUE
 TRUE,4,11517962,Method for making small diameter nickel-titanium metal alloy balls,2022,United States of America represented by the Administrator of NASA,NASA Glenn Research Center,TRUE,C22C1/0433,inventional,Metals,B22F; C22C,FALSE,FALSE,TRUE
 TRUE,4,11459345,Method for the synthesis of asymmetric polysulfides,2022,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,C07F7/0801,inventional,Chemicals,C08G; C07F7,TRUE,FALSE,TRUE
 TRUE,4,11352455,"Method of making a functionalized elastomer, elastomer, rubber composition and tire",2022,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,C08F136/04,inventional,Polymers,C08F; C08L,TRUE,FALSE,TRUE
 TRUE,4,11285660,Method of making relaxor ferroelectric fluoropolymers,2022,ARKEMA FRANCE; Case Western Reserve University,Case Western Reserve University,FALSE,B29C55/005,inventional,Polymers,C08F; C08J; B29C55,FALSE,FALSE,TRUE
-TRUE,4,11229953,Methods and systems for additive manufacturing,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/044,inventional,Metals,Y02P10; B22F; B23K9,FALSE,TRUE,TRUE
 TRUE,4,11332556,"Methods of making polymers with reduced tack, and rubber compositions incorporating these polymers",2022,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,C08F8/42,inventional,Polymers,C08F; C08L; C08C; C08G,TRUE,FALSE,TRUE
 TRUE,4,11472089,Mixing element having projections defining channels of varying width and depth for extrusion operations,2022,Case Western Reserve University,Case Western Reserve University,FALSE,B29C48/402,inventional,Polymers,B29C48,FALSE,FALSE,TRUE
 TRUE,4,11364656,Multilayer polymer composite constructs,2022,Case Western Reserve University,Case Western Reserve University,FALSE,B29B9/04,inventional,Polymers,B29B9; B32B27,FALSE,FALSE,TRUE
@@ -236,25 +206,14 @@ TRUE,4,11535687,Silica-filled rubber composition and method for making the same,
 TRUE,4,11225543,Softening thermoplastic polyurethanes using ionomer technology,2022,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C08G18/10,inventional,Polymers,C08G,FALSE,FALSE,TRUE
 TRUE,4,11254766,Surfactant responsive emulsion polymerized micro-gels,2022,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C08F220/20,inventional,Polymers,C08F,FALSE,FALSE,TRUE
 TRUE,4,11492317,Synthesis of bio-based polyols from epoxidized cardanol and epoxidized triglyceride by using thiol-containing reagents,2022,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C07C39/10,inventional,Chemicals,C08G; C07C29; C07C37; C07C39,FALSE,FALSE,TRUE
-TRUE,4,11267068,"Systems and methods for real time, long distance, remote welding",2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1087,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,11305366,Systems and methods providing dynamic bead spacing and weave fill in additive manufacturing,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0216,inventional,Metals,B23K9; Y02P10,FALSE,TRUE,TRUE
-TRUE,4,11370051,Time-based short circuit response,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11499038,Tread composition and tire produced by using the same,2022,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08L9/06,inventional,Polymers,C08L,TRUE,FALSE,TRUE
 TRUE,4,11312884,Two stage methods for processing adhesives and related compositions,2022,Avery Dennison Corporation,Avery Dennison,FALSE,C09J133/08,inventional,Polymers,C08F; C09J133,FALSE,FALSE,TRUE
 TRUE,4,11313012,Ultra-high strength and corrosion resistant aluminum alloys via a combination of alloying elements and associated process,2022,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C22C1/1084,inventional,Metals,C22C; B22F,FALSE,FALSE,TRUE
 TRUE,4,11396570,Urethane acrylic hybrid polymer dispersion with robust dry/wet adhesion and basecoats prepared therefrom,2022,SWIMC LLC,Sherwin-Williams,TRUE,C08F283/006,inventional,Polymers,C09D; C08F; C08G,FALSE,FALSE,TRUE
-TRUE,4,11453078,Use of mobile communication devices as user interface for welding equipment and systems,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1087,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11225580,Using quaternary amine additives to improve water separation,2022,The Lubrizol Corporation,Lubrizol Corporation,FALSE,C09D5/084,inventional,Coatings,C08K; C09D,FALSE,FALSE,TRUE
-TRUE,4,11224930,Weld sequencer part and statistical limits analyzer,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,11267066,Weld signature analysis for weld quality determination,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,11247291,Welding electrode wires having alkaline earth metals,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1735,inventional,Metals,B23K9; B23K35,FALSE,TRUE,TRUE
-TRUE,4,11338382,Welding equipment security,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,11426813,Welding or additive manufacturing dual wire drive system,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,11504787,Welding or additive manufacturing dual wire drive system,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B23K9; B23K35,FALSE,TRUE,TRUE
 TRUE,4,11459447,Wire coat rubber composition for a tire and a tire comprising a wire coat rubber composition,2022,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,C08L7/00,inventional,Polymers,C08L; C09D,TRUE,FALSE,TRUE
 TRUE,4,11097531,Additive manufacturing cartridges and processes for producing cured polymeric products by additive manufacturing,2021,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,B29C64/124,inventional,Polymers,B29C64,TRUE,FALSE,TRUE
 TRUE,4,10883024,"Adhesive acrylate-olefin copolymers, methods for producing same and compositions utilizing same",2021,Avery Dennison Corporation,Avery Dennison,FALSE,C09J133/12,inventional,Polymers,C08K; C09J133; Y02P20; Y02W30,FALSE,FALSE,TRUE
-TRUE,4,11110536,Apparatus and method for welding with AC waveform,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/093,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11130869,Aqueous copolymer coating compositions for industrial and construction applications,2021,"Lubrizol Advanced Materials, Inc.",Lubrizol Corporation,TRUE,C09D5/002,inventional,Coatings,C08G; C09D; C08J; C08L,FALSE,FALSE,TRUE
 TRUE,4,10968303,Biomimetic synthetic rubber and methods for controlling its physical properties through backbone double bond stereochemistry by monomer selection and end group modification,2021,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C08F238/00,inventional,Polymers,C08F; C08G,FALSE,FALSE,TRUE
 TRUE,4,11193030,COC polymer compounds for 3D printing,2021,Avient Corporation; Spyder3D LLC,Avient Corporation,FALSE,C08F210/04,inventional,Polymers,C08F; B29C64; C09D; C08L,FALSE,FALSE,TRUE
@@ -281,16 +240,11 @@ TRUE,4,11142596,High molecular weight polyisobutylenes and polyisobutylene netwo
 TRUE,4,11028195,Hydroxyaryl functionalized polymers,2021,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08F212/24,inventional,Polymers,C08F; C08L; Y02P20; C08C; C08K,TRUE,FALSE,TRUE
 TRUE,4,11117987,Hydroxyaryl functionalized polymers,2021,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08F212/24,inventional,Polymers,C08K; Y02P20; C08F; C08C; C08L,TRUE,FALSE,TRUE
 TRUE,4,11155716,Icephobic coating composition,2021,SWIMC LLC,Sherwin-Williams,TRUE,C09D5/00,inventional,Coatings,C09D; C08K,FALSE,FALSE,TRUE
-TRUE,4,11110546,Laser hot wire welding of multi-layered structures,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0026,inventional,Metals,B23K35; B23K9,FALSE,TRUE,TRUE
 TRUE,4,11000830,Low cost immobilized amine regenerable solid sorbents,2021,THE UNIVERSITY OF AKRON,University of Akron,FALSE,B01J20/3289,inventional,Chemicals,B01J20,FALSE,FALSE,TRUE
 TRUE,4,10934611,Low temperature carburization under soft vacuum,2021,Swagelok Company,Swagelok,FALSE,C23C8/20,inventional,Metals; Coatings,C23C8,FALSE,FALSE,TRUE
-TRUE,4,11198191,Manual welding apparatus having an automatic wire retract method,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1336,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11066735,"Metal carburization process to produce a uniform, concentrated solid solution of interstitial carbon workpiece and articles made from same",2021,Case Western Reserve University,Case Western Reserve University,FALSE,C23C8/22,inventional,Metals; Coatings,C21D; C23F17; C23C8; C23G1,FALSE,FALSE,TRUE
-TRUE,4,10888944,Method and system of using consumable with weld puddle,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/095,inventional,Metals,B23K35; B23K9,FALSE,TRUE,TRUE
 TRUE,4,11033963,Method for making small diameter nickel-titanium metal alloy balls,2021,United States of America represented by the Administrator of NASA,NASA Glenn Research Center,TRUE,C22C1/0433,inventional,Metals,C22C; B22F,FALSE,FALSE,TRUE
-TRUE,4,11007595,Method to control an arc welding system to reduce spatter,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/093,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11014287,Methods and apparatuses for additively manufacturing rubber,2021,"Bridgestone Americas Tire Operations, LLC",Bridgestone,FALSE,B29C64/106,inventional,Polymers,B29C64; B29C48,TRUE,FALSE,TRUE
-TRUE,4,11084275,Methods and systems for hybrid deposition rate near net shape additive manufacturing,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B22F; B23K9; B29C64; Y02P10,FALSE,TRUE,TRUE
 TRUE,4,11117182,Methods for fabrication of an electrode delivery system,2021,Case Western Reserve University,Case Western Reserve University,FALSE,B21F9/002,inventional,Metals,B21F,FALSE,FALSE,TRUE
 TRUE,4,11084892,Methods for producing polydienes,2021,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08F136/06,inventional,Polymers,C08F,TRUE,FALSE,TRUE
 TRUE,4,10954327,Methods to prepare catalysts for in-line bulk polymerization,2021,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08F136/06,inventional,Polymers,C08F,TRUE,FALSE,TRUE
@@ -323,26 +277,72 @@ TRUE,4,11041039,Softening thermoplastic polyurethanes using ionomer technology,2
 TRUE,4,11161928,Star isobutylene-based thermoplastic elastomers,2021,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C08F112/12,inventional,Polymers,C08F; C08L,FALSE,FALSE,TRUE
 TRUE,4,10889712,Styrenic block copolymer-hyperbranched styrenic block copolymer networks,2021,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C08L53/02,inventional,Polymers,C08L; C08F,FALSE,FALSE,TRUE
 TRUE,4,11001049,Support material for 3D printing of polymer compounds,2021,Avient Corporation,Avient Corporation,FALSE,C08F232/04,inventional,Polymers,C08F; B29C64; C08L,FALSE,FALSE,TRUE
-TRUE,4,10994357,System and method for creating or modifying a welding sequence,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,10994358,System and method for creating or modifying a welding sequence based on non-real world weld data,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,11072034,System and method of exporting or using welding sequencer data for external systems,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,10940555,System for a welding sequencer,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0956,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,11007594,Systems and methods providing location feedback for additive manufacturing,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/044,inventional,Metals,B23K9; B29C64,FALSE,TRUE,TRUE
-TRUE,4,11027362,Systems and methods providing location feedback for additive manufacturing,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,Y02P10; B22F; B23K11; B23K9,FALSE,TRUE,TRUE
-TRUE,4,11065707,Systems and methods supporting predictive and preventative maintenance,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/126,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,10888946,TIG gun power pin for welding device or system and multi-process welder with a single gas flow path,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1012,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11111338,Terminal-functionalized polymer and related methods,2021,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08G77/442,inventional,Polymers,C08G; C08F; C08L,TRUE,FALSE,TRUE
 TRUE,4,11028208,"Terminal-functionalized polymer, rubber composition containing same and related processes",2021,BRIDGESTONE CORPORATION,Bridgestone,FALSE,C08F257/02,inventional,Polymers,C08F; C08L; C08K; C08C,TRUE,FALSE,TRUE
 TRUE,4,10975198,"Terpolymerization of carbon monoxide, an olefin, and an epoxide",2021,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C08G67/02,inventional,Polymers,C08L; C08G; B01J31,FALSE,FALSE,TRUE
 TRUE,4,10961373,Tire with tread of carbon black reinforced rubber composition containing specialized styrene/butadiene elastomer,2021,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,C08L9/06,inventional,Polymers,C08L,TRUE,FALSE,TRUE
-TRUE,4,11179792,Torch for electric arc welding system,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/095,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 TRUE,4,11091664,Tung oil-based non-lapping water-compatible wood stain,2021,The Sherwin-Williams Company,Sherwin-Williams,FALSE,C09D15/00,inventional,Coatings,C08L; C09D; C08K; C09K23; C08F,FALSE,FALSE,TRUE
 TRUE,4,11091675,Two stage methods for processing adhesives and related compositions,2021,Avery Dennison Corporation,Avery Dennison,FALSE,C09J133/08,inventional,Polymers,C08F; C09J133,FALSE,FALSE,TRUE
 TRUE,4,10899885,Vegetable oil based viscoelastic polymers that display photoresponsive rheological and adhesive properties,2021,THE UNIVERSITY OF AKRON,University of Akron,FALSE,C08G71/04,inventional,Polymers,C08G; C09J175,FALSE,FALSE,TRUE
-TRUE,4,10960482,Welding diffuser insert,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/295,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,11198192,Welding or additive manufacturing dual wire drive system,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1336,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,10913125,Welding system providing visual and audio cues to a welding helmet with a display,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
-TRUE,4,10974341,Welding waveform for stainless steel applications,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/18,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,12337425,Arc welding adjustable short circuit threshold,2025,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,12202084,Electrode metal preheating for arc start improvement,2025,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/186,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,12427596,Hybrid projected and streaming pulse welding,2025,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/092,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,12194574,System and method for adapting break point for short circuit welding,2025,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/092,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,12350763,Welding system device detection,2025,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0956,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11964346,Dual wire welding or additive manufacturing system and method,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0017,inventional,Metals,B23K9; B22F; Y02P10,FALSE,TRUE,TRUE
+FALSE,4,11897061,Engine driven welder,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1006,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11980976,Method for a welding sequencer,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0956,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11969834,Real time resistance monitoring of an arc welding circuit,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,12168268,Reduction of droplet size for CO,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/093,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11897060,Systems and methods for welding torch weaving,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11969835,Tip saver for a welding system,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/073,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11931835,Welding system for mitigating gun damage in pulsed arc welding,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/09,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11931832,Welding system with wire electrode contact detection,2024,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11554449,Brazed electrode for plasma cutting torch,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K35/22,inventional,Metals,B23K1; B23K35,FALSE,TRUE,TRUE
+FALSE,4,11738410,Brazed electrode for plasma cutting torch,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K35/22,inventional,Metals,B23K35; B23K1,FALSE,TRUE,TRUE
+FALSE,4,11623294,Methods and systems using a smart torch with positional tracking in robotic welding,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/126,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11623292,Real time resistance monitoring of an arc welding circuit,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11731209,System and method providing rapid decay of peak pulse current,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/092,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11731208,Systems and methods providing dynamic bead spacing and weave fill in additive manufacturing,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0216,inventional,Metals,B23K9; Y02P10,FALSE,TRUE,TRUE
+FALSE,4,11673202,Welding system and method of welding,2023,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1075,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11529697,Additive manufacturing using aluminum-containing wire,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/044,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11426824,Aluminum-containing welding electrode,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K35/3093,inventional,Metals,B23K35; B23K9,FALSE,TRUE,TRUE
+FALSE,4,11484960,Dual wire welding or additive manufacturing contact tip and diffuser,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/123,inventional,Metals,B23K35; B23K9,FALSE,TRUE,TRUE
+FALSE,4,11285557,Dual wire welding or additive manufacturing system,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B23K9; B23H1; B23K35,FALSE,TRUE,TRUE
+FALSE,4,11440121,Dual wire welding or additive manufacturing system and method,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/123,inventional,Metals,B23K35; B23K9,FALSE,TRUE,TRUE
+FALSE,4,11498146,Dual wire welding or additive manufacturing system and method,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/042,inventional,Metals,B23K9; B22F; Y02P10; B29C64,FALSE,TRUE,TRUE
+FALSE,4,11504788,Dual wire welding or additive manufacturing system and method,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/067,inventional,Metals,B23K9; B22F; Y02P10,FALSE,TRUE,TRUE
+FALSE,4,11453077,Method and system of using a consumable and a heat source with a weld puddle,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/095,inventional,Metals,B23K9; B23K35,FALSE,TRUE,TRUE
+FALSE,4,11229953,Methods and systems for additive manufacturing,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/044,inventional,Metals,Y02P10; B22F; B23K9,FALSE,TRUE,TRUE
+FALSE,4,11267068,"Systems and methods for real time, long distance, remote welding",2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1087,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11305366,Systems and methods providing dynamic bead spacing and weave fill in additive manufacturing,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0216,inventional,Metals,B23K9; Y02P10,FALSE,TRUE,TRUE
+FALSE,4,11370051,Time-based short circuit response,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11453078,Use of mobile communication devices as user interface for welding equipment and systems,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1087,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11224930,Weld sequencer part and statistical limits analyzer,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11267066,Weld signature analysis for weld quality determination,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11247291,Welding electrode wires having alkaline earth metals,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1735,inventional,Metals,B23K9; B23K35,FALSE,TRUE,TRUE
+FALSE,4,11338382,Welding equipment security,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11426813,Welding or additive manufacturing dual wire drive system,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11504787,Welding or additive manufacturing dual wire drive system,2022,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B23K9; B23K35,FALSE,TRUE,TRUE
+FALSE,4,11110536,Apparatus and method for welding with AC waveform,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/093,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11110546,Laser hot wire welding of multi-layered structures,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0026,inventional,Metals,B23K35; B23K9,FALSE,TRUE,TRUE
+FALSE,4,11198191,Manual welding apparatus having an automatic wire retract method,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1336,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,10888944,Method and system of using consumable with weld puddle,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/095,inventional,Metals,B23K35; B23K9,FALSE,TRUE,TRUE
+FALSE,4,11007595,Method to control an arc welding system to reduce spatter,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/093,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11084275,Methods and systems for hybrid deposition rate near net shape additive manufacturing,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,B22F; B23K9; B29C64; Y02P10,FALSE,TRUE,TRUE
+FALSE,4,10994357,System and method for creating or modifying a welding sequence,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,10994358,System and method for creating or modifying a welding sequence based on non-real world weld data,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11072034,System and method of exporting or using welding sequencer data for external systems,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,10940555,System for a welding sequencer,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0956,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11007594,Systems and methods providing location feedback for additive manufacturing,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/044,inventional,Metals,B23K9; B29C64,FALSE,TRUE,TRUE
+FALSE,4,11027362,Systems and methods providing location feedback for additive manufacturing,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/04,inventional,Metals,Y02P10; B22F; B23K11; B23K9,FALSE,TRUE,TRUE
+FALSE,4,11065707,Systems and methods supporting predictive and preventative maintenance,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/126,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,10888946,TIG gun power pin for welding device or system and multi-process welder with a single gas flow path,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1012,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11179792,Torch for electric arc welding system,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/095,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,10960482,Welding diffuser insert,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/295,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,11198192,Welding or additive manufacturing dual wire drive system,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/1336,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,10913125,Welding system providing visual and audio cues to a welding helmet with a display,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/0953,inventional,Metals,B23K9,FALSE,TRUE,TRUE
+FALSE,4,10974341,Welding waveform for stainless steel applications,2021,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,B23K9/18,inventional,Metals,B23K9,FALSE,TRUE,TRUE
 FALSE,4,12385210,Additive manufacturing of tubular joints,2025,"LINCOLN GLOBAL, INC.",Lincoln Electric,TRUE,E02D27/52,inventional,NA,B22F,FALSE,TRUE,TRUE
 FALSE,4,12202221,Composite tread with targeted stiffness gradient and method of making,2025,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,FALSE,B29D30/52,inventional,NA,B29C48,TRUE,FALSE,TRUE
 FALSE,4,12378684,Dimensionally stable anode for electrolytic chlorine evolution in molten salts,2025,CASE WESTERN RESERVE UNIVERSITY,Case Western Reserve University,FALSE,C25B11/077,inventional,NA,C25B1,FALSE,FALSE,TRUE
