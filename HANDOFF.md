@@ -694,3 +694,49 @@ Electric (7 сварочных: 0 да, 4 спорно, 3 нет), без сва
   код. **Известная ошибка, пока не исправлена (решение пользователя):** у 12 патентов базы в `patents.csv` потеряна вторая технология (код и в целом
   подклассе одной, и в группе другой: C09D133/167/175/183, C08J7, C08J11); на состав базы не влияет, искажает `neo_smart_top_patents_tech.png`.
 - Known noise: раздел о пропуске B60C1 (22 патента региона, Goodyear 12, Bridgestone 10; `core_base/patents_missed_b60c1.csv`); в базу не добавляем (решение пользователя).
+
+## 11. Презентация NEO-SMART: состояние и что осталось (2026-11-29, облако) — читать первым для слайдов
+
+Презентация: Slides-артефакт https://claude.ai/artifact/En2nGSwPuBoNqpRP36ru4Q (не в git; правится в артефакте). 23 слайда.
+Оформление: весь текст чёрный (#1A1A1A), без цвета и плашек; классы в `project/deck.css` (ptable, take, seats, pipe/kgrid).
+
+### Порядок слайдов (id в deck.json)
+1 cover · 2 q01 (цель, «Up to $160M over 10 years ($7.5M so far)», «Target: 12,000…») · 3 clusters · 4 d5cc6d9f (74 partners) ·
+5 type1 · 6 283e8cb8 · 7 q04 (скриншоты) · 8 kbpipe (короткая схема пайплайна, inline SVG из `reports/pipeline_short.py` →
+`nsf_engines_pipeline_short.svg`; note «leading researcher = 5+ papers in this base») · 9 83ec12b9 (сводная таблица базы) ·
+10 b340bae2 (статьи по основной технологии) · 11 25c7be9b (патенты по основной технологии) · 12 5071427a (патенты компаний) ·
+13 q06 (таблица руководства «Who they are») · 14 q09 Competition · 15 q10 Conclusion · 16 q11 · 17 q12 · 18 thanks ·
+приложение: 19 e424d8dd · 20 selrule (правило отбора) · 21 topcodes (топ-3 темы OpenAlex и CPC по технологиям) · 22 1013bdef · 23 2623ebca.
+Разделы: s2 начинается с q04, s3 с q06, s4 с q09, s5 с q10.
+Графики 10–12: `reports/drafts/neo_smart_top_partners.Rmd` (заголовки «… by partner and main technology»); PNG перегенерированы
+через purl головы Rmd (локальный ggplot2 3.4.4 не знает legend.location), LANG=C.UTF-8.
+
+### Перенос вопросов с пустых слайдов (сделано)
+Удалены пустые слайды e70c4bb5, q07, q08; их вопросы стоят курсивом справа вверху («Q: …», 24px) на слайдах с ответом:
+- «Who are the actors and organizations involved?» → слайд 4 (организации; руководство на слайде 13) — отвечен.
+- «How are their efforts being coordinated?» → слайд 13 — частично (совет, steering committee, CEO; механизмов нет).
+- «How are their incentives aligned?» → слайд 12 — частично (большинство патентов компаний вне технологий Engine:
+  Bridgestone 76 из 858, Parker 1 из 280).
+
+### Без ответа
+1. **Competition (слайд 14)** пуст. Данные готовы: `data/processed/competition_states.csv`, `competition_countries.csv`,
+   `competition_papers.csv` (Китай ~25% мировых статей), LQ региона. Начать отсюда.
+2. **Coordination:** нет механизмов (распределение денег, программные направления, конкурсы проектов). В заметках к Type-1:
+   четыре цели отчёта Type-1 стали четырьмя программными направлениями Engine.
+3. **Incentives:** нет «что получает каждая сторона» (компании, университеты, агентства развития).
+4. **Success / failure (слайд 16), downside (слайд 17)** пусты; основа — таблица четырёх признаков на слайде 15.
+
+### Устарело или не доделано
+- **Слайд 15, строка Technology:** «Much of the partners' research sits outside the region (Argonne)» неверно (Argonne исключена;
+  база 946: Akron 399, CWRU 279, NASA Glenn 178). Предложение: «Strong research at Akron, Case Western and NASA Glenn» /
+  «AI/ML and life cycle are thin: 39 papers each, AI/ML 0 patents».
+- **Слайд 5 (Type-1):** заглушки «(сколько на этом этапе?)» и два «text». Данные: 294 LOI → 71 preliminary → 29 полуфиналистов →
+  15 финалистов → 12 Engines; коалиция NEO-SMART 15 → 67. Источник Type-1: `data/manual/type1_awards.csv` (award 2302943).
+- **Слайд 7:** скриншоты заменены по смыслу слайдами 8–12 — убрать или сделать заставкой раздела.
+- **Слайд 9:** строка «Precision on a checked sample» (papers 83%, patents 90%) осталась, хотя со схемы на слайде 8 точность убрали.
+- **Слайд 2:** «$46B manufacturing base: 250,000 workers» без источника.
+- **Слайд 19:** опечатка «Supplamentary» → «Supplementary».
+
+### Старые хвосты (не активны)
+Типы и псевдонимы партнёров; OpenAlex-профили руководителей (Oakes показан как UMN); счёт OpenAlex по версиям профиля; метрики
+патентов на Маке; масштабирование на 12 Engines.
