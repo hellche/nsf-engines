@@ -104,6 +104,22 @@ None of the authors is on the Engine's team or in the grant proposal.
 
 :::
 
+## A known gap: tyre compounds (B60C1) {#b60c1}
+
+```{r b60c1}
+gap <- read_csv(here("data", "processed", "core_base", "patents_missed_b60c1.csv"), show_col_types = FALSE)
+gap_n <- count(gap, partners, sort = TRUE)
+```
+
+The base also misses some relevant patents. CPC group **B60C1**, "Tyres characterised by the chemical composition or the
+physical arrangement or mixture of the composition", is about rubber compounds, that is, polymers, but it is not in the
+core: its subclass B60C (vehicle tyres) was not taken in step 2. Only the first code counts, and for tyre compounds the patent office often
+puts B60C1 first and the polymer codes (C08L, C08K) after it.
+
+**`r nrow(gap)` patents** of partners with an inventor in the region have B60C1 as the first code
+(`r paste0(gap_n$partners, " ", gap_n$n, collapse = ", ")`); `r sum(gap$has_c08)` of them also carry a polymer code C08. They are not
+among the `r n_pat`. We did not add the code afterwards, so that the rule stays the same for every patent.
+
 ## Why we do not filter them out {#filters}
 
 Two automatic flags would catch these two papers. Used as filters, they would remove mostly good papers.
