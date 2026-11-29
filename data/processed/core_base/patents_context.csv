@@ -1,0 +1,576 @@
+group,patent_id,grant_year,assignees,partners,first_code
+partner_outside_region,10882933,2021,BRIDGESTONE CORPORATION,Bridgestone,C08F210/06
+partner_outside_region,10882978,2021,"Bridgestone Americas Tire Operations, LLC",Bridgestone,C08L7/00
+partner_outside_region,10899115,2021,Avient Corporation,Avient Corporation,B32B27/08
+partner_outside_region,10940505,2021,The Sherwin-Williams Company,Sherwin-Williams,B05D7/542
+partner_outside_region,10954422,2021,Avery Dennison Corporation,Avery Dennison,C09J183/04
+partner_outside_region,10961344,2021,The Sherwin-Williams Company,Sherwin-Williams,C08G63/553
+partner_outside_region,11014407,2021,"Bridgestone Americas Tire Operations, LLC",Bridgestone,B29C43/003
+partner_outside_region,11034787,2021,Avery Dennison Corporation,Avery Dennison,C08F293/005
+partner_outside_region,11046862,2021,Avery Dennison Corporation,Avery Dennison,C09D133/08
+partner_outside_region,11052459,2021,Cleveland-Cliffs Steel Properties Inc.,Cleveland-Cliffs Inc.,B22D41/50
+partner_outside_region,11059920,2021,BRIDGESTONE CORPORATION,Bridgestone,C08F136/06
+partner_outside_region,11098202,2021,The Sherwin-Williams Company,Sherwin-Williams,C09D5/03
+partner_outside_region,11117994,2021,Avery Dennison Corporation,Avery Dennison,C08F220/1808
+partner_outside_region,11124591,2021,BRIDGESTONE CORPORATION,Bridgestone,C08F236/06
+partner_outside_region,11136656,2021,Cleveland-Cliffs Steel Properties Inc.,Cleveland-Cliffs Inc.,C22C38/58
+partner_outside_region,11142816,2021,Cleveland-Cliffs Steel Properties Inc.,Cleveland-Cliffs Inc.,C23C2/0035
+partner_outside_region,11142817,2021,Cleveland-Cliffs Steel Properties Inc.,Cleveland-Cliffs Inc.,C23C2/06
+partner_outside_region,11168195,2021,Avery Dennison Corporation,Avery Dennison,C08J9/26
+partner_outside_region,11168388,2021,Cleveland-Cliffs Steel Properties Inc.,Cleveland-Cliffs Inc.,C23C2/00344
+partner_outside_region,11174367,2021,"Bridgestone Bandag, LLC",Bridgestone,C08K3/04
+partner_outside_region,11267999,2022,Avery Dennison Corporation,Avery Dennison,C09J153/005
+partner_outside_region,11326074,2022,The Sherwin-Williams Company,Sherwin-Williams,C09D163/00
+partner_outside_region,11326260,2022,Cleveland-Cliffs Steel Properties Inc.,Cleveland-Cliffs Inc.,C23C22/68
+partner_outside_region,11390739,2022,Avient Corporation,Avient Corporation,C08L53/025
+partner_outside_region,11446853,2022,"Bridgestone Americas Tire Operations, LLC",Bridgestone,B29C48/07
+partner_outside_region,11458415,2022,BRIDGESTONE CORPORATION,Bridgestone,B01D11/023
+partner_outside_region,11466164,2022,The Sherwin-Williams Company,Sherwin-Williams,C09D7/48
+partner_outside_region,11476792,2022,"Rockwell Automation Technologies, Inc.",Rockwell Automation,G01N17/00
+partner_outside_region,11512148,2022,BRIDGESTONE CORPORATION,Bridgestone,C08C19/22
+partner_outside_region,11512191,2022,Avient Corporation,Avient Corporation,C08L23/0815
+partner_outside_region,11518881,2022,"Avient Corporation; GLS Thermoplastic Alloys (Suzhou) Co., Ltd.",Avient Corporation,C08L75/00
+partner_outside_region,11566122,2023,Avient Corporation,Avient Corporation,C08L23/12
+partner_outside_region,11584997,2023,Cleveland-Cliffs Steel Properties Inc.,Cleveland-Cliffs Inc.,C21D1/76
+partner_outside_region,11591468,2023,Avient Corporation,Avient Corporation,C08L53/00
+partner_outside_region,11608430,2023,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08L7/00
+partner_outside_region,11661477,2023,THE UNIVERSITY OF AKRON,University of Akron,C08G63/58
+partner_outside_region,11667785,2023,Avient Corporation,Avient Corporation,C08L53/00
+partner_outside_region,11697727,2023,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08L3/02
+partner_outside_region,11697733,2023,Avient Corporation,Avient Corporation,B29C48/92
+partner_outside_region,11898251,2024,Cleveland-Cliffs Steel Properties Inc.,Cleveland-Cliffs Inc.,C23C2/12
+partner_outside_region,11904355,2024,The Sherwin-Williams Company,Sherwin-Williams,B05D7/542
+partner_outside_region,11905414,2024,THE GOODYEAR TIRE & RUBBER COMPANY; LUXEMBOURG INSTITUTE OF SCIENCE AND TECHNOLOGY (LIST),Goodyear Tire & Rubber,C08L9/06
+partner_outside_region,11913099,2024,Cleveland-Cliffs Steel Properties Inc.,Cleveland-Cliffs Inc.,C22C38/38
+partner_outside_region,11920022,2024,BRIDGESTONE CORPORATION,Bridgestone,C08L23/0815
+partner_outside_region,11925957,2024,The Sherwin-Williams Company,Sherwin-Williams,B05D7/542
+partner_outside_region,11926755,2024,Avery Dennison Corporation,Avery Dennison,C09D139/06
+partner_outside_region,11939656,2024,Cleveland-Cliffs Steel Properties Inc.,Cleveland-Cliffs Inc.,C23C2/12
+partner_outside_region,11952486,2024,Avient Corporation,Avient Corporation,C08L53/00
+partner_outside_region,11976191,2024,"BRIDGESTONE SPORTS CO., LTD.",Bridgestone,C08L53/02
+partner_outside_region,11981791,2024,BRIDGESTONE CORPORATION,Bridgestone,C08K3/22
+partner_outside_region,11981816,2024,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08L9/06
+partner_outside_region,11987668,2024,The University of Akron,University of Akron,C08G63/52
+partner_outside_region,11987705,2024,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08L9/06
+partner_outside_region,12006431,2024,Avient Corporation,Avient Corporation,C08L67/00
+partner_outside_region,12006436,2024,The Goodyear Tire & Rubber Company,Goodyear Tire & Rubber,C08L9/06
+partner_outside_region,12024620,2024,Bridgestone Europe NV/SA [BE/BE],Bridgestone,C08L19/006
+partner_outside_region,12037437,2024,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08F236/04
+partner_outside_region,12037523,2024,Avery Dennison Corporation,Avery Dennison,C08F220/1804
+partner_outside_region,12064789,2024,The Sherwin-Williams Company,Sherwin-Williams,B05D7/542
+partner_outside_region,12084574,2024,BRIDGESTONE CORPORATION; Spiber Inc.,Bridgestone,C08G18/2063
+partner_outside_region,12104035,2024,"Bridgestone Sports Co., Ltd.",Bridgestone,C08J9/26
+partner_outside_region,12122861,2024,BRIDGESTONE CORPORATION,Bridgestone,C08F210/02
+partner_outside_region,12145313,2024,BRIDGESTONE CORPORATION,Bridgestone,B29C64/153
+partner_outside_region,12152096,2024,BRIDGESTONE CORPORATION,Bridgestone,C08F210/02
+partner_outside_region,12157780,2024,Bridgestone Corporation,Bridgestone,C08C1/04
+partner_outside_region,12159694,2024,NVIDIA Corporation,NVIDIA,G16C20/50
+partner_outside_region,12163028,2024,BRIDGESTONE CORPORATION; OSAKA UNIVERSITY,Bridgestone,B32B27/16
+partner_outside_region,12168740,2024,Avery Dennison Corporation,Avery Dennison,C09J153/02
+partner_outside_region,12179394,2024,"BRIDGESTONE SPORTS CO., LTD.",Bridgestone,B29C43/18
+partner_outside_region,12186773,2025,"Bridgestone Americas Tire Operations, LLC",Bridgestone,B05C1/0813
+partner_outside_region,12187895,2025,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08L9/06
+partner_outside_region,12202977,2025,BRIDGESTONE CORPORATION,Bridgestone,C08F136/06
+partner_outside_region,12221539,2025,Avient Corporation,Avient Corporation,C08G18/4277
+partner_outside_region,12227600,2025,BRIDGESTONE CORPORATION,Bridgestone,C08F136/08
+partner_outside_region,12246519,2025,Avery Dennison Corporation,Avery Dennison,B32B27/08
+partner_outside_region,12247091,2025,BRIDGESTONE CORPORATION,Bridgestone,C08F210/02
+partner_outside_region,12258427,2025,Bridgestone Corporation,Bridgestone,C08C1/02
+partner_outside_region,12264209,2025,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08F136/08
+partner_outside_region,12275856,2025,Avery Dennison Corporation,Avery Dennison,C09D11/40
+partner_outside_region,12291635,2025,Avient Corporation,Avient Corporation,C08K3/22
+partner_outside_region,12291649,2025,The Sherwin-Williams Company,Sherwin-Williams,C09D5/03
+partner_outside_region,12304979,2025,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08C19/22
+partner_outside_region,12304988,2025,Avery Dennison Corporation,Avery Dennison,C08F293/005
+partner_outside_region,12305016,2025,BRIDGESTONE CORPORATION,Bridgestone,C08K3/04
+partner_outside_region,12305038,2025,Avient Corporation,Avient Corporation,C08L75/06
+partner_outside_region,12338332,2025,Avery Dennison Corporation,Avery Dennison,C08J5/18
+partner_outside_region,12344725,2025,BRIDGESTONE CORPORATION,Bridgestone,C08K13/02
+partner_outside_region,12354502,2025,Avery Dennison Retail Information Services LLC,Avery Dennison,B32B27/30
+partner_outside_region,12404433,2025,Avery Dennison Corporation,Avery Dennison,C09J153/02
+partner_outside_region,12415907,2025,BRIDGESTONE CORPORATION,Bridgestone,C08L7/00
+partner_outside_region,12435210,2025,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08L9/06
+partner_outside_region,12448474,2025,BRIDGESTONE CORPORATION,Bridgestone,C08F236/06
+partner_outside_region,12460104,2025,"SHERWIN-WILLIAMS (GUANGDONG) NEW MATERIAL CO., LTD.",Sherwin-Williams,C09D5/024
+partner_outside_region,12473956,2025,Avient Corporation,Avient Corporation,C08J5/04
+partner_outside_region,12492299,2025,BRIDGESTONE CORPORATION,Bridgestone,C08L7/00
+partner_outside_region,12503532,2025,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08F136/08
+partner_outside_region,12509558,2025,BRIDGESTONE CORPORATION,Bridgestone,C08G81/024
+partner_region_unknown,10907017,2021,BRIDGESTONE CORPORATION,Bridgestone,C08J5/046
+partner_region_unknown,10919424,2021,BRIDGESTONE CORPORATION,Bridgestone,B29C44/0461
+partner_region_unknown,10920003,2021,BRIDGESTONE CORPORATION,Bridgestone,C08F236/06
+partner_region_unknown,11021550,2021,BRIDGESTONE CORPORATION,Bridgestone,C08F2/06
+partner_region_unknown,11021595,2021,BRIDGESTONE CORPORATION,Bridgestone,C08L9/06
+partner_region_unknown,11046837,2021,BRIDGESTONE CORPORATION,Bridgestone,C08L7/00
+partner_region_unknown,11053377,2021,BRIDGESTONE CORPORATION,Bridgestone,C08L9/06
+partner_region_unknown,11059928,2021,BRIDGESTONE CORPORATION,Bridgestone,C08F236/06
+partner_region_unknown,11066540,2021,BRIDGESTONE CORPORATION,Bridgestone,C08L9/06
+partner_region_unknown,11098146,2021,BRIDGESTONE CORPORATION,Bridgestone,C08F236/10
+partner_region_unknown,11098181,2021,BRIDGESTONE CORPORATION,Bridgestone,C08L7/00
+partner_region_unknown,11104105,2021,BRIDGESTONE CORPORATION,Bridgestone,B32B25/08
+partner_region_unknown,11104781,2021,"Bridgestone Sports Co., Ltd.",Bridgestone,C08L9/00
+partner_region_unknown,11118036,2021,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08L9/06
+partner_region_unknown,11135753,2021,BRIDGESTONE CORPORATION,Bridgestone,B29C45/37
+partner_region_unknown,11135875,2021,BRIDGESTONE CORPORATION,Bridgestone,B32B27/18
+partner_region_unknown,11142606,2021,BRIDGESTONE CORPORATION,Bridgestone,C08F210/02
+partner_region_unknown,11168197,2021,BRIDGESTONE CORPORATION,Bridgestone,C08K3/04
+partner_region_unknown,11214639,2022,BRIDGESTONE CORPORATION,Bridgestone,C08F210/16
+partner_region_unknown,11214667,2022,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08L9/06
+partner_region_unknown,11236185,2022,BRIDGESTONE CORPORATION,Bridgestone,C08F210/02
+partner_region_unknown,11242447,2022,BRIDGESTONE CORPORATION,Bridgestone,C08L7/00
+partner_region_unknown,11248110,2022,BRIDGESTONE CORPORATION,Bridgestone,C08L9/00
+partner_region_unknown,11279785,2022,BRIDGESTONE CORPORATION,Bridgestone,C08F236/06
+partner_region_unknown,11286319,2022,BRIDGESTONE CORPORATION,Bridgestone,C08F210/16
+partner_region_unknown,11286375,2022,BRIDGESTONE CORPORATION,Bridgestone,C08L9/06
+partner_region_unknown,11298860,2022,"Bridgestone Sports Co., Ltd.",Bridgestone,B29C45/14073
+partner_region_unknown,11306201,2022,BRIDGESTONE CORPORATION,Bridgestone,C08L47/00
+partner_region_unknown,11312842,2022,BRIDGESTONE CORPORATION,Bridgestone,C08L7/00
+partner_region_unknown,11312886,2022,Avery Dennison Corporation,Avery Dennison,C09J153/02
+partner_region_unknown,11332560,2022,THE GOODYEAR TIRE & RUBBER COMPANY; LUXEMBOURG INSTITUTE OF SCIENCE AND TECHNOLOGY (LIST),Goodyear Tire & Rubber,C08F212/08
+partner_region_unknown,11339301,2022,Avery Dennison Corporation,Avery Dennison,C09D5/1693
+partner_region_unknown,11352470,2022,BRIDGESTONE CORPORATION,Bridgestone,C08J5/18
+partner_region_unknown,11352520,2022,The Sherwin-Williams Company,Sherwin-Williams,C09D151/003
+partner_region_unknown,11441021,2022,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08L9/06
+partner_region_unknown,11472907,2022,BRIDGESTONE CORPORATION,Bridgestone,C08F136/06
+partner_region_unknown,11512185,2022,BRIDGESTONE CORPORATION,Bridgestone,C08L9/06
+partner_region_unknown,11518831,2022,BRIDGESTONE CORPORATION,Bridgestone,C08F210/02
+partner_region_unknown,11530318,2022,BRIDGESTONE CORPORATION,Bridgestone,C08L7/00
+partner_region_unknown,11535743,2022,Avient Corporation,Avient Corporation,C08L53/02
+partner_region_unknown,11555102,2023,Bridgestone Europe NV/SA,Bridgestone,C08L9/00
+partner_region_unknown,11608431,2023,Bridgestone Europe NV/SA,Bridgestone,C08L9/06
+partner_region_unknown,11648711,2023,"Bridgestone Sports Co., Ltd.",Bridgestone,B29C35/02
+partner_region_unknown,11655321,2023,BRIDGESTONE CORPORATION,Bridgestone,C08C19/44
+partner_region_unknown,11655356,2023,BRIDGESTONE CORPORATION,Bridgestone,C08F210/02
+partner_region_unknown,11702533,2023,THE GOODYEAR TIRE & RUBBER COMPANY; LUXEMBOURG INSTITUTE OF SCIENCE AND TECHNOLOGY (LIST),Goodyear Tire & Rubber,C08L9/06
+partner_region_unknown,11732114,2023,Bridgestone Europe NV/SA,Bridgestone,C08L9/00
+partner_region_unknown,11746248,2023,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08K9/04
+partner_region_unknown,11780994,2023,BRIDGESTONE CORPORATION,Bridgestone,C08C19/22
+partner_region_unknown,11802195,2023,THE GOODYEAR TIRE & RUBBER COMPANY,Goodyear Tire & Rubber,C08L9/06
+partner_region_unknown,11834569,2023,THE GOODYEAR TIRE & RUBBER COMPANY; LUXEMBOURG INSTITUTE OF SCIENCE AND TECHNOLOGY (LIST),Goodyear Tire & Rubber,C08L19/00
+region_not_partner,10882107,2021,VESUVIUS U S A CORPORATION,,B22D41/003
+region_not_partner,10888913,2021,"Stolle Machinery Company, LLC",,B21D37/10
+region_not_partner,10889072,2021,The Boeing Company,,B29C70/42
+region_not_partner,10889736,2021,"Omnova Solutions, Inc.",,C08F220/36
+region_not_partner,10894281,2021,"STRIDE TOOL, LLC",,B21D7/024
+region_not_partner,10894847,2021,Eastman Chemical Company,,C08F220/1811
+region_not_partner,10898941,2021,"Stolle Machinery Company, LLC",,B21D43/12
+region_not_partner,10899855,2021,Chevron Phillips Chemical Company LP,,C08F10/02
+region_not_partner,10899881,2021,NA,,C08G63/916
+region_not_partner,10906032,2021,BASF SE; N.E. CHEMCAT CORPORATION,,B01J29/85
+region_not_partner,10907045,2021,"Garland Industries, Inc.",,C08L95/00
+region_not_partner,10913085,2021,Nordson Corporation,,B05B14/45
+region_not_partner,10913697,2021,HONEYWELL INTERNATIONAL INC.,,C07C17/395
+region_not_partner,10913845,2021,MOLDED FIBER GLASS COMPANIES,,C08L67/02
+region_not_partner,10919218,2021,General Electric Company,,B29C64/153
+region_not_partner,10927425,2021,"P.C. CAMPANA, INC.",,C21C7/0056
+region_not_partner,10934382,2021,TSRC Corporation,,C08F236/10
+region_not_partner,10934409,2021,"Owens Corning Intellectual Capital, LLC",,C08J9/0066
+region_not_partner,10941091,2021,HONEYWELL INTERNATIONAL INC.,,C07C17/389
+region_not_partner,10941302,2021,"PPG Industries Ohio, Inc.",,C09D5/031
+region_not_partner,10941484,2021,Rolls-Royce Corporation,,C23C14/32
+region_not_partner,10946434,2021,APTIV TECHNOLOGIES AG,,B21F7/00
+region_not_partner,10947395,2021,"PISON STREAM SOLUTIONS, INC.",,C09D5/037
+region_not_partner,10953582,2021,Acro Tool and Die Company,,B29C45/2737
+region_not_partner,10960616,2021,Industrial Technologies Inc.,,B29C70/44
+region_not_partner,10967614,2021,SEAMEN CORPORATION,,B32B27/08
+region_not_partner,10975258,2021,Akzo Nobel Coatings International B.V.,,C09D123/0869
+region_not_partner,10975449,2021,"J. C K. Industries, Inc.",,C21B7/12
+region_not_partner,10981318,2021,Dynisco Instruments LLC,,B29C48/92
+region_not_partner,10987697,2021,"PPG Industries Ohio, Inc.",,B05D7/572
+region_not_partner,10988425,2021,HONEYWELL INTERNATIONAL INC.,,C07C17/361
+region_not_partner,10988563,2021,ExxonMobil Chemical Patents Inc.,,C08F279/00
+region_not_partner,11000908,2021,General Electric Company,,B23H1/04
+region_not_partner,11001694,2021,NA,,C08G63/916
+region_not_partner,11001716,2021,CONSTRUCTION RESEARCH & TECHNOLOGY GMBH,,C09D5/086
+region_not_partner,11007550,2021,THE SERWIN-WILLIAMS COMPANY,,B05D3/108
+region_not_partner,11008444,2021,Eastman Chemical Company,,C08L9/06
+region_not_partner,11008474,2021,"PISON STREAM SOLUTIONS, INC.",,C09D7/65
+region_not_partner,11008645,2021,MATERION CORPORATION,,C23C4/08
+region_not_partner,11015080,2021,"PPG Industries Ohio, Inc.",,C09D5/033
+region_not_partner,11020767,2021,Graco Minnesota Inc.,,B05C11/1036
+region_not_partner,11020798,2021,"Molten Metal Equipment Innovations, LLC",,B22D41/02
+region_not_partner,11021581,2021,Eastman Chemical Company,,C08J3/246
+region_not_partner,11021609,2021,"Garland Industries, Inc.",,C08L95/00
+region_not_partner,11021614,2021,"TESLA NANOCOATINGS, INC.",,C09D5/106
+region_not_partner,11034825,2021,"THERM-O-LINK, INC.",,C08L23/0853
+region_not_partner,11037706,2021,APTIV TECHNOLOGIES AG,,B29C48/156
+region_not_partner,11040874,2021,"Standard Hydrogen Company, Inc.",,C01B3/04
+region_not_partner,11046825,2021,NA,,C08J5/18
+region_not_partner,11047064,2021,COVENTYA GMBH,,C25D3/06
+region_not_partner,11052405,2021,"KB Foundry Services, LLC",,B03B9/04
+region_not_partner,11053326,2021,Coopper Tire & Rubber Company,,C08C19/22
+region_not_partner,11065804,2021,"AGR International, Inc.",,B29C49/783
+region_not_partner,11066732,2021,TimkenSteel Corporation,,C22C38/46
+region_not_partner,11072688,2021,Rohm and Haas Company,,C08G77/38
+region_not_partner,11077428,2021,BASF SE,,B01J23/002
+region_not_partner,11078076,2021,"Standard Hydrogen Company, Inc.",,C01B3/04
+region_not_partner,11090687,2021,"TESLA NANOCOATINGS, INC.",,B05D7/532
+region_not_partner,11097338,2021,"Terves, LLC",,B22D23/06
+region_not_partner,11103920,2021,"Molten Metal Equipment Innovations, LLC",,B22D41/02
+region_not_partner,11104780,2021,Continental Reifen Deutschland GmbH,,C08L7/00
+region_not_partner,11105002,2021,Board of Trustees of Michigan State University,,C25B1/02
+region_not_partner,11110506,2021,BARNES GROUP INC.,,B21D24/14
+region_not_partner,11110508,2021,NA,,B21D5/10
+region_not_partner,11111143,2021,Ohio State Innovation Foundation,,C01B3/42
+region_not_partner,11117206,2021,"POWDERMET, INC.",,B22F3/105
+region_not_partner,11118071,2021,"PISON STREAM SOLUTIONS, INC.",,C08G18/003
+region_not_partner,11123789,2021,Lift Technology,,B22C1/10
+region_not_partner,11124618,2021,LyondellBasell Advanced Polymers Inc.,,C08J9/0061
+region_not_partner,11130173,2021,"Molten Metal Equipment Innovations, LLC",,B22D41/02
+region_not_partner,11141771,2021,"Stolle Machinery Company, LLC",,B21D22/30
+region_not_partner,11141886,2021,"APG Polytech, LLC",,B29B7/007
+region_not_partner,11142594,2021,Continental Reifen Deutschland GmbH; Eastman Chemical Company,,C08L7/00
+region_not_partner,11142662,2021,"PROMERUS, LLC",,C08G61/08
+region_not_partner,11148184,2021,Ridge Tool Company,,B21C47/04
+region_not_partner,11148189,2021,NA,,B21K1/18
+region_not_partner,11154925,2021,VESUVIUS U S A CORPORATION,,B22D11/118
+region_not_partner,11167343,2021,"Terves, LLC",,B22D23/06
+region_not_partner,11167345,2021,"Molten Metal Equipment Innovations, LLC",,B22D41/02
+region_not_partner,11179780,2021,H.C. STARCK INC.,,C22C27/04
+region_not_partner,11180674,2021,"PPG Industries Ohio, Inc.",,C09D163/00
+region_not_partner,11180821,2021,TFP CORPORATION,,C21D9/0075
+region_not_partner,11185916,2021,"Molten Metal Equipment Innovations, LLC",,B22D41/02
+region_not_partner,11185923,2021,HAMILTON SUNDSTRAND CORPORATION,,B22F10/28
+region_not_partner,11186015,2021,Creative Green Designs LLC,,B29B17/02
+region_not_partner,11186705,2021,The Euclid Chemical Company,,C08K9/04
+region_not_partner,11186753,2021,ExxonMobil Chemical Patents Inc.,,C09J123/16
+region_not_partner,11192188,2021,HAMILTON SUNDSTRAND CORPORATION,,C22C21/00
+region_not_partner,11203062,2021,NA,,B22F5/006
+region_not_partner,11203700,2021,"Bond Distributing, Ltd.",,C09D4/00
+region_not_partner,11208728,2021,INDUSTRIE DE NORA S.P.A.,,C25B1/04
+region_not_partner,11214686,2022,"APG Polytech, LLC",,C08L91/00
+region_not_partner,11220074,2022,GOODRICH CORPORATION,,B29C70/30
+region_not_partner,11220567,2022,Rohm and Haas Company; Union Carbide Corporation,,C08F220/1802
+region_not_partner,11230616,2022,Rohm and Haas Company; Union Carbide Corporation,,C08F20/34
+region_not_partner,11230624,2022,"PROMERUS, LLC",,C08G61/08
+region_not_partner,11236217,2022,Continental Reifen Deutschland GmbH,,C08L9/00
+region_not_partner,11241846,2022,NA,,B32B27/12
+region_not_partner,11242463,2022,"TESLA NANOCOATINGS, INC.",,C09D5/106
+region_not_partner,11247902,2022,NA,,C01B21/50
+region_not_partner,11248128,2022,PISON IP HOLDCO LLC,,C09D5/033
+region_not_partner,11253917,2022,"VIANT AS&O HOLDINGS, LLC",,B22F3/20
+region_not_partner,11254052,2022,General Electric Company,,B29C64/268
+region_not_partner,11260445,2022,EKL Machine Company,,B21D51/26
+region_not_partner,11261130,2022,"FACEBOOK, INC.",,C03C25/002
+region_not_partner,11261331,2022,Corrie Maccoll North America,,C08L95/00
+region_not_partner,11262338,2022,Eastman Chemical Company,,C08L9/00
+region_not_partner,11267752,2022,Vitro Flat Glass LLC,,C03C17/36
+region_not_partner,11267957,2022,Eastman Chemical Company; Continental Reifen Deutschland GmbH,,C08L9/06
+region_not_partner,11273422,2022,"POWDERMET, INC.",,C08K7/14
+region_not_partner,11286338,2022,"PROMERUS, LLC",,C08G61/02
+region_not_partner,11291983,2022,"Apeiron Synthesis S.A.; PROMERUS, LLC",,B01J31/2273
+region_not_partner,11292021,2022,NA,,B05B13/0421
+region_not_partner,11292856,2022,HUNTSMAN ADVANCED MATERIALS AMERICAS LLC,,C08F36/06
+region_not_partner,11292935,2022,Tru BLOC LLC,,C09D133/10
+region_not_partner,11298857,2022,Ferriot Inc.,,B29C45/0046
+region_not_partner,11299566,2022,"PROMERUS, LLC",,C08F110/14
+region_not_partner,11299573,2022,"PROMERUS, LLC",,C08F232/08
+region_not_partner,11305336,2022,"NOVIS WORKS, LLC",,B22C1/226
+region_not_partner,11306199,2022,The Pullman Company LLC,,C08J3/246
+region_not_partner,11306371,2022,"DANTE Solutions, Inc.",,C21D11/005
+region_not_partner,11306388,2022,H.C. STARCK INC.,,C23C14/22
+region_not_partner,11326242,2022,MATERION CORPORATION,,C22F1/08
+region_not_partner,11338357,2022,"HarbisonWalker International Holdings, Inc.",,B22D11/119
+region_not_partner,11338360,2022,"Intellectual Property Group, LLC",,B22D19/02
+region_not_partner,11339233,2022,"GEON Performance Solutions, LLC",,C08F114/06
+region_not_partner,11344868,2022,BASF SE,,B01J29/763
+region_not_partner,11345084,2022,APTIV TECHNOLOGIES AG,,B29C64/165
+region_not_partner,11345822,2022,"PPG Industries Ohio, Inc.",,C08G18/025
+region_not_partner,11351571,2022,"TESLA NANOCOATINGS, INC.",,B05D7/532
+region_not_partner,11352474,2022,The Procter & Gamble Company,,C08J9/0033
+region_not_partner,11358216,2022,"Molten Metal Equipment Innovations, LLC",,B22D41/00
+region_not_partner,11358217,2022,"Molten Metal Equipment Innovations, LLC",,B22D41/00
+region_not_partner,11364661,2022,"Broadview Group International, LLC",,B29B17/0206
+region_not_partner,11364693,2022,"POWDERMET, INC.",,B29C70/60
+region_not_partner,11370181,2022,General Electric Company,,B29C70/30
+region_not_partner,11370734,2022,HONEYWELL INTERNATIONAL INC.,,C07C17/361
+region_not_partner,11389786,2022,BASF SE,,B01J23/26
+region_not_partner,11389872,2022,"H.C. STARCK SOLUTIONS EUCLID, LLC",,C22C27/04
+region_not_partner,11390004,2022,"Zephyros, Inc.",,B29C48/0012
+region_not_partner,11396708,2022,Master Chemical Corporation,,C23F11/10
+region_not_partner,11407028,2022,"POWDERMET, INC.",,B22F3/1112
+region_not_partner,11421303,2022,HOWMET AEROSPACE INC.,,C22C14/00
+region_not_partner,11434323,2022,HENKEL AG & CO. KGAA,,C08G18/61
+region_not_partner,11434353,2022,"APPIA, LLC",,C08L17/00
+region_not_partner,11439980,2022,"University of Florida Research Foundation, Inc.",,B01J21/063
+region_not_partner,11439992,2022,BASF SE,,B01J29/723
+region_not_partner,11440089,2022,VESUVIUS U S A CORPORATION,,B22D41/02
+region_not_partner,11440977,2022,Coopper Tire & Rubber Company,,C08C1/15
+region_not_partner,11441009,2022,"GEON Performance Solutions, LLC",,C08K3/26
+region_not_partner,11446909,2022,Berry Plastics Corporation,,B32B27/32
+region_not_partner,11447613,2022,"Owens Corning Intellectual Capital, LLC",,C08J9/0061
+region_not_partner,11447616,2022,"Owens Corning Intellectual Capital, LLC",,C08J9/149
+region_not_partner,11459478,2022,Akzo Nobel Coatings International B.V.,,C09D125/18
+region_not_partner,11459661,2022,"Process4, Inc.",,C23F11/02
+region_not_partner,11465395,2022,SAINT-GOBAIN PERFORMANCE PLASTICS CORPORATION,,B29C48/09
+region_not_partner,11466103,2022,"Oxy Vinyls, LP",,C08F6/24
+region_not_partner,11471859,2022,"ABS MATERIALS, INC.",,B01J20/3408
+region_not_partner,11471938,2022,"Molten Metal Equipment Innovations, LLC",,B22D41/00
+region_not_partner,11472085,2022,Berry Plastics Corporation,,B29C48/0018
+region_not_partner,11472928,2022,NA,,C08G79/04
+region_not_partner,11473161,2022,"GRANT PRIDECO, L.P.",,C21D1/667
+region_not_partner,11492318,2022,"ETNA-TEC, LTD.",,C07C41/03
+region_not_partner,11499026,2022,"Owens Corning Intellectual Capital, LLC",,C08J9/0066
+region_not_partner,11499058,2022,Battelle Memorial Institute,,C09D5/24
+region_not_partner,11499206,2022,MATERION CORPORATION,,C22C5/04
+region_not_partner,11499779,2022,GrafTech International Holdings Inc.,,F27B3/28
+region_not_partner,11504879,2022,"Beehive Industries, LLC",,B22F10/14
+region_not_partner,11517957,2022,APTIV TECHNOLOGIES AG,,B21F7/00
+region_not_partner,11518868,2022,APTIV TECHNOLOGIES AG,,C08K13/02
+region_not_partner,11519077,2022,CONSTRUCTION RESEARCH & TECHNOLOGY GMBH,,C23F13/10
+region_not_partner,11525018,2022,NA,,C08F4/04
+region_not_partner,11525024,2022,University Of Delaware,,C08F293/005
+region_not_partner,11525168,2022,"P.C. CAMPANA, INC.",,C21C7/0056
+region_not_partner,11534845,2022,"POWDERMET, INC.",,B22F3/105
+region_not_partner,11535702,2022,"PROMERUS, LLC",,C08G61/08
+region_not_partner,11535709,2022,"PROMERUS, LLC",,C08G73/101
+region_not_partner,11535737,2022,"GEON Performance Solutions, LLC",,B29B9/12
+region_not_partner,11537045,2022,"PROMERUS, LLC",,C08G61/08
+region_not_partner,11547954,2023,CHIMERA TECHNOLOGY LLC,,B01D11/0288
+region_not_partner,11554365,2023,"Apeiron Synthesis S.A.; PROMERUS, LLC",,B01J31/2273
+region_not_partner,11554402,2023,"Mestek Machinery, Inc.",,B21D5/14
+region_not_partner,11555252,2023,COVENTYA GMBH,,C25D5/611
+region_not_partner,11560442,2023,Synthomer Adhesive Technologies LLC,,C08F220/1811
+region_not_partner,11566100,2023,"PROMERUS, LLC",,C08G61/08
+region_not_partner,11566300,2023,TFP CORPORATION,,C21D9/0075
+region_not_partner,11571830,2023,CLEVELAND TOOL AND MACHINE LLC,,B21D53/02
+region_not_partner,11572508,2023,"POWDERMET, INC.",,C08K7/14
+region_not_partner,11583891,2023,"PPG Industries Ohio, Inc.",,B05D7/572
+region_not_partner,11584067,2023,NA,,B29C64/124
+region_not_partner,11590573,2023,"TECNIUM, LLC",,C22C21/00
+region_not_partner,11596969,2023,"GED Integrated Solutions, Inc.",,B05C5/0216
+region_not_partner,11597821,2023,"AKRON POLYMER SOLUTIONS, INC",,C08L7/00
+region_not_partner,11597859,2023,OATEY CO.,,C08L27/24
+region_not_partner,11598010,2023,Canadian Auto Preservation Inc.,,C23F13/005
+region_not_partner,11603484,2023,"ICP CONSTRUCTION, INC.",,C08G18/4211
+region_not_partner,11608551,2023,HOWMET AEROSPACE INC.,,C22F1/057
+region_not_partner,11613652,2023,"MORGAN ADHESIVES COMPANY, LLC",,C08L83/04
+region_not_partner,11618081,2023,HAMILTON SUNDSTRAND CORPORATION,,B22F10/28
+region_not_partner,11629220,2023,"DREXEL UNIVERSITY; GOVERNMENT OF THE UNITED STATES OF AMERICA, AS REPRESENTED BY THE SECRETARY OF COMMERCE",,C08G59/5046
+region_not_partner,11629390,2023,"BEST PROCESS SOLUTIONS, INC.",,C22B1/248
+region_not_partner,11633758,2023,PHOTEX INC.,,B05D3/147
+region_not_partner,11633773,2023,"Stolle Machinery Company, LLC",,B21D22/30
+region_not_partner,11634358,2023,Ferro Corporation,,C03C17/322
+region_not_partner,11638959,2023,General Electric Company,,B22F10/00
+region_not_partner,11639405,2023,"PROMERUS, LLC",,C08F132/08
+region_not_partner,11643524,2023,NA,,C08J5/005
+region_not_partner,11643539,2023,"ContiTech USA, Inc.",,C08L23/286
+region_not_partner,11643713,2023,MATERION CORPORATION,,C22F1/08
+region_not_partner,11643754,2023,"Stratasys, Inc.",,D01F8/10
+region_not_partner,11649526,2023,"Terves, LLC",,C22C1/1068
+region_not_partner,11655355,2023,"AKRON POLYMER SOLUTIONS, INC",,C08L9/00
+region_not_partner,11666885,2023,"SAINT-GOBAIN CERAMICS & PLASTICS, INC.",,B01J20/08
+region_not_partner,11667731,2023,"PROMERUS, LLC",,C08F2/48
+region_not_partner,11668685,2023,Synthomer Adhesive Technologies LLC,,C08L9/00
+region_not_partner,11673353,2023,"POWDERMET, INC.",,B29C70/60
+region_not_partner,11674041,2023,NA,,C08G79/04
+region_not_partner,11674208,2023,"Terves, LLC",,C22F1/06
+region_not_partner,11680157,2023,Kraton Corporation,,C08L9/06
+region_not_partner,11684906,2023,BASF SE,,B01J21/10
+region_not_partner,11685969,2023,MATERION CORPORATION,,C22C5/04
+region_not_partner,11685971,2023,"Terves, LLC",,C22C18/04
+region_not_partner,11685983,2023,"Terves, LLC",,C22F1/06
+region_not_partner,11692056,2023,"PROMERUS, LLC",,C08G61/08
+region_not_partner,11697701,2023,"PROMERUS, LLC",,C08F232/08
+region_not_partner,11697744,2023,"PROMERUS, LLC",,C08G61/08
+region_not_partner,11701700,2023,BARNES GROUP INC.,,B21D24/14
+region_not_partner,11701705,2023,"HarbisonWalker International Holdings, Inc.",,B22D11/119
+region_not_partner,11712735,2023,"NOVIS WORKS, LLC",,B22C1/226
+region_not_partner,11713494,2023,BASF SE,,C22B23/0461
+region_not_partner,11732086,2023,"PROMERUS, LLC",,C08G61/02
+region_not_partner,11739421,2023,University of Pittsburgh—Of the Commonwealth System of Higher Education,,C23C16/45525
+region_not_partner,11746166,2023,"PROMERUS, LLC",,C08L45/00
+region_not_partner,11749427,2023,APTIV TECHNOLOGIES AG,,B29C48/156
+region_not_partner,11753702,2023,"H.C. STARCK SOLUTIONS EUCLID, LLC",,C23C14/185
+region_not_partner,11759853,2023,"Molten Metal Equipment Innovations, LLC",,B22D41/00
+region_not_partner,11759854,2023,"Molten Metal Equipment Innovations, LLC",,B22D41/02
+region_not_partner,11759855,2023,VESUVIUS U S A CORPORATION,,B22D41/02
+region_not_partner,11772317,2023,"AGR International, Inc.",,B29C49/783
+region_not_partner,11773241,2023,Kraton Corporation,,C08L9/06
+region_not_partner,11773244,2023,Celanese International Corporation,,C08L23/12
+region_not_partner,11773471,2023,HAMILTON SUNDSTRAND CORPORATION,,C22C21/00
+region_not_partner,11779979,2023,MATERION CORPORATION,,B21B45/004
+region_not_partner,11780977,2023,NA,,C08J5/18
+region_not_partner,11780980,2023,"Owens Corning Intellectual Capital, LLC",,C08J9/0066
+region_not_partner,11786921,2023,"Compass Systems & Sales, LLC",,B05B5/005
+region_not_partner,11787736,2023,"Meta Platforms, Inc.",,C03C25/002
+region_not_partner,11787895,2023,"ICP CONSTRUCTION, INC.",,C08G18/4211
+region_not_partner,11795285,2023,"PROMERUS, LLC; Merck Patent GmbH",,C08J5/18
+region_not_partner,11795303,2023,"GranBio Intellectual Property Holdings, LLC",,C08L1/04
+region_not_partner,11801544,2023,"GED Integrated Solutions, Inc.",,B21D53/74
+region_not_partner,11807739,2023,SAUDI ARABIAN OIL COMPANY,,C08K9/06
+region_not_partner,11814496,2023,The Procter & Gamble Company,,C08J9/0061
+region_not_partner,11820843,2023,Synthomer Adhesive Technologies LLC,,C08F220/1811
+region_not_partner,11826673,2023,CHIMERA TECHNOLOGY LLC,,B01D11/0265
+region_not_partner,11826725,2023,"SAINT-GOBAIN CERAMICS & PLASTICS, INC.",,B01J21/04
+region_not_partner,11826776,2023,GOODRICH CORPORATION,,B05D1/18
+region_not_partner,11826809,2023,"Stolle Machinery Company, LLC",,B21D22/20
+region_not_partner,11827951,2023,ArcelorMittal,,C21D9/561
+region_not_partner,11833568,2023,"ContiTech USA, Inc.",,B21D39/048
+region_not_partner,11833755,2023,General Electric Company,,B29C64/268
+region_not_partner,11834542,2023,"PROMERUS, LLC",,C08F32/08
+region_not_partner,11840750,2023,"H.C. STARCK SOLUTIONS EUCLID, LLC",,C22C27/04
+region_not_partner,11845242,2023,"Berry Global, Inc.",,B32B27/08
+region_not_partner,11845862,2023,CORNELL UNIVERSITY,,C08L71/02
+region_not_partner,11845880,2023,"PROMERUS, LLC",,C08F232/08
+region_not_partner,11850657,2023,"Molten Metal Equipment Innovations, LLC",,B22D41/00
+region_not_partner,11858036,2024,"Molten Metal Equipment Innovations, LLC",,B22D41/00
+region_not_partner,11858037,2024,"Molten Metal Equipment Innovations, LLC",,B22D41/00
+region_not_partner,11865577,2024,NA,,B05D7/532
+region_not_partner,11865785,2024,NA,,B29C64/386
+region_not_partner,11872628,2024,"Powdermet, Inc.",,B22F3/1112
+region_not_partner,11872740,2024,BERRY PLASTICS CORPORATION,,B29C48/0018
+region_not_partner,11874062,2024,"Pyrotek, Inc.",,F27B3/045
+region_not_partner,11879033,2024,"PROMERUS, LLC; GEORGIA TECH RESEARCH CORPORATION",,C08G61/02
+region_not_partner,11883869,2024,"Brilex Technical Solutions, LLC",,B21C35/04
+region_not_partner,11884840,2024,"PPG Industries Ohio, Inc.",,C09D5/002
+region_not_partner,11897991,2024,"PROMERUS, LLC",,C08F32/08
+region_not_partner,11898223,2024,"Terves, LLC",,C22C1/1068
+region_not_partner,11904341,2024,"COMPASS SYSTEMS & SALES, LLC",,B05B5/005
+region_not_partner,11913095,2024,"H.C. STARCK SOLUTIONS EUCLID, LLC",,C22C27/04
+region_not_partner,11913131,2024,"MacDermid, Incorporated",,C25D3/565
+region_not_partner,11920029,2024,MOLDED FIBER GLASS COMPANIES,,C08L67/02
+region_not_partner,11925952,2024,Nordson Corporation,,B05B5/025
+region_not_partner,11926738,2024,"Garland Industries, Inc.",,C08L95/00
+region_not_partner,11931800,2024,NA,,B22D23/06
+region_not_partner,11931802,2024,"Molten Metal Equipment Innovations, LLC",,B22D41/00
+region_not_partner,11931803,2024,NA,,B22D41/00
+region_not_partner,11932800,2024,LUKLA INC.,,C09K21/02
+region_not_partner,11939454,2024,SAUDI ARABIAN OIL COMPANY,,C08J5/005
+region_not_partner,11945196,2024,"PEAK NANO FILMS, LLC",,B29C48/49
+region_not_partner,11945890,2024,Mexichem Specialty Resins Inc.,,C08F214/06
+region_not_partner,11951545,2024,Materion Corporation,,B22F3/15
+region_not_partner,11951682,2024,"The Regents of the University of California; Technical University of Munich; Master Builders Solutions Admixtures US, LLC",,B29C64/165
+region_not_partner,11964437,2024,NA,,B29C64/393
+region_not_partner,11965082,2024,"PPG Architectural Finishes, Inc.",,C08L23/0853
+region_not_partner,11969797,2024,"Powdermet, Inc.",,B22F3/1112
+region_not_partner,11970399,2024,William Marsh Rice University,,C01B32/184
+region_not_partner,11970754,2024,"BEST PROCESS SOLUTIONS, INC.",,C22B1/248
+region_not_partner,11975982,2024,KEYSTONE METALS RECOVERY INC.,,C01B9/02
+region_not_partner,11976222,2024,Oatey Co.,,C08L27/24
+region_not_partner,11980922,2024,Materion Corporation,,B21B3/00
+region_not_partner,11981066,2024,Dynisco Instruments LLC,,B29C48/92
+region_not_partner,11981567,2024,NA,,C01B32/174
+region_not_partner,11987706,2024,Dow Global Technologies LLC; Dow Silicones Corporation,,C08L91/00
+region_not_partner,11987716,2024,"PROMERUS, LLC",,C08G61/08
+region_not_partner,11993536,2024,Vitro Flat Glass LLC,,C03C17/36
+region_not_partner,11993698,2024,THE EUCLID CHEMICAL COMPANY,,C08K9/04
+region_not_partner,12000007,2024,"Integrated Heat Treating Solutions, LLC",,C21D9/10
+region_not_partner,12000016,2024,"LOCUS SOLUTIONS IPCO, LLC",,C22B3/18
+region_not_partner,12005475,2024,"PPG Industries Ohio, Inc.",,B05D7/572
+region_not_partner,12005626,2024,"AGR International, Inc.",,B29C49/783
+region_not_partner,12006567,2024,Rolls-Royce Corporation,,C23C14/32
+region_not_partner,12011732,2024,"Compass Systems & Sales, LLC",,B05B5/005
+region_not_partner,12017268,2024,Chromalloy Gas Turbine LLC,,B22C1/00
+region_not_partner,12018356,2024,TERVES INC.,,C22F1/06
+region_not_partner,12024655,2024,OATEY CO.,,C09D5/002
+region_not_partner,12031027,2024,NA,,C08L7/00
+region_not_partner,12031189,2024,AJAX TOCCO MAGNETHERMIC CORPORATION,,C21D1/63
+region_not_partner,12036608,2024,"Board of Regents, The University of Texas System",,B22F10/80
+region_not_partner,12037247,2024,NA,,C01B32/194
+region_not_partner,12037431,2024,"PROMERUS, LLC",,C08F232/08
+region_not_partner,12037492,2024,TEKNOR APEX COMPANY,,C08L77/02
+region_not_partner,12037671,2024,Materion Corporation,,C22F1/08
+region_not_partner,12043756,2024,"Bond Distributing, Ltd.",,C09D4/00
+region_not_partner,12048960,2024,NA,,B22D11/1246
+region_not_partner,12048961,2024,NA,,B22D17/2038
+region_not_partner,12049405,2024,EMPA Eidg. Materialprafungs-und Forschungsartalt,,C01B33/1585
+region_not_partner,12059696,2024,The Boeing Company,,B05B13/0278
+region_not_partner,12059719,2024,Ridge Tool Company,,B21C47/04
+region_not_partner,12059726,2024,General Electric Company,,B22F10/00
+region_not_partner,12060495,2024,"PPG Industries Ohio, Inc.",,C09D163/00
+region_not_partner,12064803,2024,"ContiTech USA, Inc.",,B21D39/048
+region_not_partner,12065577,2024,"GUANGDONG HUARUN PAINTS CO., LTD",,C09D15/00
+region_not_partner,12065580,2024,Russell Standard Corp.,,C09D195/005
+region_not_partner,12076785,2024,"PYROTEK, INC.",,B22D39/02
+region_not_partner,12077660,2024,"Desktop Metal, Inc.",,C08L23/12
+region_not_partner,12084353,2024,"CHZ TECHNOLOGIES, LLC",,C01C1/0417
+region_not_partner,12087257,2024,NA,,B21D3/10
+region_not_partner,12091489,2024,NA,,C08G18/6204
+region_not_partner,12092562,2024,Tannas Company,,G01N17/02
+region_not_partner,12098249,2024,THE BOEING COMPANY,,C08G75/00
+region_not_partner,12098255,2024,NA,,C08J5/18
+region_not_partner,12110372,2024,"Akron Polymer Systems, Inc.",,C08J5/18
+region_not_partner,12115568,2024,"US Controls Acquisition, Ltd.",,B21B27/10
+region_not_partner,12115759,2024,ContiTech Transportbandsysteme GmbH,,B32B25/08
+region_not_partner,12122068,2024,Graco Minnesota Inc.,,B29B7/7615
+region_not_partner,12123078,2024,Howmet Aerospace Inc.,,C22C21/08
+region_not_partner,12128610,2024,Massachusetts Institute of Technology,,B29C64/129
+region_not_partner,12138620,2024,BASF Corporation,,B01J23/78
+region_not_partner,12139402,2024,BOARD OF SUPERVISORS OF LOUISIANSA STATE UNIVERSITY AND AGRICULTURAL AND MECHANICAL COLLEGE,,C01B21/50
+region_not_partner,12139633,2024,"Viking Products Group, Inc.",,C09D175/04
+region_not_partner,12139783,2024,Materion Corporation,,C22F1/08
+region_not_partner,12145296,2024,Saudi Arabian Oil Company,,B29C39/003
+region_not_partner,12146207,2024,"Terves, LLC",,C22C23/00
+region_not_partner,12146739,2024,"Emerson Professional Tools, LLC",,B21D7/14
+region_not_partner,12151416,2024,NA,,B29C45/586
+region_not_partner,12152119,2024,"Owens Corning Intellectual Capital, LLC",,C08J9/0066
+region_not_partner,12152130,2024,"GUANGDONG HUARUN PAINTS CO., LTD",,B05D7/546
+region_not_partner,12155142,2024,Materion Corporation,,C22C5/06
+region_not_partner,12157810,2024,Polyballistics LLC,,C08L23/22
+region_not_partner,12157832,2024,"PPG Industries Ohio, Inc.",,C09D5/448
+region_not_partner,12180329,2024,"PROMERUS, LLC; GEORGIA TECH RESEARCH CORPORATION",,C08G61/02
+region_not_partner,12180385,2024,"PROMERYS, LLC",,C08G61/08
+region_not_partner,12180561,2024,BASF Corporation,,C22B3/30
+region_not_partner,12186801,2025,"Pyrotek, Inc.",,B22D39/04
+region_not_partner,12186807,2025,"POWDERMET, INC.",,B22F3/105
+region_not_partner,12195391,2025,Ferro Corporation,,C03C8/06
+region_not_partner,12214523,2025,"Beehive Industries, LLC",,B22F10/14
+region_not_partner,12220870,2025,NA,,B29C64/386
+region_not_partner,12234342,2025,Chromaflo Technologies Corporation,,C08K3/041
+region_not_partner,12234353,2025,Mexichem Specialty Resins Inc.,,C08F14/06
+region_not_partner,12240009,2025,"Compass Systems & Sales, LLC",,B05B5/005
+region_not_partner,12246307,2025,"SAINT-GOBAIN CERAMICS & PLASTICS, INC.",,B01J21/04
+region_not_partner,12247786,2025,GrafTech International Holdings Inc.,,F27B3/28
+region_not_partner,12258459,2025,"ICP CONSTRUCTION, INC.",,C08J9/143
+region_not_partner,12263522,2025,NA,,B22D41/00
+region_not_partner,12269940,2025,DOWCO LLC,,C08L23/16
+region_not_partner,12275848,2025,ContiTech Deutschland GmbH,,C08L9/02
+region_not_partner,12280396,2025,PHOTEX INC.,,B05D7/14
+region_not_partner,12285798,2025,LightSpeed Concepts Inc.,,B22C9/02
+region_not_partner,12285931,2025,"Peak Nano Films, LLC",,B29C48/49
+region_not_partner,12286570,2025,Synthomer Inc.,,C09D133/08
+region_not_partner,12303970,2025,"NOVIS WORKS, LLC",,B22C1/226
+region_not_partner,12311434,2025,"Pyrotek, Inc.",,B22D2/003
+region_not_partner,12311580,2025,NA,,B29B7/80
+region_not_partner,12319833,2025,TREMCO CPG INC.,,C09D4/06
+region_not_partner,12325722,2025,"PROMERUS, LLC",,C07F7/188
+region_not_partner,12330140,2025,BASF CORPORATION; THE REGENTS OF THE UNIVERSITY OF CALIFORNIA,,B01J21/066
+region_not_partner,12330344,2025,"Broadview Group International, LLC",,B29B17/0206
+region_not_partner,12331805,2025,Infinity Engineered Products LLC,,B29C45/14
+region_not_partner,12338501,2025,Ajax Tocco Magnethermic Corporation,,C21D1/63
+region_not_partner,12343789,2025,NA,,B22D17/2209
+region_not_partner,12343943,2025,"THE RITESCREEN COMPANY, LLC",,B05C5/0204
+region_not_partner,12344729,2025,Vibrantz Technologies Inc.,,C08J5/005
+region_not_partner,12359074,2025,NA,,C09D7/65
+region_not_partner,12359290,2025,NA,,C22C27/04
+region_not_partner,12359303,2025,NA,,C23C14/3407
+region_not_partner,12370561,2025,"Compass Systems & Sales, LLC",,B05B5/005
+region_not_partner,12370597,2025,"PYROTEK, INC.",,B22C9/086
+region_not_partner,12370785,2025,"Berry Global, Inc.",,B32B27/08
+region_not_partner,12378392,2025,"Equistar Chemicals, LP",,C08L23/08
+region_not_partner,12391775,2025,"PROMERUS, LLC",,C08F132/08
+region_not_partner,12391814,2025,"ICP CONSTRUCTION, INC.",,C08J9/0038
+region_not_partner,12392524,2025,CLEVELAND TOOL AND MACHINE LLC,,B21D53/02
+region_not_partner,12398278,2025,NA,,C09D7/65
+region_not_partner,12403495,2025,The Boeing Company,,B05B16/40
+region_not_partner,12410525,2025,"MacDermid, Incorporated",,C23C28/021
+region_not_partner,12415307,2025,"AGR International, Inc.",,B29C49/783
+region_not_partner,12416084,2025,GOODRICH CORPORATION,,C23C22/06
+region_not_partner,12420334,2025,NA,,B22D27/08
+region_not_partner,12427726,2025,Schaeffler Technologies AG & Co. KG,,B05C5/0275
+region_not_partner,12427754,2025,"POLYMERPLUS, LLC",,B32B27/08
+region_not_partner,12428301,2025,NA,,C01B32/182
+region_not_partner,12441841,2025,"Akron Polymer Systems, Inc.",,C08G73/1007
+region_not_partner,12441865,2025,VIBRANTZ TECHNOLOGIES INC.,,C08K3/041
+region_not_partner,12453961,2025,BASF Corporation,,B01J23/26
+region_not_partner,12454458,2025,"Vibrantz Technologies, Inc.",,C01B32/174
+region_not_partner,12460080,2025,Momentive Performance Materials Inc.,,C08L83/06
+region_not_partner,12466733,2025,"Global Carbon Emissions Solutions, LLC",,C01B25/325
+region_not_partner,12467118,2025,"PYROTEK, INC.",,C22B13/025
+region_not_partner,12473413,2025,"Cruz Foam, Inc.",,C08J9/0061
+region_not_partner,12473453,2025,"PPG Industries Ohio, Inc.",,C09D143/02
+region_not_partner,12479022,2025,NA,,B22D17/2023
+region_not_partner,12479156,2025,APTIV TECHNOLOGIES AG,,B29C64/165
+region_not_partner,12480008,2025,NA,,C08K3/22
+region_not_partner,12497489,2025,THE BOEING COMPANY,,C08G75/00
