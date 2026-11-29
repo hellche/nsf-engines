@@ -8,6 +8,7 @@ Aliases (data/manual/assignee_aliases.csv) are known only for patents with an in
 partner_outside_region is a lower bound. NAMESAKES: partners whose patents belong to another firm with the same name.
 Input:  profile_v4_core/patents_engine.csv, tech_profile_v4.csv, assignee_aliases.csv, PATENT_DIR/raw/g_cpc_current.tsv.zip
 Output: data/processed/core_base/patents_context.csv
+        data/processed/core_base/partner_patents.csv   partner: found (any topic, any place), in_base, outside_region, region_unknown, other
 Run:    PATENT_DIR=... python3 py/07g_patent_context.py
 """
 import csv, os, re, subprocess, tempfile, unicodedata
@@ -49,4 +50,15 @@ base = {x["patent_id"] for x in rd("processed/core_base/patents.csv") if x["in_b
 assert inside == base, (len(inside), len(base), len(inside ^ base))
 with open(R / "data/processed/core_base/patents_context.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f); w.writerow(["group", "patent_id", "grant_year", "assignees", "partners", "first_code"]); w.writerows(sorted(out))
+cnt = {}
+grp_of = {o[1]: o[0] for o in out}
+for x in pe:
+    for p in x["P"]:
+        c = cnt.setdefault(p, Counter()); c["found"] += 1
+        c["in_base" if x["patent_id"] in base else grp_of.get(x["patent_id"], "other")] += 1
+with open(R / "data/processed/core_base/partner_patents.csv", "w", newline="", encoding="utf-8") as f:
+    w = csv.writer(f); w.writerow(["partner", "org_class", "found", "in_base", "outside_region", "region_unknown", "other"])
+    cls = {p["partner"]: p["org_class"] for p in rd("processed/partners.csv") if p["engine_name"] == N}
+    for p, c in sorted(cnt.items(), key=lambda q: (-q[1]["in_base"], -q[1]["found"])):
+        w.writerow([p, cls.get(p, ""), c["found"], c["in_base"], c["partner_outside_region"], c["partner_region_unknown"], c["other"]])
 print("base", len(base), Counter(o[0] for o in out), "unique", len({o[1] for o in out}))

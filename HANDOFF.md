@@ -689,3 +689,7 @@ Electric (7 сварочных: 0 да, 4 спорно, 3 нет), без сва
   83% (73–93%), со спорными 92%. Без порога исправляются перекосы против малых университетов. 4 пропущенных патента (Peak Nano 2, SWIMC 2)
   по решению пользователя пока не добавляем: 285.
 - Итоговые таблицы (сводка, правило целиком, короткое правило для слайда): `py/07h_summary.py` → `core_base/summary.csv`, `reports/drafts/neo_smart_technology_tables.md` и `.html`.
+- **Графики для слайдов (2026-11-29):** `reports/drafts/neo_smart_top_partners.Rmd` (ggplot) → HTML и PNG `neo_smart_*.png`. Данные: `py/07g_patent_context.py` →
+  `core_base/partner_patents.csv`; `py/07i_multi_codes.py` → `multi_codes.csv`, `hidden_ai.csv`, `ai_patents.csv`. Технология работы = только её главный
+  код. **Известная ошибка, пока не исправлена (решение пользователя):** у 12 патентов базы в `patents.csv` потеряна вторая технология (код и в целом
+  подклассе одной, и в группе другой: C09D133/167/175/183, C08J7, C08J11); на состав базы не влияет, искажает `neo_smart_top_patents_tech.png`.
