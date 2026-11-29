@@ -60,6 +60,10 @@ print(f"\ncategories marked by any run: {len(cons)}, kept: {len(kept)}, marked b
 #   level  subclass (CPC subclass kept `whole` in stage A: every group in it counts),
 #          topic    (OpenAlex topic: of a subfield kept `whole`, or scored in stage B),
 #          group    (CPC main group scored in stage B)
+#   tier   core  (kept by all 3 runs: whole in stage A, or score >= 2 in 3 of 3 runs) | broad (score >= 2 in 2 of 3)
+#          the broad profile = all rows, the core profile = rows with tier "core" (decided 2026-11-28)
+#          topics of a whole subfield are core by stage A, but were not scored one by one (see basis)
+#   report_line  lines reported apart from the main total: "Specialty chemicals", "C10M lubricants", else "main"
 #   basis  "stage A: whole (3 of 3 runs)" or "stage B: score >= 2 in k of 3 runs"
 # data/processed/tech_v4_b_scores.csv keeps every candidate with its three scores, kept or not.
 bfiles = sorted(MAN.glob("tech_v4_b_run*_part*.csv"))
@@ -96,8 +100,13 @@ kept = sc[sc.in_profile]
 prof.append(kept.assign(level=kept.kind.map({"cpc": "group", "oa": "topic"}),
                         basis="stage B: score >= 2 in " + kept.n_ge2.astype(str) + " of 3 runs"))
 prof = pd.concat(prof, ignore_index=True).merge(tech, on=["engine_name", "tech_id"])
+prof["tier"] = "core"
+prof.loc[prof.n_ge2 == 2, "tier"] = "broad"
+prof["report_line"] = "main"
+prof.loc[prof.tech_label == "Specialty chemicals", "report_line"] = "Specialty chemicals"
+prof.loc[prof.item_id.str.startswith("C10M"), "report_line"] = "C10M lubricants"
 cols = ["engine_name", "tech_id", "tech_label", "kind", "level", "item_id", "item_title", "basis", "mean_score",
-        "score1", "score2", "score3", "reason1"]
+        "score1", "score2", "score3", "reason1", "tier", "report_line"]
 prof = prof[cols].sort_values(["engine_name", "tech_id", "kind", "level", "item_id"])
 prof.to_csv(PROC / "tech_profile_v4.csv", index=False)
 agree_b = (s3.nunique(axis=1) == 1).mean()
