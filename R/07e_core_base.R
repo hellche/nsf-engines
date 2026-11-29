@@ -8,7 +8,7 @@
 #          a CPC code in the core; in_base = the FIRST CPC code (g_cpc_current, cpc_sequence 0) is in the core.
 # link_type (strongest): 1 NSF award person, 2 team, 3 leading researcher of a partner, 4 partner organisation.
 #          The award people and the team have no qualifying work or patent (checked below), so 3 and 4 remain.
-# flag_tyres: code B60C, or owner Bridgestone / Goodyear. flag_welding: code B23K, or owner Lincoln Electric. They mark, they do not remove.
+# flag_tyres: code B60C, or owner Bridgestone / Goodyear. flag_welding: code B23K, or owner Lincoln Electric. Tyres are only marked; welding patents are taken out of the base (in_base = FALSE) since 2026-11-29.
 #
 # Input:  profile_v4_core/patents_engine.csv, data/raw/openalex_works/inst_neo-smart__v4_core.json, tech_profile_v4.csv,
 #         partners.csv, people_roles_evidence.csv, works_people.csv, assignee_aliases.csv, PATENT_DIR
@@ -96,7 +96,9 @@ patents <- pat |> left_join(first_code, by = "patent_id") |> left_join(titles, b
             first_code, first_type, technologies, cpc_matched,
             flag_tyres = patent_id %in% has("B60C") | str_detect(partners, "Bridgestone|Goodyear"),
             flag_welding = patent_id %in% has("B23K") | str_detect(partners, "Lincoln Electric"),
-            code_found = !is.na(first_code)) |> arrange(desc(in_base), desc(grant_year), title)
+            code_found = !is.na(first_code)) |>
+  mutate(in_base = in_base & !flag_welding) |>     # welding is out of the base (user, 2026-11-29): see data/manual/core_base_precision_check.csv
+  arrange(desc(in_base), desc(grant_year), title)
 write_csv(patents, file.path(out, "patents.csv"))
 
 # ---- C10M (lubricants): a separate line, not part of in_base ----------------------------------------------
