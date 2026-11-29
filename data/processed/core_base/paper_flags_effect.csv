@@ -1,0 +1,5 @@
+flag,papers_flagged,papers_left
+Topic score below 0.3,8,692
+Topic score below 0.5,55,631
+Weak link to the partner,23,676
+Score below 0.3 or weak link,30,665
