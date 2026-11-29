@@ -693,3 +693,4 @@ Electric (7 сварочных: 0 да, 4 спорно, 3 нет), без сва
   `core_base/partner_patents.csv`; `py/07i_multi_codes.py` → `multi_codes.csv`, `hidden_ai.csv`, `ai_patents.csv`. Технология работы = только её главный
   код. **Известная ошибка, пока не исправлена (решение пользователя):** у 12 патентов базы в `patents.csv` потеряна вторая технология (код и в целом
   подклассе одной, и в группе другой: C09D133/167/175/183, C08J7, C08J11); на состав базы не влияет, искажает `neo_smart_top_patents_tech.png`.
+- Known noise: раздел о пропуске B60C1 (22 патента региона, Goodyear 12, Bridgestone 10; `core_base/patents_missed_b60c1.csv`); в базу не добавляем (решение пользователя).

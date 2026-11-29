@@ -6,6 +6,8 @@ All have the first CPC code in the core (profile v4) and are not welding (code B
   region_not_partner       an inventor in the counties, no partner among the owners
 Aliases (data/manual/assignee_aliases.csv) are known only for patents with an inventor in the counties or a partner name, so
 partner_outside_region is a lower bound. NAMESAKES: partners whose patents belong to another firm with the same name.
+Also: data/processed/core_base/patents_missed_b60c1.csv   patents of partners with an inventor in the counties whose first code is B60C1
+(tyres characterised by the chemical composition), a code outside the core; has_c08 = a polymer code (C08) is among the others
 Input:  profile_v4_core/patents_engine.csv, tech_profile_v4.csv, assignee_aliases.csv, PATENT_DIR/raw/g_cpc_current.tsv.zip
 Output: data/processed/core_base/patents_context.csv
         data/processed/core_base/partner_patents.csv   partner: found (any topic, any place), in_base, outside_region, region_unknown, other
@@ -29,11 +31,12 @@ for x in pe:
     x["P"] = {"Lubrizol Corporation" if y == "The Lubrizol Corporation" else y for y in s} - {N} - NAMESAKES
 with tempfile.NamedTemporaryFile("w", delete=False) as f: f.write("\n".join({x["patent_id"] for x in pe}) + "\n")
 cmd = (f"unzip -p '{PD}/raw/g_cpc_current.tsv.zip' | awk -F'\\t' 'NR==FNR{{a[$1];next}}{{p=$1;gsub(/\"/,\"\",p);"
-       f" if(p in a && ($2+0==0 || $5 ~ /B23K/)) print p\"\\t\"$2\"\\t\"$5\"\\t\"$6}}' {f.name} -")
-first, weld = {}, set()
+       f" if(p in a && ($2+0==0 || $5 ~ /B23K|C08/)) print p\"\\t\"$2\"\\t\"$5\"\\t\"$6}}' {f.name} -")
+first, weld, c08 = {}, set(), set()
 for l in subprocess.run(cmd, shell=True, capture_output=True, text=True, check=True).stdout.replace('"', "").splitlines():
     p, s, c, g = l.split("\t")
     if c == "B23K": weld.add(p)
+    if c.startswith("C08"): c08.add(p)
     if s == "0": first.setdefault(p, (c, g))
 C = [p for p in rd("processed/tech_profile_v4.csv") if p["tier"] == "core" and p["kind"] == "cpc"]
 sub = {p["item_id"] for p in C if p["level"] == "subclass"}; grp = {p["item_id"].split("/")[0] for p in C if p["level"] == "group"}
@@ -50,6 +53,11 @@ base = {x["patent_id"] for x in rd("processed/core_base/patents.csv") if x["in_b
 assert inside == base, (len(inside), len(base), len(inside ^ base))
 with open(R / "data/processed/core_base/patents_context.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f); w.writerow(["group", "patent_id", "grant_year", "assignees", "partners", "first_code"]); w.writerows(sorted(out))
+miss = [[x["patent_id"], x["grant_year"], x["assignees"], "; ".join(sorted(x["P"])), first[x["patent_id"]][1], x["patent_id"] in c08]
+        for x in pe if x["P"] and x["invented_in_region"] == "TRUE" and first.get(x["patent_id"], ("", ""))[1].startswith("B60C1/") and x["patent_id"] not in weld]
+with open(R / "data/processed/core_base/patents_missed_b60c1.csv", "w", newline="", encoding="utf-8") as f:
+    w = csv.writer(f); w.writerow(["patent_id", "grant_year", "assignees", "partners", "first_code", "has_c08"]); w.writerows(sorted(miss))
+print("B60C1", len(miss), "with C08", sum(m[5] for m in miss), Counter(m[3] for m in miss))
 cnt = {}
 grp_of = {o[1]: o[0] for o in out}
 for x in pe:
