@@ -4,7 +4,10 @@ Version: v4-b-1 (2026-11-28). For every technology, the candidates are (1) all m
 subclass and all topics of each OpenAlex subfield that stage A kept as `part`, and (2) every item the
 earlier profiles chose for the matching technology (v1 by levels, v3.1 simple), so that nothing chosen
 before is lost without a score. Categories kept as `whole` enter the profile entirely and are not scored.
-Files: `py/05v4b_stage_b_inputs.py`. The rubric below is the v3.1 judge rubric (`v3_1s_judge.md`) with
+Files: `py/05v4b_stage_b_inputs.py`. From 2026-11-29 the files are the light version (`--light`: CPC groups
+without their first-level subgroups, topics with 3 keywords), after the full files exhausted the usage limit; run 3,
+part 2 (Specialty chemicals) was scored on the full files. An embedding pre-filter was tested and not used for CPC
+(`py/05v4_embed_filter_test.py`: the groups the judge kept for chemicals ranked low, e.g. ammonia 581 of 590). The rubric below is the v3.1 judge rubric (`v3_1s_judge.md`) with
 rule 2 made explicit for the absence of a limit.
 
 Three independent runs (subagents in a chat, not through the API). Consensus (`py/05v4c_consensus.py`): an

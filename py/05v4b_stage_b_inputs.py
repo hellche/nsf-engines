@@ -14,7 +14,9 @@ which v4 technology each of them corresponds to.
 Output: <folder>/candidates/t<tech_id>_<kind>.txt (technology header + one candidate per line) and
         data/processed/tech_v4_b_candidates.csv (manifest: Engine, technology, kind, item, title, where it came from).
 Needs:  the stage A files in <folder> (py/05v4a_inputs.py <folder>).
-Run:    python3 py/05v4b_stage_b_inputs.py <folder>        (pandas only)
+Run:    python3 py/05v4b_stage_b_inputs.py <folder> [--light]        (pandas only)
+        --light: CPC groups without their first-level subgroups, OpenAlex topics with 3 keywords (about a
+        quarter of the text; used from 2026-11-29 after the full files ran into the usage limit)
 Prompt: py/prompts/v4_stage_b_fine.md
 """
 
@@ -27,7 +29,8 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent.parent
 PROC = ROOT / "data" / "processed"
 IN = Path(sys.argv[1])
-OUT = IN / "candidates"
+LIGHT = "--light" in sys.argv
+OUT = IN / ("candidates_light" if LIGHT else "candidates")
 OUT.mkdir(parents=True, exist_ok=True)
 
 # common-step technology (tech_minplus_technologies.csv) -> v4 technologies (tech_v4_technologies.csv)
@@ -88,7 +91,9 @@ for (e, t), g in a[a.status != "dropped"].groupby(["engine_name", "tech_id"]):
                     "<TAB>category\n")
             for _, r in c.iterrows():
                 cat = r.via.split("; ")[0]
-                f.write(f"{r.item_id}\t{r.item_title}\t{r.detail}\t{cat}\n")
+                detail = ("" if kind == "cpc" else ", ".join(r.detail.split(";")[:3]).replace(" ,", ",")) \
+                    if LIGHT else r.detail
+                f.write(f"{r.item_id}\t{r.item_title}\t{detail}\t{cat}\n")
         man.append(c.assign(engine_name=e, tech_id=t, kind=kind)[
             ["engine_name", "tech_id", "kind", "item_id", "item_title", "via"]])
 
