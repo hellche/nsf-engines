@@ -115,7 +115,7 @@ chk = read("manual/tech_v4_embedding_check.csv")
 EX = R_ - EW
 path(f"M{EX},{RY+RH/2} H{X0+OW+2}")
 box("v3", EX, RY, EW, RH, "Check with v3.1 embeddings",
-    ["geometric closeness: what did v4 miss?", "top 100 per technology: 800 codes", f"{len(chk)} not in the core; LLM check (Claude,",
+    ["geometric closeness: what did v4 miss?", "top 100 per v3.1 technology and kind: 800", f"{len(chk)} not in the core; LLM check (Claude,",
      f"titles + sampled papers): {na} topics added"])
 
 # classification trees: an indented outline, one line per level; the steps stand in a column on the right
