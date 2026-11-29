@@ -90,10 +90,10 @@ KX, KW = C6
 cell(KX, PAP, KW, PAT + LH - PAP, "Knowledge base", [], kind="kb")
 text(KX + KW / 2, PAP + LH / 2 + 8, "946", 40, 700)
 text(KX + KW / 2, PAP + LH / 2 + 36, "papers", 20, 400)
-text(KX + KW / 2, PAP + LH / 2 + 62, "83% on topic", 20, 400, "#333", italic=True)
+text(KX + KW / 2, PAP + LH / 2 + 62, "(707 with a", 20, 400, "#333")
+text(KX + KW / 2, PAP + LH / 2 + 86, "leading researcher)", 20, 400, "#333")
 text(KX + KW / 2, PAT + LH / 2 + 8, "285", 40, 700)
 text(KX + KW / 2, PAT + LH / 2 + 36, "patents", 20, 400)
-text(KX + KW / 2, PAT + LH / 2 + 62, "90% on topic", 20, 400, "#333", italic=True)
 # technology profile (v1 orange key cell) under the filter, fed by the grant text; it feeds both Topic cells
 PX, PY, PW, PH = FX, 600, FW, 100
 rect(PX, PY, PW, PH, "#f8dfa6", "#c27c00", 3.5)
