@@ -565,3 +565,46 @@ CPC патентов США 2021–25 по тексту, по всей стра�
 ### Окружение
 Облако: доступен api.openalex.org (ключ подставляется прокси). Remote Control к Маку (MacBook-Air-Elena-3, папка
 nsf-engines добавлена) пока не отдаёт папки облачной сессии — вероятно, нужно обновить приложение Claude на Маке.
+
+## 10. Профиль v4 для NEO-SMART (2026-11-29, облако) — продолжение раздела 9
+
+Решения пользователя: общий шаг — 6 технологий (`data/manual/tech_v4_technologies.csv`: Metals, Polymers, Specialty
+chemicals, Coatings, Materials life cycle and recovery, AI/ML for materials design); вход строго по тексту гранта 2026
+(Type-1 — только история в отчёте); эмбеддинги не используются (вариант «б»: иерархия); whole = все 3 прогона.
+
+### Процедура и файлы
+- Этап A (крупные категории, whole/part): промпт `py/prompts/v4_stage_a_coarse.md`, входы `py/05v4a_inputs.py <папка>`,
+  прогоны `data/manual/tech_v4_a_run{1,2,3}.csv`, свод `data/processed/tech_v4_a_consensus.csv`.
+- Этап B (оценка 0–3 групп и тем внутри part + всё, что выбирали v1 и v3.1): промпт `py/prompts/v4_stage_b_fine.md`,
+  входы `py/05v4b_stage_b_inputs.py <папка> --light` (без подгрупп CPC, 3 ключевых слова у тем; полные файлы съели
+  5-часовой лимит), прогоны `data/manual/tech_v4_b_run{1,2,3}_part{1,2,3}.csv` (part1 = Metals+Polymers, part2 =
+  Specialty chemicals, part3 = Coatings+Life cycle+AI/ML), свод и профиль: `python3 py/05v4c_consensus.py` →
+  `data/processed/tech_v4_b_scores.csv`, **`data/processed/tech_profile_v4.csv`** (level: subclass / group / topic).
+- Прогоны — подагенты в чате (не API), по ~120–130 тыс. токенов на часть; запускать по 2–3, проверять, что причины
+  индивидуальные (число уникальных reason ≈ числу строк; один прогон с 58 причинами на 768 строк был отброшен).
+- Проверка фильтра эмбеддингами (`py/05v4_embed_filter_test.py`, `data/processed/tech_v4_embed_rank.csv`): для CPC не
+  годится (группы, оставленные судьёй для chemicals, внизу рейтинга: аммиак 581 из 590); для тем OpenAlex работает,
+  но не используется. Нужен `.venv` (torch CPU, sentence-transformers, adapters) — кэш эмбеддингов в `data/raw/`.
+
+### Итог v4 (до пересчёта chemicals)
+Metals: 16 подклассов целиком (B21*, B22D, B22F, C21B/C/D, C22B/C/F, C25C) + 58 групп + 40 тем; Polymers: весь C08 +
+70 групп + 28 тем; Specialty chemicals: 187 групп + 12 тем — **нестабильно** (одинаковая оценка в 3 прогонах 38%);
+Coatings: C09D + 62 группы + 8 тем; Life cycle: 18 групп (C22B7, C22B3, C22B59, B29B17, C08J11, B09B3, Y02W30…) + 7 тем;
+AI/ML: G16C10/20/60 + 2 темы. Технологии пересекаются (C09D-группы в Polymers и т. п.) — в разбивке по технологиям
+помечать.
+
+### Где остановились
+1. **Пересчёт прогона 3 по chemicals на облегчённых файлах** (прогоны 1 и 2 были на облегчённых, 3 — на полных).
+   Старый прогон отложен как `data/manual/tech_v4_b_fullinput_run3_part2.csv` (скрипт свода его не читает). Новый
+   должен лечь в `data/manual/tech_v4_b_run3_part2.csv` (подагент был запущен; если файла нет — запустить заново по
+   тому же промпту на `candidates_light/t3_cpc.txt, t3_oa.txt`), затем `python3 py/05v4c_consensus.py`. Если разброс
+   останется — показывать chemicals отдельно с оговоркой.
+   Входные файлы этапа B лежат во временной папке; пересоздать:
+   `python3 py/05v4a_inputs.py <папка> && python3 py/05v4b_stage_b_inputs.py <папка> --light`.
+2. **Статьи OpenAlex по v1_levels, v3_1s, v4**: добавить эти версии в `R/profile.R` (`load_profile`; отдельный список
+   версий данных, не трогая `PROFILE_VERSIONS` сайта, иначе `08_render_site.R` будет рендерить их без патентов) и
+   прогнать `R/06a_openalex_works.R` (в облаке работает; `data/raw/openalex_topics.json` скачивается из API topics).
+   В v4 у NEO-SMART ~95 тем — укладывается в лимит OpenAlex 100 значений OR-фильтра.
+3. Патенты по v4 (06b, 06d, 07, 07b) — на Маке; подкласс целиком = код из 4 символов (06b это уже понимает), группа =
+   `C22B7` (без `/00`).
+4. Сравнение v1 / v3.1 / v4 по каждой технологии (пункты, статьи, патенты, LQ, точность по выборке), затем отчёт.
