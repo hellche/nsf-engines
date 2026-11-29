@@ -204,9 +204,11 @@ NEO-SMART,2,Polymers,oa,topic,T10810,Polymer composites and self-healing,stage A
 NEO-SMART,2,Polymers,oa,topic,T10859,Polymer Surface Interaction Studies,stage B: score >= 2 in 3 of 3 runs,2.0,2.0,2.0,2.0,polymer surfaces and brushes,core,main
 NEO-SMART,2,Polymers,oa,topic,T11145,Epoxy Resin Curing Processes,stage A: whole subfield polymers_and_plastics (3 of 3 runs),,,,,polymer research,core,main
 NEO-SMART,2,Polymers,oa,topic,T11360,Flame retardant materials and properties,stage A: whole subfield polymers_and_plastics (3 of 3 runs),,,,,polymer research,core,main
+NEO-SMART,2,Polymers,oa,topic,T11379,Rheology and Fluid Dynamics Studies,"added: v3.1 embeddings, rank 26 of 100, LLM check",,,,,,core,main
 NEO-SMART,2,Polymers,oa,topic,T11471,Block Copolymer Self-Assembly,stage B: score >= 2 in 3 of 3 runs,3.0,3.0,3.0,3.0,block copolymer self-assembly,core,main
 NEO-SMART,2,Polymers,oa,topic,T11511,Dyeing and Modifying Textile Fibers,stage A: whole subfield polymers_and_plastics (3 of 3 runs),,,,,polymer research,broad,main
 NEO-SMART,2,Polymers,oa,topic,T11595,Textile materials and evaluations,stage A: whole subfield polymers_and_plastics (3 of 3 runs),,,,,polymer research,broad,main
+NEO-SMART,2,Polymers,oa,topic,T11608,Dielectric materials and actuators,"added: v3.1 embeddings, rank 11 of 100, LLM check",,,,,,core,main
 NEO-SMART,2,Polymers,oa,topic,T11686,Dendrimers and Hyperbranched Polymers,stage A: whole subfield polymers_and_plastics (3 of 3 runs),,,,,polymer research,core,main
 NEO-SMART,2,Polymers,oa,topic,T12084,Synthesis and properties of polymers,stage A: whole subfield polymers_and_plastics (3 of 3 runs),,,,,polymer research,core,main
 NEO-SMART,2,Polymers,oa,topic,T12416,Polymer Nanocomposite Synthesis and Irradiation,stage A: whole subfield polymers_and_plastics (3 of 3 runs),,,,,polymer research,core,main
@@ -384,6 +386,7 @@ NEO-SMART,3,Chemicals,cpc,group,Y02P20/00,Technologies relating to chemical indu
 NEO-SMART,3,Chemicals,oa,topic,T10353,Zeolite Catalysis and Synthesis,stage B: score >= 2 in 3 of 3 runs,2.0,2.0,2.0,2.0,zeolite catalysts for chemical conversion,core,Chemicals
 NEO-SMART,3,Chemicals,oa,topic,T10495,Catalysts for Methane Reforming,stage B: score >= 2 in 3 of 3 runs,3.0,3.0,3.0,3.0,methane reforming to methanol and FT chemicals from gas,core,Chemicals
 NEO-SMART,3,Chemicals,oa,topic,T11009,Catalysis for Biomass Conversion,stage B: score >= 2 in 2 of 3 runs,1.67,2.0,1.0,2.0,catalytic biomass to platform chemicals,broad,Chemicals
+NEO-SMART,3,Chemicals,oa,topic,T11557,Lubricants and Their Additives,"added: v3.1 embeddings, rank 56 of 100, LLM check",,,,,,core,Chemicals
 NEO-SMART,3,Chemicals,oa,topic,T11593,Carbon dioxide utilization in catalysis,stage B: score >= 2 in 3 of 3 runs,2.0,2.0,2.0,2.0,CO2 to carbonates chemicals,core,Chemicals
 NEO-SMART,3,Chemicals,oa,topic,T11825,Catalysis and Oxidation Reactions,stage B: score >= 2 in 3 of 3 runs,2.67,3.0,2.0,3.0,"propane dehydrogenation and methane coupling, gas to chemicals",core,Chemicals
 NEO-SMART,3,Chemicals,oa,topic,T11831,Chemical Synthesis and Reactions,stage B: score >= 2 in 2 of 3 runs,1.67,2.0,1.0,2.0,"esterification with solid acid catalysts, process chemistry",broad,Chemicals

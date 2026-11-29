@@ -102,6 +102,14 @@ prof.append(wo.assign(item_id=wo.topic_id, item_title=wo.topic, level="topic",
 kept = sc[sc.in_profile]
 prof.append(kept.assign(level=kept.kind.map({"cpc": "group", "oa": "topic"}),
                         basis="stage B: score >= 2 in " + kept.n_ge2.astype(str) + " of 3 runs"))
+# items added after the check against the embeddings of v3.1 (data/manual/tech_v4_additions.csv; the check of all 569
+# top-100 codes missing from the core: data/manual/tech_v4_embedding_check.csv); not scored by the three-run judge
+add = pd.read_csv(MAN / "tech_v4_additions.csv", dtype={"tech_id": int})
+dup = add.merge(pd.concat(prof)[["engine_name", "tech_id", "item_id"]], on=["engine_name", "tech_id", "item_id"])
+if len(dup):
+    raise SystemExit(f"additions already in the profile: {dup.item_id.tolist()}")
+prof.append(add.assign(level="topic", basis="added: v3.1 embeddings, rank " + add.embedding_rank.astype(str) + " of 100, LLM check")
+            [["engine_name", "tech_id", "kind", "level", "item_id", "item_title", "basis"]])
 prof = pd.concat(prof, ignore_index=True).merge(tech, on=["engine_name", "tech_id"])
 prof["tier"] = "core"
 prof.loc[prof.n_ge2 == 2, "tier"] = "broad"

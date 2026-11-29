@@ -57,7 +57,8 @@ for (k in names(codes4)) {
 
 One row per technology and code; a code shared by two technologies repeats
 (`r n_distinct(codes4$oa$code)` different topics, `r n_distinct(codes4$cpc$code)` different CPC codes).
-Basis: *whole section* = taken whole in all three runs; otherwise the scores of the three runs.
+Basis: *whole section* = taken whole in all three runs; *score* = the scores of the three runs; *added* = missed by the
+steps above, found among the 100 nearest codes of the v3.1 embeddings and chosen in a check by an LLM (not by the three-run judge).
 
 <script>
 // Dropdowns: OpenAlex or CPC codes of version 4, one technology or all

@@ -1,6 +1,7 @@
 author_id,name,partners,works,main_technology
 A5006076838,Tirumalai S. Srivatsan,University of Akron,39,Metals
 A5075286558,Othmane Benafan,NASA Glenn Research Center,36,Metals
+A5052172266,Lei J. Zhu,Case Western Reserve University,33,Polymers
 A5002216207,Tushar Borkar,Cleveland State University,26,Metals
 A5002963148,Junpeng Wang,University of Akron,24,Polymers
 A5035126635,Bryan J. Harder,NASA Glenn Research Center,24,Coatings
@@ -15,6 +16,7 @@ A5046423105,Gary E. Wnek,Case Western Reserve University,16,Polymers
 A5080161180,Rigoberto C. Advíncula,Case Western Reserve University,15,Polymers
 A5090600581,James M. Eagan,University of Akron,15,Polymers
 A5100366069,Dong Zhang,University of Akron,15,Polymers
+A5012851703,Guanchun Rui,Case Western Reserve University,14,Polymers
 A5060566070,Robert X. Gao,Case Western Reserve University,14,Metals
 A5005429869,David M. Bastidas,University of Akron,13,Metals
 A5059555241,Yijing Tang,University of Akron,13,Polymers
@@ -23,32 +25,37 @@ A5085904418,Roger H. French,Case Western Reserve University,13,AI/ML for materia
 A5110023646,R.D. Noebe,NASA Glenn Research Center,13,Metals
 A5013794190,Rohan N. Akolkar,Case Western Reserve University,12,Metals
 A5020724814,Ica Manas‐Zloczower,Case Western Reserve University,12,Polymers
+A5100636057,Shi‐Qing Wang,University of Akron,12,Polymers
+A5067616114,Fardin Khabaz,University of Akron,11,Polymers
 A5078114526,Ulises Martin,University of Akron,11,Metals
 A5080356006,Kang N. Lee,NASA Glenn Research Center,11,Coatings
+A5085611781,Elshad Allahyarov,Case Western Reserve University,11,Polymers
+A5111585300,Eric Baer,Case Western Reserve University,11,Polymers
+A5008605509,Toshikazu Miyoshi,University of Akron,10,Polymers
 A5024601679,Chris Yingchun Yuan,Case Western Reserve University,10,Materials life cycle and recovery
 A5053711093,Qixin Zhou,University of Akron,10,Metals; Coatings
+A5063878603,А. I. Isayev,University of Akron,10,Polymers
 A5071562700,N.J.H. Holroyd,Case Western Reserve University,10,Metals
 A5071817711,Pawan Kumar Tripathi,Case Western Reserve University,10,AI/ML for materials design
 A5072682834,Joshua Stuckner,NASA Glenn Research Center,10,AI/ML for materials design
 A5077982234,Jonathan A. Salem,NASA Glenn Research Center,10,Coatings
-A5100636057,Shi‐Qing Wang,University of Akron,10,Materials life cycle and recovery
+A5084201091,Svetlana Morozova,Case Western Reserve University,10,Polymers
 A5008419897,Christopher Kantzos,NASA Glenn Research Center,9,Metals
-A5008605509,Toshikazu Miyoshi,University of Akron,9,Polymers
 A5015614144,Satyavan P. Digole,Cleveland State University,9,Metals
 A5022875234,F. Ernst,Case Western Reserve University,9,AI/ML for materials design
 A5036627946,Renuka Subhash Patil,University of Akron,9,Polymers
 A5037580967,Lihan Rong,Case Western Reserve University,9,Polymers
 A5057346726,Glen S. Bigelow,NASA Glenn Research Center,9,Metals
 A5061453332,Christine E. Duval,Case Western Reserve University,9,Metals
+A5063027655,Philip L. Taylor,Case Western Reserve University,9,Polymers
+A5078919511,Zehao Fan,University of Akron,9,Materials life cycle and recovery
 A5080730961,Stephen Z. D. Cheng,University of Akron,9,Polymers
 A5024602039,Steven M. Arnold,NASA Glenn Research Center,8,AI/ML for materials design
 A5029409733,Zeyu Wang,University of Akron,8,Polymers
 A5032105648,Gregory N. Morscher,University of Akron,8,Coatings
 A5043836622,David L. Ellis,NASA Glenn Research Center,8,Metals
 A5078601277,Laura S. Bruckman,Case Western Reserve University,8,Metals
-A5078919511,Zehao Fan,University of Akron,8,Materials life cycle and recovery
 A5082914999,Hatsuo Ishida,Case Western Reserve University,8,Polymers
-A5084201091,Svetlana Morozova,Case Western Reserve University,8,Polymers
 A5090601696,Tanmay Tiwari,University of Akron,8,Metals
 A5093294140,Manoj Mugale,Cleveland State University,8,Metals
 A5102962045,Yalin Dong,University of Akron,8,Metals
@@ -59,15 +66,16 @@ A5018939237,Devavrat Sathe,University of Akron,7,Polymers
 A5032099778,Sanoj Karki,Cleveland State University,7,Metals
 A5043881256,Sammy A. Ojo,University of Akron,7,Metals
 A5045515961,Jennifer L. W. Carter,Case Western Reserve University,7,Metals
+A5056508088,Michael J. A. Hore,Case Western Reserve University,7,Polymers
 A5062826423,Pedro Cortes,Youngstown State University,7,Metals
-A5067616114,Fardin Khabaz,University of Akron,7,Polymers
 A5075712660,Jianjing Zhang,Case Western Reserve University,7,Metals
 A5083632856,Yuchu Liu,University of Akron,7,Polymers
 A5093964408,Thomas G. Ciardi,Case Western Reserve University,7,AI/ML for materials design
 A5100601102,Jia Li,University of Akron,7,Polymers
 A5100684405,Xiang Cheng,Case Western Reserve University,7,Polymers
-A5111585300,Eric Baer,Case Western Reserve University,7,Polymers
+A5001454717,Mesfin Tsige,University of Akron,6,Polymers
 A5018439637,Mohsen Seifi,Case Western Reserve University,6,Metals
+A5023322788,Abhinendra Singh,Case Western Reserve University,6,Polymers
 A5031878694,Kang Shen,Case Western Reserve University,6,Materials life cycle and recovery
 A5039453773,Travis Smith,University of Akron,6,Polymers
 A5040669675,Yalin Dong,University of Akron,6,Metals
@@ -76,13 +84,14 @@ A5042567603,Xiaoyun Yan,University of Akron,6,Polymers
 A5043942109,James L. Smialek,NASA Glenn Research Center,6,Coatings
 A5053215012,Mayank Garg,Cleveland State University,6,Metals
 A5055691911,Michael Skowrons,Kent State University,6,Polymers
+A5058571119,João Manuel Maia,Case Western Reserve University,6,Polymers
 A5058966367,Theodore J. Hammer,University of Akron,6,Polymers
 A5064706937,Pushpa Raj Paudel,Kent State University,6,Polymers
 A5070964366,Zichen Ling,University of Akron,6,Polymers
 A5074592335,Chrys Wesdemiotis,University of Akron,6,Polymers
 A5077651453,Metin Karayilan,Case Western Reserve University,6,Polymers
+A5080071255,Weinan Xu,University of Akron,6,Polymers
 A5087819529,Ali Dhinojwala,University of Akron,6,Polymers
-A5001454717,Mesfin Tsige,University of Akron,5,Polymers
 A5005007341,Mark D. Foster,University of Akron,5,Polymers
 A5008988786,Julie Renner,Case Western Reserve University,5,Metals
 A5014584841,Peter E. Caltagirone,NASA Glenn Research Center,5,Metals
@@ -92,17 +101,18 @@ A5022074859,Craig C. Menzemer,University of Akron,5,Materials life cycle and rec
 A5026579240,Ge Jin,Case Western Reserve University,5,Polymers
 A5029700659,Abdol Hadi Mokarizadeh,University of Akron,5,Chemicals
 A5030851509,Eric Brizes,NASA Glenn Research Center,5,Metals
+A5035246854,Alessandro Perego,University of Akron,5,Polymers
 A5040287366,John M. Senko,University of Akron,5,Metals; Coatings
 A5043790360,Timothy M. Smith,NASA Glenn Research Center,5,Metals
 A5044976825,Nicholas Scott Sinclair,Case Western Reserve University,5,Metals
 A5046273292,K. Manigandan,University of Akron,5,Metals
 A5048420700,Jayvic Cristian Jimenez,Case Western Reserve University,5,Metals
-A5052172266,Lei J. Zhu,Case Western Reserve University,5,Polymers
-A5056508088,Michael J. A. Hore,Case Western Reserve University,5,Polymers
-A5058571119,João Manuel Maia,Case Western Reserve University,5,Polymers
+A5058395439,Harsh Pandya,University of Akron,5,Polymers
 A5061056347,Arafath Nihar,Case Western Reserve University,5,Metals
 A5061550343,Siamak Farhad,University of Akron,5,Metals
+A5069163726,Jiahao Huang,Case Western Reserve University; University of Akron,5,Polymers
 A5072868294,Seiyoung Yoon,University of Akron,5,Polymers
+A5079723342,Tianxiong Ju,Case Western Reserve University,5,Polymers
 A5085982115,Clayton Cooper,Case Western Reserve University,5,Metals
 A5088963484,Amin Jamei Oskouei,Case Western Reserve University,5,Polymers
 A5090460336,Vidhukrishnan Naiker,University of Akron,5,Polymers
