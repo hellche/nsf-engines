@@ -623,13 +623,14 @@ display: flex; align-items: center; flex-wrap: wrap; gap: 4px 20px; min-height: 
 </div>
 
 
-<p>The core base of NEO-SMART has <strong>707 papers</strong> and
+<p>The core base of NEO-SMART has <strong>946 papers</strong> and
 <strong>285 patents</strong>, all chosen by the same rule:</p>
 <ul>
 <li><strong>Papers:</strong> the primary topic is among the <a href="methodology.html#version-4">core codes</a>; an article, review,
 conference paper or chapter up to 2025; an author at a partner in the
-region; at least one leading researcher (an author with five or more
-such papers).</li>
+region. 707 of them have a leading researcher among the authors (an
+author at such a partner with five or more of these papers); this is a
+mark, not a condition.</li>
 <li><strong>Patents:</strong> the first CPC code is among the core
 codes; owned by a partner; an inventor in the region; granted 2021–2025;
 not a welding patent (removed after the check below).</li>
@@ -638,11 +639,14 @@ not a welding patent (removed after the check below).</li>
 work follows the same rule, and report them here.</p>
 <div id="precision" class="section level2">
 <h2>How precise is the base?</h2>
-<p>30 random papers and 50 random patents: is the work about the
+<p>60 random papers and 50 random patents: is the work about the
 technologies named in the grant? In brackets, the 95% interval. The
-patents come from two random samples: 23 from a first one (30 patents,
-of which 7 were welding, removed since) and 30 from a second one, drawn
-after welding was removed; 3 patents were in both and count once.</p>
+papers are 30 from the 707 with a leading researcher and 30 from the
+other 239; the shares for all papers weight the two groups by their
+size. The patents come from two random samples: 23 from a first one (30
+patents, of which 7 were welding, removed since) and 30 from a second
+one, drawn after welding was removed; 3 patents were in both and count
+once.</p>
 <div class="no-sort">
 <table>
 <colgroup>
@@ -668,12 +672,12 @@ after welding was removed; 3 patents were in both and count once.</p>
 <tbody>
 <tr class="odd">
 <td align="left">Papers</td>
-<td align="right">30</td>
-<td align="right">26</td>
-<td align="right">2</td>
-<td align="right">2</td>
-<td align="left">87% (70–95%)</td>
-<td align="left">93% (79–98%)</td>
+<td align="right">60</td>
+<td align="right">48</td>
+<td align="right">7</td>
+<td align="right">5</td>
+<td align="left">83% (73–93%)</td>
+<td align="left">92% (85–100%)</td>
 </tr>
 <tr class="even">
 <td align="left">Patents</td>
@@ -687,23 +691,23 @@ after welding was removed; 3 patents were in both and count once.</p>
 </tbody>
 </table>
 </div>
-<p>2 of the 30 papers are off topic: 7% (2–21%). In the first sample of
-patents, all off-topic ones were welding equipment and software, and
-none of the welding patents was clearly on topic, so welding is out of
-the base (59 patents; 285 remain). Besides welding, one sampled patent
-is off topic: it is on collagen, counted as electroplating; the
-borderline ones are equipment, such as an extruder part or a paint
-roller.</p>
+<p>Off topic: 8% (0–15%) of the papers.</p>
+<p>In the first sample of patents, all off-topic ones were welding
+equipment and software, and none of the welding patents was clearly on
+topic, so welding is out of the base (59 patents; 285 remain). Besides
+welding, one sampled patent is off topic: it is on collagen, counted as
+electroplating; the borderline ones are equipment, such as an extruder
+part or a paint roller.</p>
 <div class="no-sort">
 <table style="width:100%;">
 <colgroup>
-<col width="25%" />
+<col width="30%" />
 <col width="7%" />
 <col width="8%" />
 <col width="10%" />
 <col width="9%" />
-<col width="15%" />
-<col width="22%" />
+<col width="14%" />
+<col width="20%" />
 </colgroup>
 <thead>
 <tr class="header">
@@ -717,6 +721,24 @@ roller.</p>
 </tr>
 </thead>
 <tbody>
+<tr class="odd">
+<td align="left">Papers with a leading researcher</td>
+<td align="right">30</td>
+<td align="right">26</td>
+<td align="right">2</td>
+<td align="right">2</td>
+<td align="left">87% (70–95%)</td>
+<td align="left">93% (79–98%)</td>
+</tr>
+<tr class="even">
+<td align="left">Other papers</td>
+<td align="right">30</td>
+<td align="right">22</td>
+<td align="right">5</td>
+<td align="right">3</td>
+<td align="left">73% (56–86%)</td>
+<td align="left">90% (74–97%)</td>
+</tr>
 <tr class="odd">
 <td align="left">Tyre patents</td>
 <td align="right">23</td>
@@ -775,8 +797,9 @@ authors is on the Engine’s team or in the grant proposal.</p>
 </tr>
 <tr class="even">
 <td>Link to the Engine</td>
-<td>a leading researcher at the University of Akron</td>
-<td>a leading researcher at Case Western Reserve University</td>
+<td>an author at the University of Akron (a leading researcher)</td>
+<td>an author at Case Western Reserve University (a leading
+researcher)</td>
 </tr>
 <tr class="odd">
 <td>Other authors of the partner</td>
@@ -813,11 +836,6 @@ not materials</td>
 </tbody>
 </table>
 </div>
-<p><strong>A weakness of the rule.</strong> A leading researcher is an
-author with at least five papers in the base topics, and off-topic
-papers count towards the five. Without the cave paper its researcher has
-four papers; without the two papers on cold storage the other one also
-has four. Neither would pass.</p>
 </div>
 <div id="filters" class="section level2">
 <h2>Why we do not filter them out</h2>
@@ -829,47 +847,42 @@ they would remove mostly good papers.</p>
 <tr class="header">
 <th align="left">Flag</th>
 <th align="right">Papers flagged</th>
-<th align="right">Papers left if removed</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td align="left">Topic score below 0.3</td>
-<td align="right">8</td>
-<td align="right">692</td>
+<td align="right">11</td>
 </tr>
 <tr class="even">
 <td align="left">Topic score below 0.5</td>
-<td align="right">55</td>
-<td align="right">631</td>
+<td align="right">85</td>
 </tr>
 <tr class="odd">
 <td align="left">Weak link to the partner</td>
-<td align="right">23</td>
-<td align="right">676</td>
+<td align="right">52</td>
 </tr>
 <tr class="even">
 <td align="left">Score below 0.3 or weak link</td>
-<td align="right">30</td>
-<td align="right">665</td>
+<td align="right">62</td>
 </tr>
 </tbody>
 </table>
 </div>
 <ul>
 <li><strong>Topic score:</strong> OpenAlex’s own score of the paper’s
-primary topic. Half of the papers score above 0.97. Of the 26 papers
-below 0.4, two are clearly off topic by title (the caves and one on the
-fatigue of cortical bone).</li>
+primary topic. Half of the papers score above 0.96. Of the 26 papers
+below 0.4 that have a leading researcher, two are clearly off topic by
+title (the caves and one on the fatigue of cortical bone).</li>
 <li><strong>Weak link:</strong> only one author is at a regional
-partner, and that author also lists another institution. Of the 23, one
-is clearly off topic by title (cold storage).</li>
-<li><strong>Papers left</strong> is smaller than the base minus the
-flagged papers, because some researchers then have fewer than five.</li>
+partner, and that author also lists another institution. Of the 23 that
+have a leading researcher, one is clearly off topic by title (cold
+storage).</li>
 </ul>
-<p>Clearly off topic among the papers we looked at: four (the caves, two
-on cold food storage, cortical bone). They stay in the base. There may
-be others among the papers we did not read.</p>
+<p>Clearly off topic among the papers we looked at: seven (the caves,
+two on cold food storage, cortical bone, fog collection by beetles,
+employee commutes, a DNA hydrogel for cancer therapy). They stay in the
+base. There may be others among the papers we did not read.</p>
 </div>
 
 <!-- Sortable columns and a search box for site tables (included via `includes: after_body`) -->

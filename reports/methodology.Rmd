@@ -61,7 +61,7 @@ Basis: *whole section* = taken whole in all three runs; *score* = the scores of 
 steps above, found among the 100 nearest codes of the v3.1 embeddings and chosen in a check by an LLM (not by the three-run judge).
 
 <small>[Known noise](noise.html): how precise the base is, and which off-topic works we know about.
-Precision was judged once by a language model (Claude), not blind; 13 of the 30 papers checked have no abstract.</small>
+Precision was judged once by a language model (Claude), not blind; 24 of the 60 papers checked have no abstract.</small>
 
 <script>
 // Dropdowns: OpenAlex or CPC codes of version 4, one technology or all
