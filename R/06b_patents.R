@@ -165,7 +165,8 @@ patents_engine <- patents_engine |>
     cpc |> filter(cpc_subclass %in% cc[nchar(cc) == 4] | cpc_main %in% cc[nchar(cc) > 4]) |>
       distinct(patent_id) |> mutate(engine_name = e, in_tech_profile = TRUE)
   }), by = c("engine_name", "patent_id")) |>
-  mutate(in_tech_profile = coalesce(in_tech_profile, FALSE)) |>
+  # NA (unknown), not FALSE, for Engines that the profile does not cover
+  mutate(in_tech_profile = if_else(engine_name %in% codes$engine_name, coalesce(in_tech_profile, FALSE), NA)) |>
   select(-n_inventors_region)
 
 # inventors living in the Engine's region, for every patent (partner patents are often filed elsewhere)

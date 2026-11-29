@@ -141,6 +141,15 @@ metrics <- engines |>
   left_join(lq_profile, by = "engine_name") |>
   mutate(team_inventors = coalesce(team_inventors, 0L))
 
+# a profile may cover only some Engines (v4: NEO-SMART): the profile-dependent numbers of the others are missing, not 0
+no_profile <- setdiff(metrics$engine_name, unique(profile$engine_name))
+profile_cols <- c("people_works_in_topics", "partner_works_in_topics", "partner_works_in_topics_region",
+                  "pat_region_tech", "pat_region_tech_partner", "pat_partner_region_tech",
+                  "share_region_tech_by_partners", "share_partner_region_in_tech",
+                  "region_share_us_profile", "lq_profile")
+metrics <- metrics |>
+  mutate(across(any_of(profile_cols), \(x) replace(x, engine_name %in% no_profile, NA)))
+
 write_csv(metrics, proc_path("metrics_engine.csv"))
 write_csv(patents_year, proc_path("metrics_patents_year.csv"))
 write_csv(papers_year, proc_path("metrics_papers_year.csv"))

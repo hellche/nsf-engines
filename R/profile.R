@@ -4,6 +4,11 @@
 #   v1    (default) manual statements, R/05_tech_profile.R -> data/processed/tech_profile.csv
 #   v3_1  core of profile v3.1, py/05v3_1c_core.py -> data/processed/tech_profile_v3_1_core.csv (rows in_core),
 #         1-2 OpenAlex topics and CPC main groups per technology of the grant
+#   v1_levels  LLM choice by levels, py/05v1b_levels_consensus.py -> tech_profile_v1_levels.csv
+#   v3_1s      v3.1 simple (embeddings + judge), py/05v3_1s_judge_consensus.py -> tech_profile_v3_1s.csv (in_profile)
+#   v4_core, v4_broad  profile v4, py/05v4c_consensus.py -> tech_profile_v4.csv (tier core / all rows); NEO-SMART only,
+#                      the other Engines get NA, not 0, in the profile metrics
+# PROFILE_VERSIONS are the versions on the site; DATA_VERSIONS can also be computed, but are not rendered.
 #
 # Files that depend on the profile are kept per version: v1 in data/processed/ (as before),
 # other versions in data/processed/profile_<version>/. Everything else (Engines, people, partners) is shared.
@@ -16,12 +21,13 @@ library(stringr)
 library(here)
 
 PROFILE_VERSIONS <- c("v1", "v3_1")
+DATA_VERSIONS    <- c(PROFILE_VERSIONS, "v1_levels", "v3_1s", "v4_core", "v4_broad")
 PROFILE_LABELS   <- c(v1 = "v1", v3_1 = "v3.1")
 PROFILE_SITE_DIR <- c(v1 = "", v3_1 = "v3")   # site: v1 in docs/, v3.1 in docs/v3/ (R/08_render_site.R)
 
 profile_version <- function() {
   v <- Sys.getenv("PROFILE_VERSION", "v1")
-  if (!v %in% PROFILE_VERSIONS) stop("PROFILE_VERSION must be one of: ", paste(PROFILE_VERSIONS, collapse = ", "))
+  if (!v %in% DATA_VERSIONS) stop("PROFILE_VERSION must be one of: ", paste(DATA_VERSIONS, collapse = ", "))
   v
 }
 
@@ -53,8 +59,14 @@ load_profile <- function(version = profile_version()) {
       tidyr::separate_longer_delim(cpc, delim = ";") |> mutate(cpc = str_trim(cpc)) |> filter(cpc != "")
     return(bind_rows(topics, cpc))
   }
-  core <- read_csv(here("data", "processed", "tech_profile_v3_1_core.csv"), show_col_types = FALSE) |>
-    filter(in_core)
+  rd <- \(f) read_csv(here("data", "processed", f), show_col_types = FALSE)
+  core <- switch(version,
+    v3_1      = rd("tech_profile_v3_1_core.csv") |> filter(in_core),
+    v1_levels = rd("tech_profile_v1_levels.csv"),
+    v3_1s     = rd("tech_profile_v3_1s.csv") |> filter(in_profile),
+    v4_core   = rd("tech_profile_v4.csv") |> filter(tier == "core"),
+    v4_broad  = rd("tech_profile_v4.csv"),
+    stop("no profile file for version ", version))
   # subfield ids of the topics, from the OpenAlex topic list (cached by py/00_reference_lists.py / 05v2a)
   tl <- jsonlite::read_json(here("data", "raw", "openalex_topics.json"), simplifyVector = FALSE)
   sub <- tibble(topic_id = str_remove(vapply(tl, \(t) t$id, ""), "https://openalex.org/"),

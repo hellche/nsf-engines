@@ -62,8 +62,11 @@ print(f"\ncategories marked by any run: {len(cons)}, kept: {len(kept)}, marked b
 #          group    (CPC main group scored in stage B)
 #   tier   core  (kept by all 3 runs: whole in stage A, or score >= 2 in 3 of 3 runs) | broad (score >= 2 in 2 of 3)
 #          the broad profile = all rows, the core profile = rows with tier "core" (decided 2026-11-28)
+#          data/manual/tech_v4_overrides.csv moves single items to another tier, with the reason
+#          the judge saw the label "Specialty chemicals" (tech_v4_technologies.csv); the grant says only "chemicals",
+#          so the profile shows "Chemicals" (scores unchanged)
 #          topics of a whole subfield are core by stage A, but were not scored one by one (see basis)
-#   report_line  lines reported apart from the main total: "Specialty chemicals", "C10M lubricants", else "main"
+#   report_line  lines reported apart from the main total: "Chemicals", "C10M lubricants", else "main"
 #   basis  "stage A: whole (3 of 3 runs)" or "stage B: score >= 2 in k of 3 runs"
 # data/processed/tech_v4_b_scores.csv keeps every candidate with its three scores, kept or not.
 bfiles = sorted(MAN.glob("tech_v4_b_run*_part*.csv"))
@@ -102,8 +105,14 @@ prof.append(kept.assign(level=kept.kind.map({"cpc": "group", "oa": "topic"}),
 prof = pd.concat(prof, ignore_index=True).merge(tech, on=["engine_name", "tech_id"])
 prof["tier"] = "core"
 prof.loc[prof.n_ge2 == 2, "tier"] = "broad"
+for _, o in pd.read_csv(MAN / "tech_v4_overrides.csv", dtype={"tech_id": int}).iterrows():
+    m = (prof.engine_name == o.engine_name) & (prof.tech_id == o.tech_id) & (prof.item_id == o.item_id)
+    if not m.any():
+        raise SystemExit(f"override of an item not in the profile: {o.item_id}")
+    prof.loc[m, "tier"] = o.tier
+prof["tech_label"] = prof.tech_label.replace({"Specialty chemicals": "Chemicals"})
 prof["report_line"] = "main"
-prof.loc[prof.tech_label == "Specialty chemicals", "report_line"] = "Specialty chemicals"
+prof.loc[prof.tech_label == "Chemicals", "report_line"] = "Chemicals"
 prof.loc[prof.item_id.str.startswith("C10M"), "report_line"] = "C10M lubricants"
 cols = ["engine_name", "tech_id", "tech_label", "kind", "level", "item_id", "item_title", "basis", "mean_score",
         "score1", "score2", "score3", "reason1", "tier", "report_line"]

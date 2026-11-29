@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 1770" width="920" height="1770">
+<title>Technology profile v4, NEO-SMART core, steps and trees</title>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<style>
+text { font-family: Helvetica, Arial, "DejaVu Sans", sans-serif; }
+.box { fill: #fff; stroke: #222; stroke-width: 1.5; }
+.v4 { fill: #8fa8e0; stroke: #2f4b8f; stroke-width: 2; }
+.v4t { fill: #8fa8e0; stroke: #2f4b8f; stroke-width: 1.2; }
+.pr { fill: #fff; stroke: #999; stroke-width: 1.5; stroke-dasharray: 6 4; }
+.unst { fill: #fff; stroke: #222; stroke-width: 1.5; stroke-dasharray: 6 4; }
+.chosen { fill: #fff; stroke: #111; stroke-width: 3; }
+.out1 { fill: #fff; stroke: #222; stroke-width: 2.5; }
+.q { fill: #fff; stroke: #222; stroke-width: 1.2; }
+.qs { font-size: 12.5px; fill: #222; text-anchor: middle; }
+.qb { font-size: 12.5px; font-weight: 700; fill: #111; text-anchor: middle; }
+.qss { font-size: 11.5px; fill: #555; text-anchor: middle; }
+.stp { font-size: 15px; font-weight: 700; fill: #2f4b8f; }
+.stp2 { font-size: 13px; font-weight: 700; fill: #2f4b8f; text-anchor: end; }
+.cd { font-size: 12.5px; font-weight: 700; fill: #111; text-anchor: middle; }
+.sl2 { font-size: 13px; fill: #222; }
+.sm { font-size: 12.5px; fill: #555; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.sl { font-size: 12px; fill: #555; }
+.th { font-size: 16px; font-weight: 700; fill: #111; text-anchor: middle; }
+.t { font-size: 15px; font-weight: 700; fill: #111; text-anchor: middle; }
+.s { font-size: 12.5px; fill: #555; text-anchor: middle; }
+.si { font-size: 12.5px; font-style: italic; fill: #555; text-anchor: middle; }
+.bt { font-size: 15px; font-weight: 700; fill: #222; }
+.tag { font-size: 12.5px; font-weight: 700; fill: #111; text-anchor: end; }
+.ln { fill: none; stroke: #222; stroke-width: 1.5; }
+</style></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<rect class="v4" x="40" y="20" width="840" height="46"/>
+<text class="th" x="460.0" y="49">v4: LLM top-down, no limit per technology (NEO-SMART only)</text>
+<path class="ln" d="M460.0,66 V95" marker-end="url(#a)"/>
+<rect class="box" x="40" y="96" width="840" height="60"/>
+<text class="t" x="460.0" y="120">1 NSF award: NEO-SMART</text>
+<text class="s" x="460.0" y="140">title + abstract (NSF website)</text>
+<path class="ln" d="M460.0,156 V185" marker-end="url(#a)"/>
+<rect class="box" x="40" y="186" width="840" height="104"/>
+<text class="bt" x="58" y="214">6 technologies of the grant</text>
+<rect class="q" x="66" y="232" width="118" height="40"/>
+<text class="qs" x="125.0" y="256.0">Metals</text>
+<rect class="q" x="200" y="232" width="118" height="40"/>
+<text class="qs" x="259.0" y="256.0">Polymers</text>
+<rect class="q" x="334" y="232" width="118" height="40"/>
+<text class="qs" x="393.0" y="256.0">Chemicals</text>
+<rect class="q" x="468" y="232" width="118" height="40"/>
+<text class="qs" x="527.0" y="256.0">Coatings</text>
+<rect class="q" x="602" y="232" width="118" height="40"/>
+<text class="qs" x="661.0" y="256.0">Life cycle</text>
+<rect class="q" x="736" y="232" width="118" height="40"/>
+<text class="qs" x="795.0" y="256.0">AI/ML</text>
+<rect class="box" x="520.0" y="320" width="250" height="76"/>
+<text class="t" x="645.0" y="344">Coarse categories</text>
+<text class="s" x="645.0" y="364">652 CPC subclasses</text>
+<text class="s" x="645.0" y="381">250 OpenAlex subfields</text>
+<path class="ln" d="M275.0,290 V418 H460.0"/>
+<path class="ln" d="M645.0,396 V418 H460.0"/>
+<path class="ln" d="M460.0,418 V439" marker-end="url(#a)"/>
+<rect class="v4" x="230.0" y="440" width="460" height="92"/>
+<text class="t" x="460.0" y="464">LLM prompt: mark coarse categories</text>
+<rect class="q" x="297.0" y="480" width="140" height="34"/>
+<text class="qs" x="367.0" y="501.0">Technology</text>
+<rect class="q" x="483.0" y="480" width="140" height="34"/>
+<text class="qs" x="553.0" y="501.0">Whole / part / no</text>
+<path class="ln" d="M437.0,497 H482.0" marker-end="url(#a)"/>
+<text class="tag" x="676.0" y="502">× 3</text>
+<path class="ln" d="M460.0,532 V560"/>
+<path class="ln" d="M165.0,560 H755.0"/>
+<path class="ln" d="M165.0,560 V587" marker-end="url(#a)"/>
+<path class="ln" d="M460.0,560 V587" marker-end="url(#a)"/>
+<path class="ln" d="M755.0,560 V587" marker-end="url(#a)"/>
+<rect class="box" x="40" y="588" width="250" height="76"/>
+<text class="t" x="165.0" y="612">Whole</text>
+<text class="s" x="165.0" y="632">3 of 3 runs</text>
+<text class="s" x="165.0" y="649">23 CPC subclasses + 2 subfields</text>
+<rect class="chosen" x="335.0" y="588" width="250" height="76"/>
+<text class="t" x="460.0" y="612">Part</text>
+<text class="s" x="460.0" y="632">≥ 2 of 3 runs, not all whole</text>
+<text class="s" x="460.0" y="649">89 CPC subclasses + 36 subfields</text>
+<rect class="pr" x="630" y="588" width="250" height="76"/>
+<text class="t" x="755.0" y="612">No</text>
+<text class="s" x="755.0" y="632">marked by 0 or 1 run</text>
+<text class="s" x="755.0" y="649">dropped</text>
+<path class="ln" d="M460.0,664 V693" marker-end="url(#a)"/>
+<rect class="box" x="260.0" y="694" width="400" height="80"/>
+<text class="t" x="460.0" y="718">2,324 candidates</text>
+<text class="s" x="460.0" y="738">OpenAlex topics (945) + Patent CPC groups (1,379)</text>
+<text class="si" x="460.0" y="755">(see what topics/groups, subfields/subclasses are below)</text>
+<path class="ln" d="M460.0,774 V803" marker-end="url(#a)"/>
+<rect class="v4" x="230.0" y="804" width="460" height="92"/>
+<text class="t" x="460.0" y="828">LLM judge: score the candidates</text>
+<rect class="q" x="297.0" y="844" width="140" height="34"/>
+<text class="qs" x="367.0" y="865.0">Candidate</text>
+<rect class="q" x="483.0" y="844" width="140" height="34"/>
+<text class="qs" x="553.0" y="865.0">Score 0–3</text>
+<path class="ln" d="M437.0,861 H482.0" marker-end="url(#a)"/>
+<text class="tag" x="676.0" y="866">× 3</text>
+<path class="ln" d="M165.0,664 V931" marker-end="url(#a)"/>
+<path class="ln" d="M460.0,896 V931" marker-end="url(#a)"/>
+<rect class="out1" x="40" y="932" width="840" height="96"/>
+<text class="t" x="460.0" y="964">Core: 358 codes</text>
+<text class="s" x="460.0" y="986">CPC: 23 whole subclasses (478 groups inside) + 252 groups</text>
+<text class="s" x="460.0" y="1006">OpenAlex: 83 topics = 26 from 2 whole subfields + 57 scored topics</text>
+<text class="stp" x="40" y="178">Step 1</text>
+<text class="stp" x="40" y="491">Step 2</text>
+<text class="stp" x="40" y="855">Step 3</text>
+<text class="stp" x="40" y="920">Step 4</text>
+<text class="bt" x="40" y="1084">CPC (patents)</text>
+<rect class="q" x="52" y="1100" width="33.4" height="27"/>
+<text class="cd" x="68.7" y="1118">C</text>
+<text class="sl2" x="97.4" y="1118">Section: Chemistry; metallurgy</text>
+<path class="ln" d="M60,1126 V1150 H76"/>
+<rect class="q" x="82" y="1136" width="48.2" height="27"/>
+<text class="cd" x="106.1" y="1154">C22</text>
+<text class="sl2" x="142.2" y="1154">Class: Metallurgy</text>
+<path class="ln" d="M90,1162 V1186 H106"/>
+<rect class="v4" x="112" y="1172" width="55.6" height="27"/>
+<text class="cd" x="139.8" y="1190">C22C</text>
+<text class="sl2" x="179.6" y="1190">SUBCLASS: Alloys</text>
+<text class="stp2" x="880" y="1190">Step 2: whole (Metals)</text>
+<path class="ln" d="M120,1198 V1222 H136"/>
+<rect class="q" x="142" y="1208" width="92.60000000000001" height="27"/>
+<text class="cd" x="188.3" y="1226">C22C38/00</text>
+<text class="sl2" x="246.60000000000002" y="1226">Group: Ferrous alloys</text>
+<text class="stp2" x="880" y="1226">included with the subclass</text>
+<path class="ln" d="M150,1234 V1258 H166"/>
+<rect class="q" x="172" y="1244" width="92.60000000000001" height="27"/>
+<text class="cd" x="218.3" y="1262">C22C38/18</text>
+<text class="sl2" x="276.6" y="1262">Subgroup: containing chromium</text>
+<text class="stp2" x="880" y="1262">included with the subclass</text>
+<path class="ln" d="M60,1126 V1294 H76"/>
+<rect class="q" x="82" y="1280" width="48.2" height="27"/>
+<text class="cd" x="106.1" y="1298">C23</text>
+<text class="sl2" x="142.2" y="1298">Class: Coating metallic material</text>
+<path class="ln" d="M90,1306 V1330 H106"/>
+<rect class="q" x="112" y="1316" width="55.6" height="27"/>
+<text class="cd" x="139.8" y="1334">C23C</text>
+<text class="sl2" x="179.6" y="1334">SUBCLASS: Coating metallic material</text>
+<text class="stp2" x="880" y="1334">Step 2: part (Coatings)</text>
+<path class="ln" d="M120,1342 V1366 H136"/>
+<rect class="v4" x="142" y="1352" width="85.2" height="27"/>
+<text class="cd" x="184.6" y="1370">C23C2/00</text>
+<text class="sl2" x="239.2" y="1370">GROUP: Hot-dipping in molten material</text>
+<text class="stp2" x="880" y="1370">Step 3: scores 3, 3, 3, taken</text>
+<path class="ln" d="M150,1378 V1402 H166"/>
+<rect class="q" x="172" y="1388" width="85.2" height="27"/>
+<text class="cd" x="214.6" y="1406">C23C2/06</text>
+<text class="sl2" x="269.2" y="1406">Subgroup: Zinc or cadmium</text>
+<text class="stp2" x="880" y="1406">included with the group</text>
+<text class="bt" x="40" y="1478">OpenAlex (papers)</text>
+<rect class="q" x="52" y="1494" width="202.0" height="27"/>
+<text class="cd" x="153.0" y="1512">Domain: Physical Sciences</text>
+<path class="ln" d="M60,1520 V1544 H76"/>
+<rect class="q" x="82" y="1530" width="194.8" height="27"/>
+<text class="cd" x="179.4" y="1548">Field: Materials Science</text>
+<path class="ln" d="M90,1556 V1580 H106"/>
+<rect class="v4" x="112" y="1566" width="216.4" height="27"/>
+<text class="cd" x="220.2" y="1584">SUBFIELD: Metals and Alloys</text>
+<text class="stp2" x="880" y="1584">Step 2: whole (Metals)</text>
+<path class="ln" d="M120,1592 V1616 H136"/>
+<rect class="q" x="142" y="1602" width="288.40000000000003" height="27"/>
+<text class="cd" x="286.20000000000005" y="1620">Topic: Iron and Steelmaking Processes</text>
+<text class="stp2" x="880" y="1620">included with the subfield</text>
+<path class="ln" d="M90,1556 V1652 H106"/>
+<rect class="q" x="112" y="1638" width="295.6" height="27"/>
+<text class="cd" x="259.8" y="1656">SUBFIELD: Surfaces, Coatings and Films</text>
+<text class="stp2" x="880" y="1656">Step 2: part (Coatings)</text>
+<path class="ln" d="M120,1664 V1688 H136"/>
+<rect class="v4" x="142" y="1674" width="317.2" height="27"/>
+<text class="cd" x="300.6" y="1692">TOPIC: High-Temperature Coating Behaviors</text>
+<text class="stp2" x="880" y="1692">Step 3: scores 3, 3, 3, taken</text>
+<path class="ln" d="M120,1664 V1724 H136"/>
+<rect class="pr" x="142" y="1710" width="374.8" height="27"/>
+<text class="cd" x="329.4" y="1728">TOPIC: Nanofabrication and Lithography Techniques</text>
+<text class="stp2" x="880" y="1728">Step 3: scores 0, 0, 0, not taken</text>
+</svg>

@@ -1,0 +1,276 @@
+technology,code,title,level,basis
+Metals,B21B,Rolling of metal,whole subclass,whole section
+Metals,B21C,"Manufacture of metal sheets, wire, rods, tubes, profiles or like semi-manufactured products otherwise than by rolling; auxiliary operations used in connection with metal-working without essentially removing material",whole subclass,whole section
+Metals,B21D,"Working or processing of sheet metal or metal tubes, rods or profiles without essentially removing material; punching metal",whole subclass,whole section
+Metals,B21F,Working or processing of metal wire,whole subclass,whole section
+Metals,B21H,"Making particular metal objects by rolling, e.g. screws, wheels, rings, barrels, balls",whole subclass,whole section
+Metals,B21J,Forging; hammering; pressing metal; riveting; forge furnaces,whole subclass,whole section
+Metals,B21K,"Making forged or pressed metal products, e.g. horse-shoes, rivets, bolts or wheels",whole subclass,whole section
+Metals,B22D,Casting of metals; casting of other substances by the same processes or devices,whole subclass,whole section
+Metals,B22F,Working metallic powder; manufacture of articles from metallic powder; making metallic powder; apparatus or devices specially adapted for metallic powder,whole subclass,whole section
+Metals,C21B,Manufacture of iron or steel,whole subclass,whole section
+Metals,C21C,"Processing of pig-iron, e.g. refining, manufacture of wrought-iron or steel; treatment in molten state of ferrous alloys",whole subclass,whole section
+Metals,C21D,"Modifying the physical structure of ferrous metals; general devices for heat treatment of ferrous or non-ferrous metals or alloys; making metal malleable, e.g. by decarburisation or tempering",whole subclass,whole section
+Metals,C22B,Production and refining of metals; pretreatment of raw materials,whole subclass,whole section
+Metals,C22C,Alloys,whole subclass,whole section
+Metals,C22F,Changing the physical structure of non-ferrous metals and non-ferrous alloys,whole subclass,whole section
+Metals,C25C,"Processes for the electrolytic production, recovery or refining of metals; apparatus therefor",whole subclass,whole section
+Metals,B22C1/00,Compositions of refractory mould or core materials; Grain structures thereof; Chemical or physical features in the formation or manufacture of moulds,group,score 2/2/2
+Metals,B22C9/00,Moulds or cores; Moulding processes,group,score 2/2/2
+Metals,B22C25/00,Foundry moulding plants,group,score 2/2/2
+Metals,B23D79/00,"Methods, machines, or devices not covered elsewhere, for working metal by removal of material",group,score 2/2/2
+Metals,B23D81/00,"Methods, machines, or devices for working metal, covered by more than one main group in this subclass",group,score 2/2/2
+Metals,B23H1/00,"Electrical discharge machining, i.e. removing metal with a series of rapidly recurring electrical discharges between an electrode and a workpiece in the presence of a fluid dielectric",group,score 2/2/2
+Metals,B23H3/00,"Electrochemical machining, i.e. removing metal by passing current between an electrode and a workpiece in the presence of an electrolyte",group,score 2/2/2
+Metals,B23H9/00,Machining specially adapted for treating particular metal objects or for obtaining special effects or results on metal objects,group,score 2/2/2
+Metals,B23K1/00,"Soldering, e.g. brazing, or unsoldering",group,score 2/2/2
+Metals,B23K5/00,Gas flame welding,group,score 2/2/2
+Metals,B23K9/00,Arc welding or cutting,group,score 2/2/2
+Metals,B23K11/00,Resistance welding; Severing by resistance heating,group,score 2/2/2
+Metals,B23K20/00,"Non-electric welding by applying impact or other pressure, with or without the application of heat, e.g. cladding or plating",group,score 2/2/2
+Metals,B23K35/00,"Rods, electrodes, materials, or media, for use in soldering, welding, or cutting",group,score 2/2/3
+Metals,C23C2/00,Hot-dipping or immersion processes for applying the coating material in the molten state without affecting the shape; Apparatus therefor,group,score 2/2/2
+Metals,C23C8/00,"Solid state diffusion of only non-metal elements into metallic material surfaces; Chemical surface treatment of metallic material by reaction of the surface with a reactive gas, leaving reaction products of surface material in the coating, e.g. conversion coatings, passivation of metals",group,score 2/2/2
+Metals,C23C10/00,Solid state diffusion of only metal elements or silicon into metallic material surfaces,group,score 2/2/2
+Metals,C23C12/00,Solid state diffusion of at least one non-metal element other than silicon and at least one metal element or silicon into metallic material surfaces,group,score 2/2/2
+Metals,C23C18/00,"Chemical coating by decomposition of either liquid compounds or solutions of the coating forming compounds, without leaving reaction products of surface material in the coating; Contact plating",group,score 2/2/2
+Metals,C23C22/00,"Chemical surface treatment of metallic material by reaction of the surface with a reactive liquid, leaving reaction products of surface material in the coating, e.g. conversion coatings, passivation of metals",group,score 2/2/2
+Metals,C23C30/00,"Coating with metallic material characterised only by the composition of the metallic material, i.e. not characterised by the coating process",group,score 2/2/3
+Metals,C23D3/00,Chemical treatment of the metal surfaces prior to coating,group,score 2/2/2
+Metals,C23F1/00,Etching metallic material by chemical means,group,score 2/2/2
+Metals,C23F3/00,Brightening metals by chemical means,group,score 2/2/2
+Metals,C23F11/00,Inhibiting corrosion of metallic material by applying inhibitors to the surface in danger of corrosion or adding them to the corrosive agent,group,score 2/2/2
+Metals,C23F13/00,Inhibiting corrosion of metals by anodic or cathodic protection,group,score 2/2/2
+Metals,C23F17/00,Multi-step processes for surface treatment of metallic material involving at least one process provided for in class C23 and at least one process covered by subclass C21D or C22F or class C25,group,score 2/2/2
+Metals,C23G1/00,Cleaning or pickling metallic material with solutions or molten salts,group,score 2/2/2
+Metals,C25D1/00,Electroforming,group,score 2/2/2
+Metals,C25D3/00,Electroplating: Baths therefor,group,score 2/2/2
+Metals,C25D5/00,Electroplating characterised by the process; Pretreatment or after-treatment of workpieces,group,score 2/2/2
+Metals,C25D11/00,"Electrolytic coating by surface reaction, i.e. forming conversion layers",group,score 2/2/2
+Metals,C25F1/00,"Electrolytic cleaning, degreasing, pickling or descaling",group,score 2/2/2
+Metals,C25F3/00,Electrolytic etching or polishing,group,score 2/2/2
+Metals,F27B3/00,"Hearth-type furnaces, e.g. of reverberatory type; Electric arc furnaces ; Tank furnaces",group,score 2/2/2
+Metals,F27D27/00,Stirring devices for molten material,group,score 2/2/2
+Metals,Y02P10/00,Technologies related to metal processing,group,score 2/2/3
+Polymers,C08C,Treatment or chemical modification of rubbers,whole subclass,whole section
+Polymers,C08F,Macromolecular compounds obtained by reactions only involving carbon-to-carbon unsaturated bonds,whole subclass,whole section
+Polymers,C08G,Macromolecular compounds obtained otherwise than by reactions only involving unsaturated carbon-to-carbon bonds,whole subclass,whole section
+Polymers,C08J,"Working-up; general processes of compounding; after-treatment not covered by subclasses c08b, c08c, c08f, c08g or c08h",whole subclass,whole section
+Polymers,C08K,Use of inorganic or non-macromolecular organic substances as compounding ingredients,whole subclass,whole section
+Polymers,C08L,Compositions of macromolecular compounds,whole subclass,whole section
+Polymers,B29B7/00,Mixing; Kneading,group,score 2/2/2
+Polymers,B29B9/00,Making granules,group,score 2/2/2
+Polymers,B29B17/00,Recovery of plastics or other constituents of waste material containing plastics;,group,score 2/2/2
+Polymers,B29C35/00,"Heating, cooling or curing, e.g. crosslinking or vulcanising; Apparatus therefor",group,score 2/2/2
+Polymers,B29C39/00,"Shaping by casting, i.e. introducing the moulding material into a mould or between confining surfaces without significant moulding pressure; Apparatus therefor",group,score 2/2/2
+Polymers,B29C43/00,"Compression moulding, i.e. applying external pressure to flow the moulding material; Apparatus therefor",group,score 2/2/2
+Polymers,B29C44/00,"Shaping by internal pressure generated in the material, e.g. swelling or foaming ; Producing porous or cellular expanded plastics articles",group,score 2/2/2
+Polymers,B29C45/00,"Injection moulding, i.e. forcing the required volume of moulding material through a nozzle into a closed mould; Apparatus therefor",group,score 2/2/2
+Polymers,B29C48/00,"Extrusion moulding, i.e. expressing the moulding material through a die or nozzle which imparts the desired form; Apparatus therefor",group,score 2/2/2
+Polymers,B29C49/00,"Blow-moulding, i.e. blowing a preform or parison to a desired shape within a mould; Apparatus therefor",group,score 2/2/2
+Polymers,B29C51/00,"Shaping by thermoforming , i.e. shaping sheets or sheet like preforms after heating, e.g. shaping sheets in matched moulds or by deep-drawing; Apparatus therefor",group,score 2/2/2
+Polymers,B29C55/00,"Shaping by stretching, e.g. drawing through a die; Apparatus therefor",group,score 2/2/2
+Polymers,B29C64/00,"Additive manufacturing, i.e. manufacturing of three-dimensional [3D] objects by additive deposition, additive agglomeration or additive layering, e.g. by 3D printing, stereolithography or selective laser sintering",group,score 2/2/2
+Polymers,B29C65/00,"Joining or sealing of preformed parts , e.g. welding of plastics materials; Apparatus therefor",group,score 2/2/2
+Polymers,B29C70/00,"Shaping composites, i.e. plastics material comprising reinforcements, fillers or preformed parts, e.g. inserts",group,score 2/2/2
+Polymers,B29D7/00,"Producing flat articles, e.g. films or sheets",group,score 2/2/2
+Polymers,B32B25/00,Layered products comprising a layer of natural or synthetic rubber,group,score 2/2/2
+Polymers,B32B27/00,Layered products comprising a layer of synthetic resin,group,score 2/2/2
+Polymers,C08B3/00,Preparation of cellulose esters of organic acids,group,score 2/2/2
+Polymers,C08B11/00,Preparation of cellulose ethers,group,score 2/2/2
+Polymers,C08B15/00,"Preparation of other cellulose derivatives or modified cellulose , e.g. complexes",group,score 2/2/2
+Polymers,C09D123/00,Coating compositions based on homopolymers or copolymers of unsaturated aliphatic hydrocarbons having only one carbon-to-carbon double bond; Coating compositions based on derivatives of such polymers,group,score 2/2/2
+Polymers,C09D127/00,"Coating compositions based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by a halogen; Coating compositions based on derivatives of such polymers",group,score 2/2/2
+Polymers,C09D133/00,"Coating compositions based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by only one carboxyl radical, or of salts, anhydrides, esters, amides, imides, or nitriles thereof; Coating compositions based on derivatives of such polymers",group,score 2/2/2
+Polymers,C09D153/00,Coating compositions based on block copolymers containing at least one sequence of a polymer obtained by reactions only involving carbon-to-carbon unsaturated bonds; Coating compositions based on derivatives of such polymers,group,score 2/2/2
+Polymers,C09D163/00,Coating compositions based on epoxy resins; Coating compositions based on derivatives of epoxy resins,group,score 2/2/2
+Polymers,C09D167/00,Coating compositions based on polyesters obtained by reactions forming a carboxylic ester link in the main chain; Coating compositions based on derivatives of such polymers,group,score 2/2/2
+Polymers,C09D175/00,Coating compositions based on polyureas or polyurethanes; Coating compositions based on derivatives of such polymers,group,score 2/2/2
+Polymers,C09D179/00,"Coating compositions based on macromolecular compounds obtained by reactions forming in the main chain of the macromolecule a linkage containing nitrogen, with or without oxygen, or carbon only, not provided for in groups C09D161/00 - C09D177/00",group,score 2/2/2
+Polymers,C09D183/00,"Coating compositions based on macromolecular compounds obtained by reactions forming in the main chain of the macromolecule a linkage containing silicon, with or without sulfur, nitrogen, oxygen, or carbon only; Coating compositions based on derivatives of such polymers",group,score 2/2/2
+Polymers,C09J123/00,Adhesives based on homopolymers or copolymers of unsaturated aliphatic hydrocarbons having only one carbon-to-carbon double bond; Adhesives based on derivatives of such polymers,group,score 2/2/2
+Polymers,C09J133/00,"Adhesives based on homopolymers or copolymers of compounds having one or more unsaturated aliphatic radicals, each having only one carbon-to-carbon double bond, and at least one being terminated by only one carboxyl radical, or of salts, anhydrides, esters, amides, imides, or nitriles thereof; Adhesives based on derivatives of such polymers",group,score 2/2/2
+Polymers,C09J153/00,Adhesives based on block copolymers containing at least one sequence of a polymer obtained by reactions only involving carbon-to-carbon unsaturated bonds; Adhesives based on derivatives of such polymers,group,score 2/2/2
+Polymers,C09J163/00,Adhesives based on epoxy resins; Adhesives based on derivatives of epoxy resins,group,score 2/2/2
+Polymers,C09J175/00,Adhesives based on polyureas or polyurethanes; Adhesives based on derivatives of such polymers,group,score 2/2/2
+Polymers,C09J183/00,"Adhesives based on macromolecular compounds obtained by reactions forming in the main chain of the macromolecule a linkage containing silicon, with or without sulfur, nitrogen, oxygen, or carbon only; Adhesives based on derivatives of such polymers",group,score 2/2/2
+Polymers,D01D5/00,"Formation of filaments, threads, or the like",group,score 2/2/2
+Polymers,D01F6/00,Monocomponent artificial filaments or the like of synthetic polymers; Manufacture thereof,group,score 2/2/2
+Polymers,D01F8/00,"Conjugated, i.e. bi- or multicomponent, artificial filaments or the like; Manufacture thereof",group,score 2/2/2
+Chemicals,B01D3/00,"Distillation or related exchange processes in which liquids are contacted with gaseous media, e.g. stripping",group,score 2/2/2
+Chemicals,B01D9/00,Crystallisation,group,score 2/2/2
+Chemicals,B01D11/00,Solvent extraction,group,score 2/2/2
+Chemicals,B01J8/00,"Chemical or physical processes in general, conducted in the presence of fluids and solid particles; Apparatus for such processes",group,score 2/2/2
+Chemicals,B01J20/00,"Solid sorbent compositions or filter aid compositions; Sorbents for chromatography; Processes for preparing, regenerating or reactivating thereof",group,score 2/2/2
+Chemicals,B01J21/00,"Catalysts comprising the elements, oxides, or hydroxides of magnesium, boron, aluminium, carbon, silicon, titanium, zirconium, or hafnium",group,score 2/2/2
+Chemicals,B01J23/00,"Catalysts comprising metals or metal oxides or hydroxides, not provided for in group B01J21/00",group,score 2/2/2
+Chemicals,B01J25/00,Catalysts of the Raney type,group,score 2/2/2
+Chemicals,B01J27/00,"Catalysts comprising the elements or compounds of halogens, sulfur, selenium, tellurium, phosphorus or nitrogen; Catalysts comprising carbon compounds",group,score 2/2/2
+Chemicals,B01J29/00,Catalysts comprising molecular sieves,group,score 2/2/2
+Chemicals,B01J31/00,"Catalysts comprising hydrides, coordination complexes or organic compounds",group,score 2/2/2
+Chemicals,B01J35/00,"Catalysts, in general, characterised by their form or physical properties",group,score 2/2/2
+Chemicals,B01J37/00,"Processes, in general, for preparing catalysts; Processes, in general, for activation of catalysts",group,score 2/2/2
+Chemicals,C01B3/00,Hydrogen; Gaseous mixtures containing hydrogen; Separation of hydrogen from mixtures containing it; Purification of hydrogen; Reversible storage of hydrogen,group,score 2/2/3
+Chemicals,C01B7/00,Halogens; Halogen acids,group,score 2/2/2
+Chemicals,C01B9/00,General methods of preparing halides,group,score 2/2/2
+Chemicals,C01B11/00,Oxides or oxyacids of halogens; Salts thereof,group,score 2/2/2
+Chemicals,C01B15/00,Peroxides; Peroxyhydrates; Peroxyacids or salts thereof; Superoxides; Ozonides,group,score 2/2/2
+Chemicals,C01B17/00,Sulfur; Compounds thereof,group,score 2/2/2
+Chemicals,C01B21/00,Nitrogen; Compounds thereof,group,score 2/2/2
+Chemicals,C01B25/00,Phosphorus; Compounds thereof,group,score 2/2/2
+Chemicals,C01B32/00,Carbon; Compounds thereof,group,score 2/2/2
+Chemicals,C01B33/00,Silicon; Compounds thereof,group,score 2/2/2
+Chemicals,C01B37/00,Compounds having molecular sieve properties but not having base-exchange properties,group,score 2/2/2
+Chemicals,C01B39/00,"Compounds having molecular sieve and base-exchange properties, e.g. crystalline zeolites; Their preparation; After-treatment, e.g. ion-exchange or dealumination",group,score 2/2/2
+Chemicals,C01C1/00,Ammonia; Compounds thereof,group,score 2/2/3
+Chemicals,C01C3/00,Cyanogen; Compounds thereof,group,score 2/2/2
+Chemicals,C01D1/00,"Oxides or hydroxides of sodium, potassium or alkali metals in general",group,score 2/2/2
+Chemicals,C01D3/00,"Halides of sodium, potassium or alkali metals in general",group,score 2/2/2
+Chemicals,C01D7/00,"Carbonates of sodium, potassium or alkali metals in general",group,score 2/2/2
+Chemicals,C07B31/00,Reduction in general,group,score 2/2/2
+Chemicals,C07B33/00,Oxidation in general,group,score 2/2/2
+Chemicals,C07B35/00,"Reactions without formation or introduction of functional groups containing hetero atoms, involving a change in the type of bonding between two carbon atoms already directly linked",group,score 2/2/2
+Chemicals,C07B37/00,"Reactions without formation or introduction of functional groups containing hetero atoms, involving either the formation of a carbon-to-carbon bond between two carbon atoms not directly linked already or the disconnection of two directly linked carbon atoms",group,score 2/2/2
+Chemicals,C07B39/00,Halogenation,group,score 2/2/2
+Chemicals,C07B41/00,Formation or introduction of functional groups containing oxygen,group,score 2/2/2
+Chemicals,C07B43/00,Formation or introduction of functional groups containing nitrogen,group,score 2/2/2
+Chemicals,C07B45/00,Formation or introduction of functional groups containing sulfur,group,score 2/2/2
+Chemicals,C07B47/00,Formation or introduction of functional groups not provided for in groups C07B39/00 - C07B45/00,group,score 2/2/2
+Chemicals,C07B49/00,Grignard reactions,group,score 2/2/2
+Chemicals,C07B61/00,Other general methods,group,score 2/2/2
+Chemicals,C07B63/00,Purification; Separation; Stabilisation; Use of additives,group,score 2/2/2
+Chemicals,C07C1/00,"Preparation of hydrocarbons from one or more compounds, none of them being a hydrocarbon",group,score 3/3/3
+Chemicals,C07C2/00,Preparation of hydrocarbons from hydrocarbons containing a smaller number of carbon atoms,group,score 3/3/3
+Chemicals,C07C4/00,Preparation of hydrocarbons from hydrocarbons containing a larger number of carbon atoms,group,score 2/3/2
+Chemicals,C07C5/00,Preparation of hydrocarbons from hydrocarbons containing the same number of carbon atoms,group,score 3/3/3
+Chemicals,C07C6/00,Preparation of hydrocarbons from hydrocarbons containing a different number of carbon atoms by redistribution reactions,group,score 2/2/2
+Chemicals,C07C7/00,Purification; Separation; Use of additives,group,score 2/2/2
+Chemicals,C07C9/00,Aliphatic saturated hydrocarbons,group,score 2/3/3
+Chemicals,C07C11/00,Aliphatic unsaturated hydrocarbons,group,score 3/3/3
+Chemicals,C07C15/00,Cyclic hydrocarbons containing only six-membered aromatic rings as cyclic parts,group,score 2/2/2
+Chemicals,C07C17/00,Preparation of halogenated hydrocarbons,group,score 3/2/2
+Chemicals,C07C19/00,Acyclic saturated compounds containing halogen atoms,group,score 2/2/2
+Chemicals,C07C21/00,Acyclic unsaturated compounds containing halogen atoms,group,score 2/2/2
+Chemicals,C07C27/00,Processes involving the simultaneous production of more than one class of oxygen-containing compounds,group,score 2/2/2
+Chemicals,C07C29/00,Preparation of compounds having hydroxy or O-metal groups bound to a carbon atom not belonging to a six-membered aromatic ring,group,score 3/3/3
+Chemicals,C07C31/00,Saturated compounds having hydroxy or O-metal groups bound to acyclic carbon atoms,group,score 2/3/3
+Chemicals,C07C33/00,Unsaturated compounds having hydroxy or O-metal groups bound to acyclic carbon atoms,group,score 2/2/2
+Chemicals,C07C37/00,Preparation of compounds having hydroxy or O-metal groups bound to a carbon atom of a six-membered aromatic ring,group,score 3/2/2
+Chemicals,C07C39/00,Compounds having at least one hydroxy or O-metal group bound to a carbon atom of a six-membered aromatic ring,group,score 2/2/2
+Chemicals,C07C41/00,"Preparation of ethers; Preparation of compounds having [IMAGE cpc-sch-C07C-0958.gif] groups,[IMAGE cpc-sch-C07C-0959.gif] groups or[IMAGE cpc-sch-C07C-0960.gif] groups",group,score 3/2/2
+Chemicals,C07C43/00,"Ethers; Compounds having [IMAGE cpc-sch-C07C-0958.gif] groups,[IMAGE cpc-sch-C07C-0959.gif] groups or[IMAGE cpc-sch-C07C-0960.gif] groups",group,score 2/2/2
+Chemicals,C07C45/00,Preparation of compounds having >C = O groups bound only to carbon or hydrogen atoms; Preparation of chelates of such compounds,group,score 3/2/2
+Chemicals,C07C47/00,Compounds having —CHO groups,group,score 2/2/2
+Chemicals,C07C49/00,Ketones; Ketenes; Dimeric ketenes; Ketonic chelates,group,score 2/2/2
+Chemicals,C07C51/00,"Preparation of carboxylic acids or their salts, halides or anhydrides",group,score 3/2/2
+Chemicals,C07C53/00,Saturated compounds having only one carboxyl group bound to an acyclic carbon atom or hydrogen,group,score 2/2/2
+Chemicals,C07C55/00,Saturated compounds having more than one carboxyl group bound to acyclic carbon atoms,group,score 2/2/2
+Chemicals,C07C57/00,Unsaturated compounds having carboxyl groups bound to acyclic carbon atoms,group,score 2/2/2
+Chemicals,C07C63/00,Compounds having carboxyl groups bound to a carbon atoms of six-membered aromatic rings,group,score 2/2/2
+Chemicals,C07C67/00,Preparation of carboxylic acid esters,group,score 3/2/2
+Chemicals,C07C68/00,Preparation of esters of carbonic or haloformic acids,group,score 3/2/2
+Chemicals,C07C69/00,Esters of carboxylic acids; Esters of carbonic or haloformic acids,group,score 2/2/2
+Chemicals,C07C201/00,Preparation of esters of nitric or nitrous acid or of compounds containing nitro or nitroso groups bound to a carbon skeleton,group,score 2/2/2
+Chemicals,C07C205/00,Compounds containing nitro groups bound to a carbon skeleton,group,score 2/2/2
+Chemicals,C07C209/00,Preparation of compounds containing amino groups bound to a carbon skeleton,group,score 3/2/2
+Chemicals,C07C211/00,Compounds containing amino groups bound to a carbon skeleton,group,score 2/2/2
+Chemicals,C07C213/00,"Preparation of compounds containing amino and hydroxy, amino and etherified hydroxy or amino and esterified hydroxy groups bound to the same carbon skeleton",group,score 2/2/2
+Chemicals,C07C215/00,Compounds containing amino and hydroxy groups bound to the same carbon skeleton,group,score 2/2/2
+Chemicals,C07C231/00,Preparation of carboxylic acid amides,group,score 2/2/2
+Chemicals,C07C253/00,Preparation of carboxylic acid nitriles,group,score 3/2/2
+Chemicals,C07C255/00,Carboxylic acid nitriles,group,score 2/2/2
+Chemicals,C07C263/00,Preparation of derivatives of isocyanic acid,group,score 3/2/2
+Chemicals,C07C265/00,Derivatives of isocyanic acid,group,score 2/2/2
+Chemicals,C07C273/00,"Preparation of urea or its derivatives, i.e. compounds containing any of the groups [IMAGE cpc-sch-C07C-0967.gif] , the nitrogen atoms not being part of nitro or nitroso groups",group,score 2/2/2
+Chemicals,C07C303/00,"Preparation of esters or amides of sulfuric acids; Preparation of sulfonic acids or of their esters, halides, anhydrides or amides",group,score 2/2/2
+Chemicals,C07C305/00,Esters of sulfuric acids,group,score 2/2/2
+Chemicals,C07C309/00,"Sulfonic acids; Halides, esters, or anhydrides thereof",group,score 2/2/2
+Chemicals,C07C407/00,Preparation of peroxy compounds,group,score 2/2/2
+Chemicals,C07C409/00,Peroxy compounds,group,score 2/2/2
+Chemicals,C07D201/00,"Preparation, separation, purification or stabilisation of unsubstituted lactams",group,score 2/2/2
+Chemicals,C07D301/00,Preparation of oxiranes,group,score 3/2/2
+Chemicals,C07D303/00,Compounds containing three-membered rings having one oxygen atom as the only ring hetero atom,group,score 2/2/2
+Chemicals,C07F7/00,Compounds containing elements of Groups 4 or 14 of the Periodic Table,group,score 2/2/2
+Chemicals,C07F9/00,Compounds containing elements of Groups 5 or 15 of the Periodic Table,group,score 2/2/2
+Chemicals,C09C1/00,Treatment of specific inorganic materials other than fibrous fillers; Preparation of carbon black,group,score 2/2/2
+Chemicals,C09K5/00,"Heat-transfer, heat-exchange or heat-storage materials, e.g. refrigerants; Materials for the production of heat or cold by chemical reactions other than by combustion",group,score 2/2/2
+Chemicals,C09K13/00,"Etching, surface-brightening or pickling compositions",group,score 2/2/2
+Chemicals,C09K15/00,Anti-oxidant compositions; Compositions inhibiting chemical change,group,score 3/2/2
+Chemicals,C09K21/00,Fireproofing materials,group,score 3/2/2
+Chemicals,C09K23/00,"Use of substances as emulsifying, wetting, dispersing, or foam-producing agents",group,score 3/2/2
+Chemicals,C10G2/00,Production of liquid hydrocarbon mixtures of undefined composition from oxides of carbon,group,score 2/2/2
+Chemicals,C10G5/00,"Recovery of liquid hydrocarbon mixtures from gases, e.g. natural gas",group,score 2/2/2
+Chemicals,C10G50/00,"Production of liquid hydrocarbon mixtures from lower carbon number hydrocarbons, e.g. by oligomerisation",group,score 2/2/2
+Chemicals,C10L3/00,"Gaseous fuels; Natural gas; Synthetic natural gas obtained by processes not covered by subclass C10G, C10K; Liquefied petroleum gas",group,score 2/2/2
+Chemicals,C25B1/00,Electrolytic production of inorganic compounds or non-metals,group,score 2/2/2
+Chemicals,C25B3/00,Electrolytic production of organic compounds,group,score 2/2/2
+Chemicals,Y02P20/00,Technologies relating to chemical industry,group,score 2/2/2
+Coatings,C09D,"Coating compositions, e.g. paints, varnishes or lacquers; filling pastes; chemical paint or ink removers; inks; correcting fluids; woodstains; pastes or solids for colouring or printing; use of materials therefor",whole subclass,whole section
+Coatings,B05B5/00,Electrostatic spraying apparatus; Spraying apparatus with means for charging the spray electrically; Apparatus for spraying liquids or other fluent materials by other electric means,group,score 2/2/2
+Coatings,B05B13/00,"Machines or plants for applying liquids or other fluent materials to surfaces of objects or other work by spraying, not covered by groups B05B1/00 - B05B11/00",group,score 2/2/2
+Coatings,B05B14/00,"Arrangements for collecting, re-using or eliminating excess spraying material",group,score 2/2/2
+Coatings,B05B16/00,Spray booths,group,score 2/2/2
+Coatings,B05C1/00,"Apparatus in which liquid or other fluent material is applied to the surface of the work by contact with a member carrying the liquid or other fluent material, e.g. a porous member loaded with a liquid to be applied as a coating",group,score 2/2/2
+Coatings,B05C3/00,Apparatus in which the work is brought into contact with a bulk quantity of liquid or other fluent material,group,score 2/2/2
+Coatings,B05C5/00,"Apparatus in which liquid or other fluent material is projected, poured or allowed to flow on to the surface of the work",group,score 2/2/2
+Coatings,B05C7/00,Apparatus specially designed for applying liquid or other fluent material to the inside of hollow work,group,score 2/2/2
+Coatings,B05C9/00,"Apparatus or plant for applying liquid or other fluent material to surfaces by means not covered by any preceding group, or in which the means of applying the liquid or other fluent material is not important",group,score 2/2/2
+Coatings,B05C11/00,"Component parts, details or accessories not specifically provided for in groups B05C1/00 - B05C9/00",group,score 2/2/2
+Coatings,B05C19/00,Apparatus specially adapted for applying particulate materials to surfaces,group,score 2/2/2
+Coatings,B05D1/00,Processes for applying liquids or other fluent materials,group,score 3/3/3
+Coatings,B05D3/00,"Pretreatment of surfaces to which liquids or other fluent materials are to be applied; After-treatment of applied coatings, e.g. intermediate treating of an applied coating preparatory to subsequent applications of liquids or other fluent materials",group,score 3/3/3
+Coatings,B05D5/00,"Processes for applying liquids or other fluent materials to surfaces to obtain special surface effects, finishes or structures",group,score 3/3/3
+Coatings,B05D7/00,"Processes, other than flocking, specially adapted for applying liquids or other fluent materials to particular surfaces or for applying particular liquids or other fluent materials",group,score 3/3/3
+Coatings,B32B33/00,"Layered products characterised by particular properties or particular surface features, e.g. particular surface coatings; Layered products designed for particular purposes not covered by another single class",group,score 2/2/2
+Coatings,C03C8/00,Enamels; Glazes; Fusion seal compositions being frit compositions having non-frit additions,group,score 2/2/2
+Coatings,C03C17/00,"Surface treatment of glass, not in the form of fibres or filaments, by coating",group,score 3/3/3
+Coatings,C03C25/00,"Surface treatment of fibres or filaments made from glass, minerals or slags",group,score 2/2/2
+Coatings,C08J7/00,Chemical treatment or coating of shaped articles made of macromolecular substances,group,score 3/3/3
+Coatings,C09C1/00,Treatment of specific inorganic materials other than fibrous fillers; Preparation of carbon black,group,score 2/2/2
+Coatings,C09C3/00,"Treatment in general of inorganic materials, other than fibrous fillers, to enhance their pigmenting or filling properties",group,score 2/2/2
+Coatings,C09F7/00,Chemical modification of drying oils,group,score 2/2/2
+Coatings,C09F9/00,"Compounds to be used as driers, i.e. siccatives",group,score 2/2/2
+Coatings,C09F11/00,Preparation of French polish,group,score 2/3/2
+Coatings,C23C2/00,Hot-dipping or immersion processes for applying the coating material in the molten state without affecting the shape; Apparatus therefor,group,score 3/3/3
+Coatings,C23C4/00,"Coating by spraying the coating material in the molten state, e.g. by flame, plasma or electric discharge",group,score 3/3/3
+Coatings,C23C6/00,Coating by casting molten material on the substrate,group,score 2/3/2
+Coatings,C23C8/00,"Solid state diffusion of only non-metal elements into metallic material surfaces; Chemical surface treatment of metallic material by reaction of the surface with a reactive gas, leaving reaction products of surface material in the coating, e.g. conversion coatings, passivation of metals",group,score 2/2/2
+Coatings,C23C10/00,Solid state diffusion of only metal elements or silicon into metallic material surfaces,group,score 2/2/2
+Coatings,C23C12/00,Solid state diffusion of at least one non-metal element other than silicon and at least one metal element or silicon into metallic material surfaces,group,score 2/2/2
+Coatings,C23C14/00,"Coating by vacuum evaporation, by sputtering or by ion implantation of the coating forming material",group,score 3/3/3
+Coatings,C23C16/00,"Chemical coating by decomposition of gaseous compounds, without leaving reaction products of surface material in the coating, i.e. chemical vapour deposition [CVD] processes",group,score 3/3/3
+Coatings,C23C18/00,"Chemical coating by decomposition of either liquid compounds or solutions of the coating forming compounds, without leaving reaction products of surface material in the coating; Contact plating",group,score 3/3/3
+Coatings,C23C20/00,"Chemical coating by decomposition of either solid compounds or suspensions of the coating forming compounds, without leaving reaction products of surface material in the coating",group,score 2/3/2
+Coatings,C23C22/00,"Chemical surface treatment of metallic material by reaction of the surface with a reactive liquid, leaving reaction products of surface material in the coating, e.g. conversion coatings, passivation of metals",group,score 3/3/3
+Coatings,C23C24/00,Coating starting from inorganic powder,group,score 3/3/3
+Coatings,C23C26/00,Coating not provided for in groups C23C2/00 - C23C24/00,group,score 2/3/2
+Coatings,C23C28/00,Coating for obtaining at least two superposed coatings either by methods not provided for in a single one of groups C23C2/00 - C23C26/00 or by combinations of methods provided for in subclasses C23C and C25C or C25D,group,score 3/3/3
+Coatings,C23C30/00,"Coating with metallic material characterised only by the composition of the metallic material, i.e. not characterised by the coating process",group,score 3/3/3
+Coatings,C23D3/00,Chemical treatment of the metal surfaces prior to coating,group,score 2/2/2
+Coatings,C23D5/00,Coating with enamels or vitreous layers,group,score 3/3/3
+Coatings,C23D7/00,"Treating the coatings, e.g. drying before burning",group,score 2/2/2
+Coatings,C23D11/00,Continuous processes; Apparatus therefor,group,score 2/2/2
+Coatings,C23D13/00,After-treatment of the enamelled articles,group,score 2/2/2
+Coatings,C23F11/00,Inhibiting corrosion of metallic material by applying inhibitors to the surface in danger of corrosion or adding them to the corrosive agent,group,score 2/2/2
+Coatings,C25D3/00,Electroplating: Baths therefor,group,score 3/3/3
+Coatings,C25D5/00,Electroplating characterised by the process; Pretreatment or after-treatment of workpieces,group,score 3/3/3
+Coatings,C25D7/00,Electroplating characterised by the article coated,group,score 3/3/2
+Coatings,C25D9/00,Electrolytic coating other than with metals,group,score 3/3/2
+Coatings,C25D11/00,"Electrolytic coating by surface reaction, i.e. forming conversion layers",group,score 3/3/3
+Coatings,C25D13/00,Electrophoretic coating characterised by the process,group,score 3/3/3
+Coatings,C25D15/00,"Electrolytic or electrophoretic production of coatings containing embedded materials, e.g. particles, whiskers, wires",group,score 3/3/2
+Coatings,D21H19/00,Coated paper; Coating material,group,score 2/2/2
+Life cycle,B03B7/00,"Combinations of wet processes or apparatus with other processes or apparatus, e.g. for dressing ores or garbage",group,score 2/2/2
+Life cycle,B03B9/00,"General arrangement of separating plant, e.g. flow sheets",group,score 2/2/2
+Life cycle,B09B3/00,Destroying solid waste or transforming solid waste into something useful or harmless,group,score 2/2/2
+Life cycle,B29B17/00,Recovery of plastics or other constituents of waste material containing plastics;,group,score 3/3/3
+Life cycle,C08J11/00,Recovery or working-up of waste materials,group,score 3/3/3
+Life cycle,C22B1/00,Preliminary treatment of ores or scrap,group,score 2/2/2
+Life cycle,C22B3/00,Extraction of metal compounds from ores or concentrates by wet processes,group,score 2/2/2
+Life cycle,C22B7/00,"Working up raw materials other than ores, e.g. scrap, to produce non-ferrous metals and compounds thereof; Methods of a general interest or applied to the winning of more than two metals",group,score 3/3/3
+Life cycle,C25C1/00,"Electrolytic production, recovery or refining of metals by electrolysis of solutions",group,score 2/2/2
+Life cycle,G01N17/00,"Investigating resistance of materials to the weather, to corrosion, or to light",group,score 2/2/2
+Life cycle,Y02W30/00,Technologies for solid waste management,group,score 3/2/2
+AI/ML,G16C10/00,"Computational theoretical chemistry, i.e. ICT specially adapted for theoretical aspects of quantum chemistry, molecular mechanics, molecular dynamics or the like",group,score 2/2/2
+AI/ML,G16C20/00,"Chemoinformatics, i.e. ICT specially adapted for the handling of physicochemical or structural data of chemical particles, elements, compounds or mixtures",group,score 2/2/2
+AI/ML,G16C60/00,"Computational materials science, i.e. ICT specially adapted for investigating the physical or chemical properties of materials or phenomena associated with their design, synthesis, processing, characterisation or utilisation",group,score 3/3/3

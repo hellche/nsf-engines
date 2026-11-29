@@ -46,7 +46,7 @@ team_patents <- pe |>
   left_join(people, by = c("engine_name", "name")) |>
   left_join(titles, by = "patent_id") |>
   transmute(engine_name, person_id, name, patent_id, grant_year, title, assignees,
-            in_tech_profile = coalesce(in_tech_profile, FALSE), cpc_matched,
+            in_tech_profile, cpc_matched,
             invented_in_region, inventor_as_listed) |>
   arrange(engine_name, name, desc(grant_year), patent_id)
 

@@ -626,6 +626,6405 @@ display: flex; align-items: center; flex-wrap: wrap; gap: 4px 20px; min-height: 
 <style>
 .method-svg svg { width: 100%; height: auto; }
 </style>
+<div id="version-4" class="section level2">
+<h2>Version 4: NEO-SMART</h2>
+<p><img role="img" aria-label="How profile version 4 of NEO-SMART is built, in four steps, with an example of the CPC and OpenAlex hierarchies" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MjAgMTc3MCIgd2lkdGg9IjkyMCIgaGVpZ2h0PSIxNzcwIj4KPHRpdGxlPlRlY2hub2xvZ3kgcHJvZmlsZSB2NCwgTkVPLVNNQVJUIGNvcmUsIHN0ZXBzIGFuZCB0cmVlczwvdGl0bGU+CjxkZWZzPgo8bWFya2VyIGlkPSJhIiB2aWV3Qm94PSIwIDAgMTAgMTAiIHJlZlg9IjEwIiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iOSIgbWFya2VySGVpZ2h0PSI5IiBtYXJrZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAsMCBMMTAsNSBMMCwxMCB6IiBmaWxsPSIjMjIyIi8+PC9tYXJrZXI+CjxzdHlsZT4KdGV4dCB7IGZvbnQtZmFtaWx5OiBIZWx2ZXRpY2EsIEFyaWFsLCAiRGVqYVZ1IFNhbnMiLCBzYW5zLXNlcmlmOyB9Ci5ib3ggeyBmaWxsOiAjZmZmOyBzdHJva2U6ICMyMjI7IHN0cm9rZS13aWR0aDogMS41OyB9Ci52NCB7IGZpbGw6ICM4ZmE4ZTA7IHN0cm9rZTogIzJmNGI4Zjsgc3Ryb2tlLXdpZHRoOiAyOyB9Ci52NHQgeyBmaWxsOiAjOGZhOGUwOyBzdHJva2U6ICMyZjRiOGY7IHN0cm9rZS13aWR0aDogMS4yOyB9Ci5wciB7IGZpbGw6ICNmZmY7IHN0cm9rZTogIzk5OTsgc3Ryb2tlLXdpZHRoOiAxLjU7IHN0cm9rZS1kYXNoYXJyYXk6IDYgNDsgfQoudW5zdCB7IGZpbGw6ICNmZmY7IHN0cm9rZTogIzIyMjsgc3Ryb2tlLXdpZHRoOiAxLjU7IHN0cm9rZS1kYXNoYXJyYXk6IDYgNDsgfQouY2hvc2VuIHsgZmlsbDogI2ZmZjsgc3Ryb2tlOiAjMTExOyBzdHJva2Utd2lkdGg6IDM7IH0KLm91dDEgeyBmaWxsOiAjZmZmOyBzdHJva2U6ICMyMjI7IHN0cm9rZS13aWR0aDogMi41OyB9Ci5xIHsgZmlsbDogI2ZmZjsgc3Ryb2tlOiAjMjIyOyBzdHJva2Utd2lkdGg6IDEuMjsgfQoucXMgeyBmb250LXNpemU6IDEyLjVweDsgZmlsbDogIzIyMjsgdGV4dC1hbmNob3I6IG1pZGRsZTsgfQoucWIgeyBmb250LXNpemU6IDEyLjVweDsgZm9udC13ZWlnaHQ6IDcwMDsgZmlsbDogIzExMTsgdGV4dC1hbmNob3I6IG1pZGRsZTsgfQoucXNzIHsgZm9udC1zaXplOiAxMS41cHg7IGZpbGw6ICM1NTU7IHRleHQtYW5jaG9yOiBtaWRkbGU7IH0KLnN0cCB7IGZvbnQtc2l6ZTogMTVweDsgZm9udC13ZWlnaHQ6IDcwMDsgZmlsbDogIzJmNGI4ZjsgfQouc3RwMiB7IGZvbnQtc2l6ZTogMTNweDsgZm9udC13ZWlnaHQ6IDcwMDsgZmlsbDogIzJmNGI4ZjsgdGV4dC1hbmNob3I6IGVuZDsgfQouY2QgeyBmb250LXNpemU6IDEyLjVweDsgZm9udC13ZWlnaHQ6IDcwMDsgZmlsbDogIzExMTsgdGV4dC1hbmNob3I6IG1pZGRsZTsgfQouc2wyIHsgZm9udC1zaXplOiAxM3B4OyBmaWxsOiAjMjIyOyB9Ci5zbSB7IGZvbnQtc2l6ZTogMTIuNXB4OyBmaWxsOiAjNTU1OyB0ZXh0LWFuY2hvcjogbWlkZGxlOyBwYWludC1vcmRlcjogc3Ryb2tlOyBzdHJva2U6ICNmZmY7IHN0cm9rZS13aWR0aDogNHB4OyB9Ci5zbCB7IGZvbnQtc2l6ZTogMTJweDsgZmlsbDogIzU1NTsgfQoudGggeyBmb250LXNpemU6IDE2cHg7IGZvbnQtd2VpZ2h0OiA3MDA7IGZpbGw6ICMxMTE7IHRleHQtYW5jaG9yOiBtaWRkbGU7IH0KLnQgeyBmb250LXNpemU6IDE1cHg7IGZvbnQtd2VpZ2h0OiA3MDA7IGZpbGw6ICMxMTE7IHRleHQtYW5jaG9yOiBtaWRkbGU7IH0KLnMgeyBmb250LXNpemU6IDEyLjVweDsgZmlsbDogIzU1NTsgdGV4dC1hbmNob3I6IG1pZGRsZTsgfQouc2kgeyBmb250LXNpemU6IDEyLjVweDsgZm9udC1zdHlsZTogaXRhbGljOyBmaWxsOiAjNTU1OyB0ZXh0LWFuY2hvcjogbWlkZGxlOyB9Ci5idCB7IGZvbnQtc2l6ZTogMTVweDsgZm9udC13ZWlnaHQ6IDcwMDsgZmlsbDogIzIyMjsgfQoudGFnIHsgZm9udC1zaXplOiAxMi41cHg7IGZvbnQtd2VpZ2h0OiA3MDA7IGZpbGw6ICMxMTE7IHRleHQtYW5jaG9yOiBlbmQ7IH0KLmxuIHsgZmlsbDogbm9uZTsgc3Ryb2tlOiAjMjIyOyBzdHJva2Utd2lkdGg6IDEuNTsgfQo8L3N0eWxlPjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2ZmZiIvPgo8cmVjdCBjbGFzcz0idjQiIHg9IjQwIiB5PSIyMCIgd2lkdGg9Ijg0MCIgaGVpZ2h0PSI0NiIvPgo8dGV4dCBjbGFzcz0idGgiIHg9IjQ2MC4wIiB5PSI0OSI+djQ6IExMTSB0b3AtZG93biwgbm8gbGltaXQgcGVyIHRlY2hub2xvZ3kgKE5FTy1TTUFSVCBvbmx5KTwvdGV4dD4KPHBhdGggY2xhc3M9ImxuIiBkPSJNNDYwLjAsNjYgVjk1IiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+CjxyZWN0IGNsYXNzPSJib3giIHg9IjQwIiB5PSI5NiIgd2lkdGg9Ijg0MCIgaGVpZ2h0PSI2MCIvPgo8dGV4dCBjbGFzcz0idCIgeD0iNDYwLjAiIHk9IjEyMCI+MSBOU0YgYXdhcmQ6IE5FTy1TTUFSVDwvdGV4dD4KPHRleHQgY2xhc3M9InMiIHg9IjQ2MC4wIiB5PSIxNDAiPnRpdGxlICsgYWJzdHJhY3QgKE5TRiB3ZWJzaXRlKTwvdGV4dD4KPHBhdGggY2xhc3M9ImxuIiBkPSJNNDYwLjAsMTU2IFYxODUiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4KPHJlY3QgY2xhc3M9ImJveCIgeD0iNDAiIHk9IjE4NiIgd2lkdGg9Ijg0MCIgaGVpZ2h0PSIxMDQiLz4KPHRleHQgY2xhc3M9ImJ0IiB4PSI1OCIgeT0iMjE0Ij42IHRlY2hub2xvZ2llcyBvZiB0aGUgZ3JhbnQ8L3RleHQ+CjxyZWN0IGNsYXNzPSJxIiB4PSI2NiIgeT0iMjMyIiB3aWR0aD0iMTE4IiBoZWlnaHQ9IjQwIi8+Cjx0ZXh0IGNsYXNzPSJxcyIgeD0iMTI1LjAiIHk9IjI1Ni4wIj5NZXRhbHM8L3RleHQ+CjxyZWN0IGNsYXNzPSJxIiB4PSIyMDAiIHk9IjIzMiIgd2lkdGg9IjExOCIgaGVpZ2h0PSI0MCIvPgo8dGV4dCBjbGFzcz0icXMiIHg9IjI1OS4wIiB5PSIyNTYuMCI+UG9seW1lcnM8L3RleHQ+CjxyZWN0IGNsYXNzPSJxIiB4PSIzMzQiIHk9IjIzMiIgd2lkdGg9IjExOCIgaGVpZ2h0PSI0MCIvPgo8dGV4dCBjbGFzcz0icXMiIHg9IjM5My4wIiB5PSIyNTYuMCI+Q2hlbWljYWxzPC90ZXh0Pgo8cmVjdCBjbGFzcz0icSIgeD0iNDY4IiB5PSIyMzIiIHdpZHRoPSIxMTgiIGhlaWdodD0iNDAiLz4KPHRleHQgY2xhc3M9InFzIiB4PSI1MjcuMCIgeT0iMjU2LjAiPkNvYXRpbmdzPC90ZXh0Pgo8cmVjdCBjbGFzcz0icSIgeD0iNjAyIiB5PSIyMzIiIHdpZHRoPSIxMTgiIGhlaWdodD0iNDAiLz4KPHRleHQgY2xhc3M9InFzIiB4PSI2NjEuMCIgeT0iMjU2LjAiPkxpZmUgY3ljbGU8L3RleHQ+CjxyZWN0IGNsYXNzPSJxIiB4PSI3MzYiIHk9IjIzMiIgd2lkdGg9IjExOCIgaGVpZ2h0PSI0MCIvPgo8dGV4dCBjbGFzcz0icXMiIHg9Ijc5NS4wIiB5PSIyNTYuMCI+QUkvTUw8L3RleHQ+CjxyZWN0IGNsYXNzPSJib3giIHg9IjUyMC4wIiB5PSIzMjAiIHdpZHRoPSIyNTAiIGhlaWdodD0iNzYiLz4KPHRleHQgY2xhc3M9InQiIHg9IjY0NS4wIiB5PSIzNDQiPkNvYXJzZSBjYXRlZ29yaWVzPC90ZXh0Pgo8dGV4dCBjbGFzcz0icyIgeD0iNjQ1LjAiIHk9IjM2NCI+NjUyIENQQyBzdWJjbGFzc2VzPC90ZXh0Pgo8dGV4dCBjbGFzcz0icyIgeD0iNjQ1LjAiIHk9IjM4MSI+MjUwIE9wZW5BbGV4IHN1YmZpZWxkczwvdGV4dD4KPHBhdGggY2xhc3M9ImxuIiBkPSJNMjc1LjAsMjkwIFY0MTggSDQ2MC4wIi8+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTY0NS4wLDM5NiBWNDE4IEg0NjAuMCIvPgo8cGF0aCBjbGFzcz0ibG4iIGQ9Ik00NjAuMCw0MTggVjQzOSIgbWFya2VyLWVuZD0idXJsKCNhKSIvPgo8cmVjdCBjbGFzcz0idjQiIHg9IjIzMC4wIiB5PSI0NDAiIHdpZHRoPSI0NjAiIGhlaWdodD0iOTIiLz4KPHRleHQgY2xhc3M9InQiIHg9IjQ2MC4wIiB5PSI0NjQiPkxMTSBwcm9tcHQ6IG1hcmsgY29hcnNlIGNhdGVnb3JpZXM8L3RleHQ+CjxyZWN0IGNsYXNzPSJxIiB4PSIyOTcuMCIgeT0iNDgwIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjM0Ii8+Cjx0ZXh0IGNsYXNzPSJxcyIgeD0iMzY3LjAiIHk9IjUwMS4wIj5UZWNobm9sb2d5PC90ZXh0Pgo8cmVjdCBjbGFzcz0icSIgeD0iNDgzLjAiIHk9IjQ4MCIgd2lkdGg9IjE0MCIgaGVpZ2h0PSIzNCIvPgo8dGV4dCBjbGFzcz0icXMiIHg9IjU1My4wIiB5PSI1MDEuMCI+V2hvbGUgLyBwYXJ0IC8gbm88L3RleHQ+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTQzNy4wLDQ5NyBINDgyLjAiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4KPHRleHQgY2xhc3M9InRhZyIgeD0iNjc2LjAiIHk9IjUwMiI+w5cgMzwvdGV4dD4KPHBhdGggY2xhc3M9ImxuIiBkPSJNNDYwLjAsNTMyIFY1NjAiLz4KPHBhdGggY2xhc3M9ImxuIiBkPSJNMTY1LjAsNTYwIEg3NTUuMCIvPgo8cGF0aCBjbGFzcz0ibG4iIGQ9Ik0xNjUuMCw1NjAgVjU4NyIgbWFya2VyLWVuZD0idXJsKCNhKSIvPgo8cGF0aCBjbGFzcz0ibG4iIGQ9Ik00NjAuMCw1NjAgVjU4NyIgbWFya2VyLWVuZD0idXJsKCNhKSIvPgo8cGF0aCBjbGFzcz0ibG4iIGQ9Ik03NTUuMCw1NjAgVjU4NyIgbWFya2VyLWVuZD0idXJsKCNhKSIvPgo8cmVjdCBjbGFzcz0iYm94IiB4PSI0MCIgeT0iNTg4IiB3aWR0aD0iMjUwIiBoZWlnaHQ9Ijc2Ii8+Cjx0ZXh0IGNsYXNzPSJ0IiB4PSIxNjUuMCIgeT0iNjEyIj5XaG9sZTwvdGV4dD4KPHRleHQgY2xhc3M9InMiIHg9IjE2NS4wIiB5PSI2MzIiPjMgb2YgMyBydW5zPC90ZXh0Pgo8dGV4dCBjbGFzcz0icyIgeD0iMTY1LjAiIHk9IjY0OSI+MjMgQ1BDIHN1YmNsYXNzZXMgKyAyIHN1YmZpZWxkczwvdGV4dD4KPHJlY3QgY2xhc3M9ImNob3NlbiIgeD0iMzM1LjAiIHk9IjU4OCIgd2lkdGg9IjI1MCIgaGVpZ2h0PSI3NiIvPgo8dGV4dCBjbGFzcz0idCIgeD0iNDYwLjAiIHk9IjYxMiI+UGFydDwvdGV4dD4KPHRleHQgY2xhc3M9InMiIHg9IjQ2MC4wIiB5PSI2MzIiPuKJpSAyIG9mIDMgcnVucywgbm90IGFsbCB3aG9sZTwvdGV4dD4KPHRleHQgY2xhc3M9InMiIHg9IjQ2MC4wIiB5PSI2NDkiPjg5IENQQyBzdWJjbGFzc2VzICsgMzYgc3ViZmllbGRzPC90ZXh0Pgo8cmVjdCBjbGFzcz0icHIiIHg9IjYzMCIgeT0iNTg4IiB3aWR0aD0iMjUwIiBoZWlnaHQ9Ijc2Ii8+Cjx0ZXh0IGNsYXNzPSJ0IiB4PSI3NTUuMCIgeT0iNjEyIj5ObzwvdGV4dD4KPHRleHQgY2xhc3M9InMiIHg9Ijc1NS4wIiB5PSI2MzIiPm1hcmtlZCBieSAwIG9yIDEgcnVuPC90ZXh0Pgo8dGV4dCBjbGFzcz0icyIgeD0iNzU1LjAiIHk9IjY0OSI+ZHJvcHBlZDwvdGV4dD4KPHBhdGggY2xhc3M9ImxuIiBkPSJNNDYwLjAsNjY0IFY2OTMiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4KPHJlY3QgY2xhc3M9ImJveCIgeD0iMjYwLjAiIHk9IjY5NCIgd2lkdGg9IjQwMCIgaGVpZ2h0PSI4MCIvPgo8dGV4dCBjbGFzcz0idCIgeD0iNDYwLjAiIHk9IjcxOCI+MiwzMjQgY2FuZGlkYXRlczwvdGV4dD4KPHRleHQgY2xhc3M9InMiIHg9IjQ2MC4wIiB5PSI3MzgiPk9wZW5BbGV4IHRvcGljcyAoOTQ1KSArIFBhdGVudCBDUEMgZ3JvdXBzICgxLDM3OSk8L3RleHQ+Cjx0ZXh0IGNsYXNzPSJzaSIgeD0iNDYwLjAiIHk9Ijc1NSI+KHNlZSB3aGF0IHRvcGljcy9ncm91cHMsIHN1YmZpZWxkcy9zdWJjbGFzc2VzIGFyZSBiZWxvdyk8L3RleHQ+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTQ2MC4wLDc3NCBWODAzIiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+CjxyZWN0IGNsYXNzPSJ2NCIgeD0iMjMwLjAiIHk9IjgwNCIgd2lkdGg9IjQ2MCIgaGVpZ2h0PSI5MiIvPgo8dGV4dCBjbGFzcz0idCIgeD0iNDYwLjAiIHk9IjgyOCI+TExNIGp1ZGdlOiBzY29yZSB0aGUgY2FuZGlkYXRlczwvdGV4dD4KPHJlY3QgY2xhc3M9InEiIHg9IjI5Ny4wIiB5PSI4NDQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMzQiLz4KPHRleHQgY2xhc3M9InFzIiB4PSIzNjcuMCIgeT0iODY1LjAiPkNhbmRpZGF0ZTwvdGV4dD4KPHJlY3QgY2xhc3M9InEiIHg9IjQ4My4wIiB5PSI4NDQiIHdpZHRoPSIxNDAiIGhlaWdodD0iMzQiLz4KPHRleHQgY2xhc3M9InFzIiB4PSI1NTMuMCIgeT0iODY1LjAiPlNjb3JlIDDigJMzPC90ZXh0Pgo8cGF0aCBjbGFzcz0ibG4iIGQ9Ik00MzcuMCw4NjEgSDQ4Mi4wIiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+Cjx0ZXh0IGNsYXNzPSJ0YWciIHg9IjY3Ni4wIiB5PSI4NjYiPsOXIDM8L3RleHQ+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTE2NS4wLDY2NCBWOTMxIiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTQ2MC4wLDg5NiBWOTMxIiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+CjxyZWN0IGNsYXNzPSJvdXQxIiB4PSI0MCIgeT0iOTMyIiB3aWR0aD0iODQwIiBoZWlnaHQ9Ijk2Ii8+Cjx0ZXh0IGNsYXNzPSJ0IiB4PSI0NjAuMCIgeT0iOTY0Ij5Db3JlOiAzNTggY29kZXM8L3RleHQ+Cjx0ZXh0IGNsYXNzPSJzIiB4PSI0NjAuMCIgeT0iOTg2Ij5DUEM6IDIzIHdob2xlIHN1YmNsYXNzZXMgKDQ3OCBncm91cHMgaW5zaWRlKSArIDI1MiBncm91cHM8L3RleHQ+Cjx0ZXh0IGNsYXNzPSJzIiB4PSI0NjAuMCIgeT0iMTAwNiI+T3BlbkFsZXg6IDgzIHRvcGljcyA9IDI2IGZyb20gMiB3aG9sZSBzdWJmaWVsZHMgKyA1NyBzY29yZWQgdG9waWNzPC90ZXh0Pgo8dGV4dCBjbGFzcz0ic3RwIiB4PSI0MCIgeT0iMTc4Ij5TdGVwIDE8L3RleHQ+Cjx0ZXh0IGNsYXNzPSJzdHAiIHg9IjQwIiB5PSI0OTEiPlN0ZXAgMjwvdGV4dD4KPHRleHQgY2xhc3M9InN0cCIgeD0iNDAiIHk9Ijg1NSI+U3RlcCAzPC90ZXh0Pgo8dGV4dCBjbGFzcz0ic3RwIiB4PSI0MCIgeT0iOTIwIj5TdGVwIDQ8L3RleHQ+Cjx0ZXh0IGNsYXNzPSJidCIgeD0iNDAiIHk9IjEwODQiPkNQQyAocGF0ZW50cyk8L3RleHQ+CjxyZWN0IGNsYXNzPSJxIiB4PSI1MiIgeT0iMTEwMCIgd2lkdGg9IjMzLjQiIGhlaWdodD0iMjciLz4KPHRleHQgY2xhc3M9ImNkIiB4PSI2OC43IiB5PSIxMTE4Ij5DPC90ZXh0Pgo8dGV4dCBjbGFzcz0ic2wyIiB4PSI5Ny40IiB5PSIxMTE4Ij5TZWN0aW9uOiBDaGVtaXN0cnk7IG1ldGFsbHVyZ3k8L3RleHQ+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTYwLDExMjYgVjExNTAgSDc2Ii8+CjxyZWN0IGNsYXNzPSJxIiB4PSI4MiIgeT0iMTEzNiIgd2lkdGg9IjQ4LjIiIGhlaWdodD0iMjciLz4KPHRleHQgY2xhc3M9ImNkIiB4PSIxMDYuMSIgeT0iMTE1NCI+QzIyPC90ZXh0Pgo8dGV4dCBjbGFzcz0ic2wyIiB4PSIxNDIuMiIgeT0iMTE1NCI+Q2xhc3M6IE1ldGFsbHVyZ3k8L3RleHQ+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTkwLDExNjIgVjExODYgSDEwNiIvPgo8cmVjdCBjbGFzcz0idjQiIHg9IjExMiIgeT0iMTE3MiIgd2lkdGg9IjU1LjYiIGhlaWdodD0iMjciLz4KPHRleHQgY2xhc3M9ImNkIiB4PSIxMzkuOCIgeT0iMTE5MCI+QzIyQzwvdGV4dD4KPHRleHQgY2xhc3M9InNsMiIgeD0iMTc5LjYiIHk9IjExOTAiPlNVQkNMQVNTOiBBbGxveXM8L3RleHQ+Cjx0ZXh0IGNsYXNzPSJzdHAyIiB4PSI4ODAiIHk9IjExOTAiPlN0ZXAgMjogd2hvbGUgKE1ldGFscyk8L3RleHQ+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTEyMCwxMTk4IFYxMjIyIEgxMzYiLz4KPHJlY3QgY2xhc3M9InEiIHg9IjE0MiIgeT0iMTIwOCIgd2lkdGg9IjkyLjYwMDAwMDAwMDAwMDAxIiBoZWlnaHQ9IjI3Ii8+Cjx0ZXh0IGNsYXNzPSJjZCIgeD0iMTg4LjMiIHk9IjEyMjYiPkMyMkMzOC8wMDwvdGV4dD4KPHRleHQgY2xhc3M9InNsMiIgeD0iMjQ2LjYwMDAwMDAwMDAwMDAyIiB5PSIxMjI2Ij5Hcm91cDogRmVycm91cyBhbGxveXM8L3RleHQ+Cjx0ZXh0IGNsYXNzPSJzdHAyIiB4PSI4ODAiIHk9IjEyMjYiPmluY2x1ZGVkIHdpdGggdGhlIHN1YmNsYXNzPC90ZXh0Pgo8cGF0aCBjbGFzcz0ibG4iIGQ9Ik0xNTAsMTIzNCBWMTI1OCBIMTY2Ii8+CjxyZWN0IGNsYXNzPSJxIiB4PSIxNzIiIHk9IjEyNDQiIHdpZHRoPSI5Mi42MDAwMDAwMDAwMDAwMSIgaGVpZ2h0PSIyNyIvPgo8dGV4dCBjbGFzcz0iY2QiIHg9IjIxOC4zIiB5PSIxMjYyIj5DMjJDMzgvMTg8L3RleHQ+Cjx0ZXh0IGNsYXNzPSJzbDIiIHg9IjI3Ni42IiB5PSIxMjYyIj5TdWJncm91cDogY29udGFpbmluZyBjaHJvbWl1bTwvdGV4dD4KPHRleHQgY2xhc3M9InN0cDIiIHg9Ijg4MCIgeT0iMTI2MiI+aW5jbHVkZWQgd2l0aCB0aGUgc3ViY2xhc3M8L3RleHQ+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTYwLDExMjYgVjEyOTQgSDc2Ii8+CjxyZWN0IGNsYXNzPSJxIiB4PSI4MiIgeT0iMTI4MCIgd2lkdGg9IjQ4LjIiIGhlaWdodD0iMjciLz4KPHRleHQgY2xhc3M9ImNkIiB4PSIxMDYuMSIgeT0iMTI5OCI+QzIzPC90ZXh0Pgo8dGV4dCBjbGFzcz0ic2wyIiB4PSIxNDIuMiIgeT0iMTI5OCI+Q2xhc3M6IENvYXRpbmcgbWV0YWxsaWMgbWF0ZXJpYWw8L3RleHQ+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTkwLDEzMDYgVjEzMzAgSDEwNiIvPgo8cmVjdCBjbGFzcz0icSIgeD0iMTEyIiB5PSIxMzE2IiB3aWR0aD0iNTUuNiIgaGVpZ2h0PSIyNyIvPgo8dGV4dCBjbGFzcz0iY2QiIHg9IjEzOS44IiB5PSIxMzM0Ij5DMjNDPC90ZXh0Pgo8dGV4dCBjbGFzcz0ic2wyIiB4PSIxNzkuNiIgeT0iMTMzNCI+U1VCQ0xBU1M6IENvYXRpbmcgbWV0YWxsaWMgbWF0ZXJpYWw8L3RleHQ+Cjx0ZXh0IGNsYXNzPSJzdHAyIiB4PSI4ODAiIHk9IjEzMzQiPlN0ZXAgMjogcGFydCAoQ29hdGluZ3MpPC90ZXh0Pgo8cGF0aCBjbGFzcz0ibG4iIGQ9Ik0xMjAsMTM0MiBWMTM2NiBIMTM2Ii8+CjxyZWN0IGNsYXNzPSJ2NCIgeD0iMTQyIiB5PSIxMzUyIiB3aWR0aD0iODUuMiIgaGVpZ2h0PSIyNyIvPgo8dGV4dCBjbGFzcz0iY2QiIHg9IjE4NC42IiB5PSIxMzcwIj5DMjNDMi8wMDwvdGV4dD4KPHRleHQgY2xhc3M9InNsMiIgeD0iMjM5LjIiIHk9IjEzNzAiPkdST1VQOiBIb3QtZGlwcGluZyBpbiBtb2x0ZW4gbWF0ZXJpYWw8L3RleHQ+Cjx0ZXh0IGNsYXNzPSJzdHAyIiB4PSI4ODAiIHk9IjEzNzAiPlN0ZXAgMzogc2NvcmVzIDMsIDMsIDMsIHRha2VuPC90ZXh0Pgo8cGF0aCBjbGFzcz0ibG4iIGQ9Ik0xNTAsMTM3OCBWMTQwMiBIMTY2Ii8+CjxyZWN0IGNsYXNzPSJxIiB4PSIxNzIiIHk9IjEzODgiIHdpZHRoPSI4NS4yIiBoZWlnaHQ9IjI3Ii8+Cjx0ZXh0IGNsYXNzPSJjZCIgeD0iMjE0LjYiIHk9IjE0MDYiPkMyM0MyLzA2PC90ZXh0Pgo8dGV4dCBjbGFzcz0ic2wyIiB4PSIyNjkuMiIgeT0iMTQwNiI+U3ViZ3JvdXA6IFppbmMgb3IgY2FkbWl1bTwvdGV4dD4KPHRleHQgY2xhc3M9InN0cDIiIHg9Ijg4MCIgeT0iMTQwNiI+aW5jbHVkZWQgd2l0aCB0aGUgZ3JvdXA8L3RleHQ+Cjx0ZXh0IGNsYXNzPSJidCIgeD0iNDAiIHk9IjE0NzgiPk9wZW5BbGV4IChwYXBlcnMpPC90ZXh0Pgo8cmVjdCBjbGFzcz0icSIgeD0iNTIiIHk9IjE0OTQiIHdpZHRoPSIyMDIuMCIgaGVpZ2h0PSIyNyIvPgo8dGV4dCBjbGFzcz0iY2QiIHg9IjE1My4wIiB5PSIxNTEyIj5Eb21haW46IFBoeXNpY2FsIFNjaWVuY2VzPC90ZXh0Pgo8cGF0aCBjbGFzcz0ibG4iIGQ9Ik02MCwxNTIwIFYxNTQ0IEg3NiIvPgo8cmVjdCBjbGFzcz0icSIgeD0iODIiIHk9IjE1MzAiIHdpZHRoPSIxOTQuOCIgaGVpZ2h0PSIyNyIvPgo8dGV4dCBjbGFzcz0iY2QiIHg9IjE3OS40IiB5PSIxNTQ4Ij5GaWVsZDogTWF0ZXJpYWxzIFNjaWVuY2U8L3RleHQ+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTkwLDE1NTYgVjE1ODAgSDEwNiIvPgo8cmVjdCBjbGFzcz0idjQiIHg9IjExMiIgeT0iMTU2NiIgd2lkdGg9IjIxNi40IiBoZWlnaHQ9IjI3Ii8+Cjx0ZXh0IGNsYXNzPSJjZCIgeD0iMjIwLjIiIHk9IjE1ODQiPlNVQkZJRUxEOiBNZXRhbHMgYW5kIEFsbG95czwvdGV4dD4KPHRleHQgY2xhc3M9InN0cDIiIHg9Ijg4MCIgeT0iMTU4NCI+U3RlcCAyOiB3aG9sZSAoTWV0YWxzKTwvdGV4dD4KPHBhdGggY2xhc3M9ImxuIiBkPSJNMTIwLDE1OTIgVjE2MTYgSDEzNiIvPgo8cmVjdCBjbGFzcz0icSIgeD0iMTQyIiB5PSIxNjAyIiB3aWR0aD0iMjg4LjQwMDAwMDAwMDAwMDAzIiBoZWlnaHQ9IjI3Ii8+Cjx0ZXh0IGNsYXNzPSJjZCIgeD0iMjg2LjIwMDAwMDAwMDAwMDA1IiB5PSIxNjIwIj5Ub3BpYzogSXJvbiBhbmQgU3RlZWxtYWtpbmcgUHJvY2Vzc2VzPC90ZXh0Pgo8dGV4dCBjbGFzcz0ic3RwMiIgeD0iODgwIiB5PSIxNjIwIj5pbmNsdWRlZCB3aXRoIHRoZSBzdWJmaWVsZDwvdGV4dD4KPHBhdGggY2xhc3M9ImxuIiBkPSJNOTAsMTU1NiBWMTY1MiBIMTA2Ii8+CjxyZWN0IGNsYXNzPSJxIiB4PSIxMTIiIHk9IjE2MzgiIHdpZHRoPSIyOTUuNiIgaGVpZ2h0PSIyNyIvPgo8dGV4dCBjbGFzcz0iY2QiIHg9IjI1OS44IiB5PSIxNjU2Ij5TVUJGSUVMRDogU3VyZmFjZXMsIENvYXRpbmdzIGFuZCBGaWxtczwvdGV4dD4KPHRleHQgY2xhc3M9InN0cDIiIHg9Ijg4MCIgeT0iMTY1NiI+U3RlcCAyOiBwYXJ0IChDb2F0aW5ncyk8L3RleHQ+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTEyMCwxNjY0IFYxNjg4IEgxMzYiLz4KPHJlY3QgY2xhc3M9InY0IiB4PSIxNDIiIHk9IjE2NzQiIHdpZHRoPSIzMTcuMiIgaGVpZ2h0PSIyNyIvPgo8dGV4dCBjbGFzcz0iY2QiIHg9IjMwMC42IiB5PSIxNjkyIj5UT1BJQzogSGlnaC1UZW1wZXJhdHVyZSBDb2F0aW5nIEJlaGF2aW9yczwvdGV4dD4KPHRleHQgY2xhc3M9InN0cDIiIHg9Ijg4MCIgeT0iMTY5MiI+U3RlcCAzOiBzY29yZXMgMywgMywgMywgdGFrZW48L3RleHQ+CjxwYXRoIGNsYXNzPSJsbiIgZD0iTTEyMCwxNjY0IFYxNzI0IEgxMzYiLz4KPHJlY3QgY2xhc3M9InByIiB4PSIxNDIiIHk9IjE3MTAiIHdpZHRoPSIzNzQuOCIgaGVpZ2h0PSIyNyIvPgo8dGV4dCBjbGFzcz0iY2QiIHg9IjMyOS40IiB5PSIxNzI4Ij5UT1BJQzogTmFub2ZhYnJpY2F0aW9uIGFuZCBMaXRob2dyYXBoeSBUZWNobmlxdWVzPC90ZXh0Pgo8dGV4dCBjbGFzcz0ic3RwMiIgeD0iODgwIiB5PSIxNzI4Ij5TdGVwIDM6IHNjb3JlcyAwLCAwLCAwLCBub3QgdGFrZW48L3RleHQ+Cjwvc3ZnPg==" style="width:100%; height:auto" alt="How profile version 4 of NEO-SMART is built, in four steps, with an example of the CPC and OpenAlex hierarchies"></p>
+<div id="version-4-codes" class="section level3">
+<h3>Codes of the core</h3>
+<div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:10px">
+<select id="v4-kind" class="form-control" style="width:auto" aria-label="Codes">
+<option value="oa">OpenAlex topics (83)</option><option value="cpc">CPC
+patent codes (275)</option></select>
+<select id="v4-tech" class="form-control" style="width:auto" aria-label="Technology"><option value>All
+technologies</option>
+<option>Metals</option><option>Polymers</option><option>Chemicals</option><option>Coatings</option><option>Life
+cycle</option><option>AI/ML</option> </select>
+</div>
+<div class="v4-codes" data-k="oa" style="max-height:520px; overflow:auto">
+<table class="table table-condensed">
+<thead>
+<tr>
+<th style="text-align:left;">
+Technology
+</th>
+<th style="text-align:left;">
+Code
+</th>
+<th style="text-align:left;">
+Title
+</th>
+<th style="text-align:left;">
+Level
+</th>
+<th style="text-align:left;">
+Basis
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10188</b>
+</td>
+<td style="text-align:left;">
+Advanced machining processes and optimization
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10204</b>
+</td>
+<td style="text-align:left;">
+Microstructure and mechanical properties
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10310</b>
+</td>
+<td style="text-align:left;">
+Corrosion Behavior and Inhibition
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10386</b>
+</td>
+<td style="text-align:left;">
+Microstructure and Mechanical Properties of Steels
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10633</b>
+</td>
+<td style="text-align:left;">
+Metallic Glasses and Amorphous Alloys
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10670</b>
+</td>
+<td style="text-align:left;">
+Aluminum Alloy Microstructure Properties
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10700</b>
+</td>
+<td style="text-align:left;">
+Metal Forming Simulation Techniques
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10705</b>
+</td>
+<td style="text-align:left;">
+Additive Manufacturing Materials and Processes
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10717</b>
+</td>
+<td style="text-align:left;">
+Aluminum Alloys Composites Properties
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10723</b>
+</td>
+<td style="text-align:left;">
+Advanced Welding Techniques Analysis
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10736</b>
+</td>
+<td style="text-align:left;">
+Hydrogen embrittlement and corrosion behaviors in metals
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10834</b>
+</td>
+<td style="text-align:left;">
+Welding Techniques and Residual Stresses
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10840</b>
+</td>
+<td style="text-align:left;">
+High Temperature Alloys and Creep
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T10865</b>
+</td>
+<td style="text-align:left;">
+Shape Memory Alloy Transformations
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11073</b>
+</td>
+<td style="text-align:left;">
+Metal Extraction and Bioleaching
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11087</b>
+</td>
+<td style="text-align:left;">
+Solidification and crystal growth phenomena
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11091</b>
+</td>
+<td style="text-align:left;">
+Extraction and Separation Processes
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11100</b>
+</td>
+<td style="text-align:left;">
+Intermetallics and Advanced Alloy Properties
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11126</b>
+</td>
+<td style="text-align:left;">
+Metallurgical Processes and Thermodynamics
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11143</b>
+</td>
+<td style="text-align:left;">
+High Entropy Alloys Studies
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11200</b>
+</td>
+<td style="text-align:left;">
+Electrodeposition and Electroless Coatings
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11201</b>
+</td>
+<td style="text-align:left;">
+Metallurgy and Material Forming
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11442</b>
+</td>
+<td style="text-align:left;">
+Titanium Alloys Microstructure and Properties
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11451</b>
+</td>
+<td style="text-align:left;">
+Advanced Machining and Optimization Techniques
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11837</b>
+</td>
+<td style="text-align:left;">
+Iron and Steelmaking Processes
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T11947</b>
+</td>
+<td style="text-align:left;">
+Molten salt chemistry and electrochemical processes
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T12106</b>
+</td>
+<td style="text-align:left;">
+Surface Treatment and Residual Stress
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T12340</b>
+</td>
+<td style="text-align:left;">
+Anodic Oxide Films and Nanostructures
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T12427</b>
+</td>
+<td style="text-align:left;">
+Metal Alloys Wear and Properties
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T12932</b>
+</td>
+<td style="text-align:left;">
+Powder Metallurgy Techniques and Materials
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T13440</b>
+</td>
+<td style="text-align:left;">
+Electromagnetic Effects on Materials
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T13463</b>
+</td>
+<td style="text-align:left;">
+Nanoporous metals and alloys
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T13470</b>
+</td>
+<td style="text-align:left;">
+Surface Treatment and Coatings
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T13645</b>
+</td>
+<td style="text-align:left;">
+Thermodynamic and Structural Properties of Metals and Alloys
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T14128</b>
+</td>
+<td style="text-align:left;">
+Metallurgical and Alloy Processes
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>T14184</b>
+</td>
+<td style="text-align:left;">
+Metallurgy and Material Science
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T10343</b>
+</td>
+<td style="text-align:left;">
+Hydrogels: synthesis, properties, applications
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T10389</b>
+</td>
+<td style="text-align:left;">
+Polymer crystallization and properties
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T10405</b>
+</td>
+<td style="text-align:left;">
+Advanced Polymer Synthesis and Characterization
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T10488</b>
+</td>
+<td style="text-align:left;">
+Nanocomposite Films for Food Packaging
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T10501</b>
+</td>
+<td style="text-align:left;">
+Polymer Nanocomposites and Properties
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T10513</b>
+</td>
+<td style="text-align:left;">
+Natural Fiber Reinforced Composites
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T10610</b>
+</td>
+<td style="text-align:left;">
+Advanced Cellulose Research Studies
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T10660</b>
+</td>
+<td style="text-align:left;">
+Conducting polymers and applications
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T10661</b>
+</td>
+<td style="text-align:left;">
+biodegradable polymer synthesis and properties
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T10810</b>
+</td>
+<td style="text-align:left;">
+Polymer composites and self-healing
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T10859</b>
+</td>
+<td style="text-align:left;">
+Polymer Surface Interaction Studies
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T11145</b>
+</td>
+<td style="text-align:left;">
+Epoxy Resin Curing Processes
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T11360</b>
+</td>
+<td style="text-align:left;">
+Flame retardant materials and properties
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T11471</b>
+</td>
+<td style="text-align:left;">
+Block Copolymer Self-Assembly
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T11686</b>
+</td>
+<td style="text-align:left;">
+Dendrimers and Hyperbranched Polymers
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T12084</b>
+</td>
+<td style="text-align:left;">
+Synthesis and properties of polymers
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T12416</b>
+</td>
+<td style="text-align:left;">
+Polymer Nanocomposite Synthesis and Irradiation
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T12420</b>
+</td>
+<td style="text-align:left;">
+Silicone and Siloxane Chemistry
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T12570</b>
+</td>
+<td style="text-align:left;">
+Photopolymerization techniques and applications
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T12628</b>
+</td>
+<td style="text-align:left;">
+Polymer Foaming and Composites
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T13171</b>
+</td>
+<td style="text-align:left;">
+Polymer Science and PVC
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T14303</b>
+</td>
+<td style="text-align:left;">
+Polymer Synthesis and Characterization
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T14318</b>
+</td>
+<td style="text-align:left;">
+Polydiacetylene-based materials and applications
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>T14454</b>
+</td>
+<td style="text-align:left;">
+Polymer Science and Applications
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>T10353</b>
+</td>
+<td style="text-align:left;">
+Zeolite Catalysis and Synthesis
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>T10495</b>
+</td>
+<td style="text-align:left;">
+Catalysts for Methane Reforming
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>T11593</b>
+</td>
+<td style="text-align:left;">
+Carbon dioxide utilization in catalysis
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>T11825</b>
+</td>
+<td style="text-align:left;">
+Catalysis and Oxidation Reactions
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/2/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>T12112</b>
+</td>
+<td style="text-align:left;">
+Ammonia Synthesis and Nitrogen Reduction
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>T12420</b>
+</td>
+<td style="text-align:left;">
+Silicone and Siloxane Chemistry
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>T10310</b>
+</td>
+<td style="text-align:left;">
+Corrosion Behavior and Inhibition
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>T10313</b>
+</td>
+<td style="text-align:left;">
+Surface Modification and Superhydrophobicity
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>T10626</b>
+</td>
+<td style="text-align:left;">
+High-Temperature Coating Behaviors
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>T11200</b>
+</td>
+<td style="text-align:left;">
+Electrodeposition and Electroless Coatings
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>T11723</b>
+</td>
+<td style="text-align:left;">
+Optical Coatings and Gratings
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>T12340</b>
+</td>
+<td style="text-align:left;">
+Anodic Oxide Films and Nanostructures
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>T13470</b>
+</td>
+<td style="text-align:left;">
+Surface Treatment and Coatings
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>T14382</b>
+</td>
+<td style="text-align:left;">
+Electrophoretic Deposition in Materials Science
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>T10396</b>
+</td>
+<td style="text-align:left;">
+Fatigue and fracture mechanics
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>T10435</b>
+</td>
+<td style="text-align:left;">
+Environmental Impact and Sustainability
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>T12017</b>
+</td>
+<td style="text-align:left;">
+Recycling and Waste Management Techniques
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>T12643</b>
+</td>
+<td style="text-align:left;">
+Sustainability and Ecological Systems Analysis
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>T12746</b>
+</td>
+<td style="text-align:left;">
+Sustainable Industrial Ecology
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>T12774</b>
+</td>
+<td style="text-align:left;">
+Bauxite Residue and Utilization
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>T13790</b>
+</td>
+<td style="text-align:left;">
+Waste Management and Environmental Impact
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+AI/ML
+</td>
+<td style="text-align:left;">
+<b>T11948</b>
+</td>
+<td style="text-align:left;">
+Machine Learning in Materials Science
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+AI/ML
+</td>
+<td style="text-align:left;">
+<b>T12938</b>
+</td>
+<td style="text-align:left;">
+Material Selection and Properties
+</td>
+<td style="text-align:left;">
+topic
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="v4-codes" data-k="cpc" style="max-height:520px; overflow:auto; display:none">
+<table class="table table-condensed">
+<thead>
+<tr>
+<th style="text-align:left;">
+Technology
+</th>
+<th style="text-align:left;">
+Code
+</th>
+<th style="text-align:left;">
+Title
+</th>
+<th style="text-align:left;">
+Level
+</th>
+<th style="text-align:left;">
+Basis
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B21B</b>
+</td>
+<td style="text-align:left;">
+Rolling of metal
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B21C</b>
+</td>
+<td style="text-align:left;">
+Manufacture of metal sheets, wire, rods, tubes, profiles or like
+semi-manufactured products otherwise than by rolling; auxiliary
+operations used in connection with metal-working without essentially
+removing material
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B21D</b>
+</td>
+<td style="text-align:left;">
+Working or processing of sheet metal or metal tubes, rods or profiles
+without essentially removing material; punching metal
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B21F</b>
+</td>
+<td style="text-align:left;">
+Working or processing of metal wire
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B21H</b>
+</td>
+<td style="text-align:left;">
+Making particular metal objects by rolling, e.g. screws, wheels, rings,
+barrels, balls
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B21J</b>
+</td>
+<td style="text-align:left;">
+Forging; hammering; pressing metal; riveting; forge furnaces
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B21K</b>
+</td>
+<td style="text-align:left;">
+Making forged or pressed metal products, e.g. horse-shoes, rivets, bolts
+or wheels
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B22D</b>
+</td>
+<td style="text-align:left;">
+Casting of metals; casting of other substances by the same processes or
+devices
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B22F</b>
+</td>
+<td style="text-align:left;">
+Working metallic powder; manufacture of articles from metallic powder;
+making metallic powder; apparatus or devices specially adapted for
+metallic powder
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C21B</b>
+</td>
+<td style="text-align:left;">
+Manufacture of iron or steel
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C21C</b>
+</td>
+<td style="text-align:left;">
+Processing of pig-iron, e.g. refining, manufacture of wrought-iron or
+steel; treatment in molten state of ferrous alloys
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C21D</b>
+</td>
+<td style="text-align:left;">
+Modifying the physical structure of ferrous metals; general devices for
+heat treatment of ferrous or non-ferrous metals or alloys; making metal
+malleable, e.g. by decarburisation or tempering
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C22B</b>
+</td>
+<td style="text-align:left;">
+Production and refining of metals; pretreatment of raw materials
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C22C</b>
+</td>
+<td style="text-align:left;">
+Alloys
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C22F</b>
+</td>
+<td style="text-align:left;">
+Changing the physical structure of non-ferrous metals and non-ferrous
+alloys
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C25C</b>
+</td>
+<td style="text-align:left;">
+Processes for the electrolytic production, recovery or refining of
+metals; apparatus therefor
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B22C1/00</b>
+</td>
+<td style="text-align:left;">
+Compositions of refractory mould or core materials; Grain structures
+thereof; Chemical or physical features in the formation or manufacture
+of moulds
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B22C9/00</b>
+</td>
+<td style="text-align:left;">
+Moulds or cores; Moulding processes
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B22C25/00</b>
+</td>
+<td style="text-align:left;">
+Foundry moulding plants
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B23D79/00</b>
+</td>
+<td style="text-align:left;">
+Methods, machines, or devices not covered elsewhere, for working metal
+by removal of material
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B23D81/00</b>
+</td>
+<td style="text-align:left;">
+Methods, machines, or devices for working metal, covered by more than
+one main group in this subclass
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B23H1/00</b>
+</td>
+<td style="text-align:left;">
+Electrical discharge machining, i.e. removing metal with a series of
+rapidly recurring electrical discharges between an electrode and a
+workpiece in the presence of a fluid dielectric
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B23H3/00</b>
+</td>
+<td style="text-align:left;">
+Electrochemical machining, i.e. removing metal by passing current
+between an electrode and a workpiece in the presence of an electrolyte
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B23H9/00</b>
+</td>
+<td style="text-align:left;">
+Machining specially adapted for treating particular metal objects or for
+obtaining special effects or results on metal objects
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B23K1/00</b>
+</td>
+<td style="text-align:left;">
+Soldering, e.g. brazing, or unsoldering
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B23K5/00</b>
+</td>
+<td style="text-align:left;">
+Gas flame welding
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B23K9/00</b>
+</td>
+<td style="text-align:left;">
+Arc welding or cutting
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B23K11/00</b>
+</td>
+<td style="text-align:left;">
+Resistance welding; Severing by resistance heating
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B23K20/00</b>
+</td>
+<td style="text-align:left;">
+Non-electric welding by applying impact or other pressure, with or
+without the application of heat, e.g. cladding or plating
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>B23K35/00</b>
+</td>
+<td style="text-align:left;">
+Rods, electrodes, materials, or media, for use in soldering, welding, or
+cutting
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23C2/00</b>
+</td>
+<td style="text-align:left;">
+Hot-dipping or immersion processes for applying the coating material in
+the molten state without affecting the shape; Apparatus therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23C8/00</b>
+</td>
+<td style="text-align:left;">
+Solid state diffusion of only non-metal elements into metallic material
+surfaces; Chemical surface treatment of metallic material by reaction of
+the surface with a reactive gas, leaving reaction products of surface
+material in the coating, e.g. conversion coatings, passivation of metals
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23C10/00</b>
+</td>
+<td style="text-align:left;">
+Solid state diffusion of only metal elements or silicon into metallic
+material surfaces
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23C12/00</b>
+</td>
+<td style="text-align:left;">
+Solid state diffusion of at least one non-metal element other than
+silicon and at least one metal element or silicon into metallic material
+surfaces
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23C18/00</b>
+</td>
+<td style="text-align:left;">
+Chemical coating by decomposition of either liquid compounds or
+solutions of the coating forming compounds, without leaving reaction
+products of surface material in the coating; Contact plating
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23C22/00</b>
+</td>
+<td style="text-align:left;">
+Chemical surface treatment of metallic material by reaction of the
+surface with a reactive liquid, leaving reaction products of surface
+material in the coating, e.g. conversion coatings, passivation of metals
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23C30/00</b>
+</td>
+<td style="text-align:left;">
+Coating with metallic material characterised only by the composition of
+the metallic material, i.e. not characterised by the coating process
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23D3/00</b>
+</td>
+<td style="text-align:left;">
+Chemical treatment of the metal surfaces prior to coating
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23F1/00</b>
+</td>
+<td style="text-align:left;">
+Etching metallic material by chemical means
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23F3/00</b>
+</td>
+<td style="text-align:left;">
+Brightening metals by chemical means
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23F11/00</b>
+</td>
+<td style="text-align:left;">
+Inhibiting corrosion of metallic material by applying inhibitors to the
+surface in danger of corrosion or adding them to the corrosive agent
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23F13/00</b>
+</td>
+<td style="text-align:left;">
+Inhibiting corrosion of metals by anodic or cathodic protection
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23F17/00</b>
+</td>
+<td style="text-align:left;">
+Multi-step processes for surface treatment of metallic material
+involving at least one process provided for in class C23 and at least
+one process covered by subclass C21D or C22F or class C25
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C23G1/00</b>
+</td>
+<td style="text-align:left;">
+Cleaning or pickling metallic material with solutions or molten salts
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C25D1/00</b>
+</td>
+<td style="text-align:left;">
+Electroforming
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C25D3/00</b>
+</td>
+<td style="text-align:left;">
+Electroplating: Baths therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C25D5/00</b>
+</td>
+<td style="text-align:left;">
+Electroplating characterised by the process; Pretreatment or
+after-treatment of workpieces
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C25D11/00</b>
+</td>
+<td style="text-align:left;">
+Electrolytic coating by surface reaction, i.e. forming conversion layers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C25F1/00</b>
+</td>
+<td style="text-align:left;">
+Electrolytic cleaning, degreasing, pickling or descaling
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>C25F3/00</b>
+</td>
+<td style="text-align:left;">
+Electrolytic etching or polishing
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>F27B3/00</b>
+</td>
+<td style="text-align:left;">
+Hearth-type furnaces, e.g. of reverberatory type; Electric arc furnaces
+; Tank furnaces
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>F27D27/00</b>
+</td>
+<td style="text-align:left;">
+Stirring devices for molten material
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Metals
+</td>
+<td style="text-align:left;">
+<b>Y02P10/00</b>
+</td>
+<td style="text-align:left;">
+Technologies related to metal processing
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C08C</b>
+</td>
+<td style="text-align:left;">
+Treatment or chemical modification of rubbers
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C08F</b>
+</td>
+<td style="text-align:left;">
+Macromolecular compounds obtained by reactions only involving
+carbon-to-carbon unsaturated bonds
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C08G</b>
+</td>
+<td style="text-align:left;">
+Macromolecular compounds obtained otherwise than by reactions only
+involving unsaturated carbon-to-carbon bonds
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C08J</b>
+</td>
+<td style="text-align:left;">
+Working-up; general processes of compounding; after-treatment not
+covered by subclasses c08b, c08c, c08f, c08g or c08h
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C08K</b>
+</td>
+<td style="text-align:left;">
+Use of inorganic or non-macromolecular organic substances as compounding
+ingredients
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C08L</b>
+</td>
+<td style="text-align:left;">
+Compositions of macromolecular compounds
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29B7/00</b>
+</td>
+<td style="text-align:left;">
+Mixing; Kneading
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29B9/00</b>
+</td>
+<td style="text-align:left;">
+Making granules
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29B17/00</b>
+</td>
+<td style="text-align:left;">
+Recovery of plastics or other constituents of waste material containing
+plastics;
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C35/00</b>
+</td>
+<td style="text-align:left;">
+Heating, cooling or curing, e.g. crosslinking or vulcanising; Apparatus
+therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C39/00</b>
+</td>
+<td style="text-align:left;">
+Shaping by casting, i.e. introducing the moulding material into a mould
+or between confining surfaces without significant moulding pressure;
+Apparatus therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C43/00</b>
+</td>
+<td style="text-align:left;">
+Compression moulding, i.e. applying external pressure to flow the
+moulding material; Apparatus therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C44/00</b>
+</td>
+<td style="text-align:left;">
+Shaping by internal pressure generated in the material, e.g. swelling or
+foaming ; Producing porous or cellular expanded plastics articles
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C45/00</b>
+</td>
+<td style="text-align:left;">
+Injection moulding, i.e. forcing the required volume of moulding
+material through a nozzle into a closed mould; Apparatus therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C48/00</b>
+</td>
+<td style="text-align:left;">
+Extrusion moulding, i.e. expressing the moulding material through a die
+or nozzle which imparts the desired form; Apparatus therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C49/00</b>
+</td>
+<td style="text-align:left;">
+Blow-moulding, i.e. blowing a preform or parison to a desired shape
+within a mould; Apparatus therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C51/00</b>
+</td>
+<td style="text-align:left;">
+Shaping by thermoforming , i.e. shaping sheets or sheet like preforms
+after heating, e.g. shaping sheets in matched moulds or by deep-drawing;
+Apparatus therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C55/00</b>
+</td>
+<td style="text-align:left;">
+Shaping by stretching, e.g. drawing through a die; Apparatus therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C64/00</b>
+</td>
+<td style="text-align:left;">
+Additive manufacturing, i.e. manufacturing of three-dimensional [3D]
+objects by additive deposition, additive agglomeration or additive
+layering, e.g. by 3D printing, stereolithography or selective laser
+sintering
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C65/00</b>
+</td>
+<td style="text-align:left;">
+Joining or sealing of preformed parts , e.g. welding of plastics
+materials; Apparatus therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29C70/00</b>
+</td>
+<td style="text-align:left;">
+Shaping composites, i.e. plastics material comprising reinforcements,
+fillers or preformed parts, e.g. inserts
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B29D7/00</b>
+</td>
+<td style="text-align:left;">
+Producing flat articles, e.g. films or sheets
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B32B25/00</b>
+</td>
+<td style="text-align:left;">
+Layered products comprising a layer of natural or synthetic rubber
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>B32B27/00</b>
+</td>
+<td style="text-align:left;">
+Layered products comprising a layer of synthetic resin
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C08B3/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of cellulose esters of organic acids
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C08B11/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of cellulose ethers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C08B15/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of other cellulose derivatives or modified cellulose ,
+e.g. complexes
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09D123/00</b>
+</td>
+<td style="text-align:left;">
+Coating compositions based on homopolymers or copolymers of unsaturated
+aliphatic hydrocarbons having only one carbon-to-carbon double bond;
+Coating compositions based on derivatives of such polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09D127/00</b>
+</td>
+<td style="text-align:left;">
+Coating compositions based on homopolymers or copolymers of compounds
+having one or more unsaturated aliphatic radicals, each having only one
+carbon-to-carbon double bond, and at least one being terminated by a
+halogen; Coating compositions based on derivatives of such polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09D133/00</b>
+</td>
+<td style="text-align:left;">
+Coating compositions based on homopolymers or copolymers of compounds
+having one or more unsaturated aliphatic radicals, each having only one
+carbon-to-carbon double bond, and at least one being terminated by only
+one carboxyl radical, or of salts, anhydrides, esters, amides, imides,
+or nitriles thereof; Coating compositions based on derivatives of such
+polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09D153/00</b>
+</td>
+<td style="text-align:left;">
+Coating compositions based on block copolymers containing at least one
+sequence of a polymer obtained by reactions only involving
+carbon-to-carbon unsaturated bonds; Coating compositions based on
+derivatives of such polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09D163/00</b>
+</td>
+<td style="text-align:left;">
+Coating compositions based on epoxy resins; Coating compositions based
+on derivatives of epoxy resins
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09D167/00</b>
+</td>
+<td style="text-align:left;">
+Coating compositions based on polyesters obtained by reactions forming a
+carboxylic ester link in the main chain; Coating compositions based on
+derivatives of such polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09D175/00</b>
+</td>
+<td style="text-align:left;">
+Coating compositions based on polyureas or polyurethanes; Coating
+compositions based on derivatives of such polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09D179/00</b>
+</td>
+<td style="text-align:left;">
+Coating compositions based on macromolecular compounds obtained by
+reactions forming in the main chain of the macromolecule a linkage
+containing nitrogen, with or without oxygen, or carbon only, not
+provided for in groups C09D161/00 - C09D177/00
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09D183/00</b>
+</td>
+<td style="text-align:left;">
+Coating compositions based on macromolecular compounds obtained by
+reactions forming in the main chain of the macromolecule a linkage
+containing silicon, with or without sulfur, nitrogen, oxygen, or carbon
+only; Coating compositions based on derivatives of such polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09J123/00</b>
+</td>
+<td style="text-align:left;">
+Adhesives based on homopolymers or copolymers of unsaturated aliphatic
+hydrocarbons having only one carbon-to-carbon double bond; Adhesives
+based on derivatives of such polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09J133/00</b>
+</td>
+<td style="text-align:left;">
+Adhesives based on homopolymers or copolymers of compounds having one or
+more unsaturated aliphatic radicals, each having only one
+carbon-to-carbon double bond, and at least one being terminated by only
+one carboxyl radical, or of salts, anhydrides, esters, amides, imides,
+or nitriles thereof; Adhesives based on derivatives of such polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09J153/00</b>
+</td>
+<td style="text-align:left;">
+Adhesives based on block copolymers containing at least one sequence of
+a polymer obtained by reactions only involving carbon-to-carbon
+unsaturated bonds; Adhesives based on derivatives of such polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09J163/00</b>
+</td>
+<td style="text-align:left;">
+Adhesives based on epoxy resins; Adhesives based on derivatives of epoxy
+resins
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09J175/00</b>
+</td>
+<td style="text-align:left;">
+Adhesives based on polyureas or polyurethanes; Adhesives based on
+derivatives of such polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>C09J183/00</b>
+</td>
+<td style="text-align:left;">
+Adhesives based on macromolecular compounds obtained by reactions
+forming in the main chain of the macromolecule a linkage containing
+silicon, with or without sulfur, nitrogen, oxygen, or carbon only;
+Adhesives based on derivatives of such polymers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>D01D5/00</b>
+</td>
+<td style="text-align:left;">
+Formation of filaments, threads, or the like
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>D01F6/00</b>
+</td>
+<td style="text-align:left;">
+Monocomponent artificial filaments or the like of synthetic polymers;
+Manufacture thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Polymers
+</td>
+<td style="text-align:left;">
+<b>D01F8/00</b>
+</td>
+<td style="text-align:left;">
+Conjugated, i.e. bi- or multicomponent, artificial filaments or the
+like; Manufacture thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01D3/00</b>
+</td>
+<td style="text-align:left;">
+Distillation or related exchange processes in which liquids are
+contacted with gaseous media, e.g. stripping
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01D9/00</b>
+</td>
+<td style="text-align:left;">
+Crystallisation
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01D11/00</b>
+</td>
+<td style="text-align:left;">
+Solvent extraction
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01J8/00</b>
+</td>
+<td style="text-align:left;">
+Chemical or physical processes in general, conducted in the presence of
+fluids and solid particles; Apparatus for such processes
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01J20/00</b>
+</td>
+<td style="text-align:left;">
+Solid sorbent compositions or filter aid compositions; Sorbents for
+chromatography; Processes for preparing, regenerating or reactivating
+thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01J21/00</b>
+</td>
+<td style="text-align:left;">
+Catalysts comprising the elements, oxides, or hydroxides of magnesium,
+boron, aluminium, carbon, silicon, titanium, zirconium, or hafnium
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01J23/00</b>
+</td>
+<td style="text-align:left;">
+Catalysts comprising metals or metal oxides or hydroxides, not provided
+for in group B01J21/00
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01J25/00</b>
+</td>
+<td style="text-align:left;">
+Catalysts of the Raney type
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01J27/00</b>
+</td>
+<td style="text-align:left;">
+Catalysts comprising the elements or compounds of halogens, sulfur,
+selenium, tellurium, phosphorus or nitrogen; Catalysts comprising carbon
+compounds
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01J29/00</b>
+</td>
+<td style="text-align:left;">
+Catalysts comprising molecular sieves
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01J31/00</b>
+</td>
+<td style="text-align:left;">
+Catalysts comprising hydrides, coordination complexes or organic
+compounds
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01J35/00</b>
+</td>
+<td style="text-align:left;">
+Catalysts, in general, characterised by their form or physical
+properties
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>B01J37/00</b>
+</td>
+<td style="text-align:left;">
+Processes, in general, for preparing catalysts; Processes, in general,
+for activation of catalysts
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B3/00</b>
+</td>
+<td style="text-align:left;">
+Hydrogen; Gaseous mixtures containing hydrogen; Separation of hydrogen
+from mixtures containing it; Purification of hydrogen; Reversible
+storage of hydrogen
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B7/00</b>
+</td>
+<td style="text-align:left;">
+Halogens; Halogen acids
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B9/00</b>
+</td>
+<td style="text-align:left;">
+General methods of preparing halides
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B11/00</b>
+</td>
+<td style="text-align:left;">
+Oxides or oxyacids of halogens; Salts thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B15/00</b>
+</td>
+<td style="text-align:left;">
+Peroxides; Peroxyhydrates; Peroxyacids or salts thereof; Superoxides;
+Ozonides
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B17/00</b>
+</td>
+<td style="text-align:left;">
+Sulfur; Compounds thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B21/00</b>
+</td>
+<td style="text-align:left;">
+Nitrogen; Compounds thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B25/00</b>
+</td>
+<td style="text-align:left;">
+Phosphorus; Compounds thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B32/00</b>
+</td>
+<td style="text-align:left;">
+Carbon; Compounds thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B33/00</b>
+</td>
+<td style="text-align:left;">
+Silicon; Compounds thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B37/00</b>
+</td>
+<td style="text-align:left;">
+Compounds having molecular sieve properties but not having base-exchange
+properties
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01B39/00</b>
+</td>
+<td style="text-align:left;">
+Compounds having molecular sieve and base-exchange properties,
+e.g. crystalline zeolites; Their preparation; After-treatment,
+e.g. ion-exchange or dealumination
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01C1/00</b>
+</td>
+<td style="text-align:left;">
+Ammonia; Compounds thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01C3/00</b>
+</td>
+<td style="text-align:left;">
+Cyanogen; Compounds thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01D1/00</b>
+</td>
+<td style="text-align:left;">
+Oxides or hydroxides of sodium, potassium or alkali metals in general
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01D3/00</b>
+</td>
+<td style="text-align:left;">
+Halides of sodium, potassium or alkali metals in general
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C01D7/00</b>
+</td>
+<td style="text-align:left;">
+Carbonates of sodium, potassium or alkali metals in general
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B31/00</b>
+</td>
+<td style="text-align:left;">
+Reduction in general
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B33/00</b>
+</td>
+<td style="text-align:left;">
+Oxidation in general
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B35/00</b>
+</td>
+<td style="text-align:left;">
+Reactions without formation or introduction of functional groups
+containing hetero atoms, involving a change in the type of bonding
+between two carbon atoms already directly linked
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B37/00</b>
+</td>
+<td style="text-align:left;">
+Reactions without formation or introduction of functional groups
+containing hetero atoms, involving either the formation of a
+carbon-to-carbon bond between two carbon atoms not directly linked
+already or the disconnection of two directly linked carbon atoms
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B39/00</b>
+</td>
+<td style="text-align:left;">
+Halogenation
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B41/00</b>
+</td>
+<td style="text-align:left;">
+Formation or introduction of functional groups containing oxygen
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B43/00</b>
+</td>
+<td style="text-align:left;">
+Formation or introduction of functional groups containing nitrogen
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B45/00</b>
+</td>
+<td style="text-align:left;">
+Formation or introduction of functional groups containing sulfur
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B47/00</b>
+</td>
+<td style="text-align:left;">
+Formation or introduction of functional groups not provided for in
+groups C07B39/00 - C07B45/00
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B49/00</b>
+</td>
+<td style="text-align:left;">
+Grignard reactions
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B61/00</b>
+</td>
+<td style="text-align:left;">
+Other general methods
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07B63/00</b>
+</td>
+<td style="text-align:left;">
+Purification; Separation; Stabilisation; Use of additives
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C1/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of hydrocarbons from one or more compounds, none of them
+being a hydrocarbon
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C2/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of hydrocarbons from hydrocarbons containing a smaller
+number of carbon atoms
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C4/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of hydrocarbons from hydrocarbons containing a larger number
+of carbon atoms
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/3/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C5/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of hydrocarbons from hydrocarbons containing the same number
+of carbon atoms
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C6/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of hydrocarbons from hydrocarbons containing a different
+number of carbon atoms by redistribution reactions
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C7/00</b>
+</td>
+<td style="text-align:left;">
+Purification; Separation; Use of additives
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C9/00</b>
+</td>
+<td style="text-align:left;">
+Aliphatic saturated hydrocarbons
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C11/00</b>
+</td>
+<td style="text-align:left;">
+Aliphatic unsaturated hydrocarbons
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C15/00</b>
+</td>
+<td style="text-align:left;">
+Cyclic hydrocarbons containing only six-membered aromatic rings as
+cyclic parts
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C17/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of halogenated hydrocarbons
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C19/00</b>
+</td>
+<td style="text-align:left;">
+Acyclic saturated compounds containing halogen atoms
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C21/00</b>
+</td>
+<td style="text-align:left;">
+Acyclic unsaturated compounds containing halogen atoms
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C27/00</b>
+</td>
+<td style="text-align:left;">
+Processes involving the simultaneous production of more than one class
+of oxygen-containing compounds
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C29/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of compounds having hydroxy or O-metal groups bound to a
+carbon atom not belonging to a six-membered aromatic ring
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C31/00</b>
+</td>
+<td style="text-align:left;">
+Saturated compounds having hydroxy or O-metal groups bound to acyclic
+carbon atoms
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C33/00</b>
+</td>
+<td style="text-align:left;">
+Unsaturated compounds having hydroxy or O-metal groups bound to acyclic
+carbon atoms
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C37/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of compounds having hydroxy or O-metal groups bound to a
+carbon atom of a six-membered aromatic ring
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C39/00</b>
+</td>
+<td style="text-align:left;">
+Compounds having at least one hydroxy or O-metal group bound to a carbon
+atom of a six-membered aromatic ring
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C41/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of ethers; Preparation of compounds having [IMAGE
+cpc-sch-C07C-0958.gif] groups,[IMAGE cpc-sch-C07C-0959.gif] groups
+or[IMAGE cpc-sch-C07C-0960.gif] groups
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C43/00</b>
+</td>
+<td style="text-align:left;">
+Ethers; Compounds having [IMAGE cpc-sch-C07C-0958.gif] groups,[IMAGE
+cpc-sch-C07C-0959.gif] groups or[IMAGE cpc-sch-C07C-0960.gif] groups
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C45/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of compounds having &gt;C = O groups bound only to carbon or
+hydrogen atoms; Preparation of chelates of such compounds
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C47/00</b>
+</td>
+<td style="text-align:left;">
+Compounds having —CHO groups
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C49/00</b>
+</td>
+<td style="text-align:left;">
+Ketones; Ketenes; Dimeric ketenes; Ketonic chelates
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C51/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of carboxylic acids or their salts, halides or anhydrides
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C53/00</b>
+</td>
+<td style="text-align:left;">
+Saturated compounds having only one carboxyl group bound to an acyclic
+carbon atom or hydrogen
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C55/00</b>
+</td>
+<td style="text-align:left;">
+Saturated compounds having more than one carboxyl group bound to acyclic
+carbon atoms
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C57/00</b>
+</td>
+<td style="text-align:left;">
+Unsaturated compounds having carboxyl groups bound to acyclic carbon
+atoms
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C63/00</b>
+</td>
+<td style="text-align:left;">
+Compounds having carboxyl groups bound to a carbon atoms of six-membered
+aromatic rings
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C67/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of carboxylic acid esters
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C68/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of esters of carbonic or haloformic acids
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C69/00</b>
+</td>
+<td style="text-align:left;">
+Esters of carboxylic acids; Esters of carbonic or haloformic acids
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C201/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of esters of nitric or nitrous acid or of compounds
+containing nitro or nitroso groups bound to a carbon skeleton
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C205/00</b>
+</td>
+<td style="text-align:left;">
+Compounds containing nitro groups bound to a carbon skeleton
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C209/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of compounds containing amino groups bound to a carbon
+skeleton
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C211/00</b>
+</td>
+<td style="text-align:left;">
+Compounds containing amino groups bound to a carbon skeleton
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C213/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of compounds containing amino and hydroxy, amino and
+etherified hydroxy or amino and esterified hydroxy groups bound to the
+same carbon skeleton
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C215/00</b>
+</td>
+<td style="text-align:left;">
+Compounds containing amino and hydroxy groups bound to the same carbon
+skeleton
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C231/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of carboxylic acid amides
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C253/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of carboxylic acid nitriles
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C255/00</b>
+</td>
+<td style="text-align:left;">
+Carboxylic acid nitriles
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C263/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of derivatives of isocyanic acid
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C265/00</b>
+</td>
+<td style="text-align:left;">
+Derivatives of isocyanic acid
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C273/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of urea or its derivatives, i.e. compounds containing any of
+the groups [IMAGE cpc-sch-C07C-0967.gif] , the nitrogen atoms not being
+part of nitro or nitroso groups
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C303/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of esters or amides of sulfuric acids; Preparation of
+sulfonic acids or of their esters, halides, anhydrides or amides
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C305/00</b>
+</td>
+<td style="text-align:left;">
+Esters of sulfuric acids
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C309/00</b>
+</td>
+<td style="text-align:left;">
+Sulfonic acids; Halides, esters, or anhydrides thereof
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C407/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of peroxy compounds
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07C409/00</b>
+</td>
+<td style="text-align:left;">
+Peroxy compounds
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07D201/00</b>
+</td>
+<td style="text-align:left;">
+Preparation, separation, purification or stabilisation of unsubstituted
+lactams
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07D301/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of oxiranes
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07D303/00</b>
+</td>
+<td style="text-align:left;">
+Compounds containing three-membered rings having one oxygen atom as the
+only ring hetero atom
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07F7/00</b>
+</td>
+<td style="text-align:left;">
+Compounds containing elements of Groups 4 or 14 of the Periodic Table
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C07F9/00</b>
+</td>
+<td style="text-align:left;">
+Compounds containing elements of Groups 5 or 15 of the Periodic Table
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C09C1/00</b>
+</td>
+<td style="text-align:left;">
+Treatment of specific inorganic materials other than fibrous fillers;
+Preparation of carbon black
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C09K5/00</b>
+</td>
+<td style="text-align:left;">
+Heat-transfer, heat-exchange or heat-storage materials,
+e.g. refrigerants; Materials for the production of heat or cold by
+chemical reactions other than by combustion
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C09K13/00</b>
+</td>
+<td style="text-align:left;">
+Etching, surface-brightening or pickling compositions
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C09K15/00</b>
+</td>
+<td style="text-align:left;">
+Anti-oxidant compositions; Compositions inhibiting chemical change
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C09K21/00</b>
+</td>
+<td style="text-align:left;">
+Fireproofing materials
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C09K23/00</b>
+</td>
+<td style="text-align:left;">
+Use of substances as emulsifying, wetting, dispersing, or foam-producing
+agents
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C10G2/00</b>
+</td>
+<td style="text-align:left;">
+Production of liquid hydrocarbon mixtures of undefined composition from
+oxides of carbon
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C10G5/00</b>
+</td>
+<td style="text-align:left;">
+Recovery of liquid hydrocarbon mixtures from gases, e.g. natural gas
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C10G50/00</b>
+</td>
+<td style="text-align:left;">
+Production of liquid hydrocarbon mixtures from lower carbon number
+hydrocarbons, e.g. by oligomerisation
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C10L3/00</b>
+</td>
+<td style="text-align:left;">
+Gaseous fuels; Natural gas; Synthetic natural gas obtained by processes
+not covered by subclass C10G, C10K; Liquefied petroleum gas
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C25B1/00</b>
+</td>
+<td style="text-align:left;">
+Electrolytic production of inorganic compounds or non-metals
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>C25B3/00</b>
+</td>
+<td style="text-align:left;">
+Electrolytic production of organic compounds
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Chemicals
+</td>
+<td style="text-align:left;">
+<b>Y02P20/00</b>
+</td>
+<td style="text-align:left;">
+Technologies relating to chemical industry
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C09D</b>
+</td>
+<td style="text-align:left;">
+Coating compositions, e.g. paints, varnishes or lacquers; filling
+pastes; chemical paint or ink removers; inks; correcting fluids;
+woodstains; pastes or solids for colouring or printing; use of materials
+therefor
+</td>
+<td style="text-align:left;">
+whole subclass
+</td>
+<td style="text-align:left;">
+whole section
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05B5/00</b>
+</td>
+<td style="text-align:left;">
+Electrostatic spraying apparatus; Spraying apparatus with means for
+charging the spray electrically; Apparatus for spraying liquids or other
+fluent materials by other electric means
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05B13/00</b>
+</td>
+<td style="text-align:left;">
+Machines or plants for applying liquids or other fluent materials to
+surfaces of objects or other work by spraying, not covered by groups
+B05B1/00 - B05B11/00
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05B14/00</b>
+</td>
+<td style="text-align:left;">
+Arrangements for collecting, re-using or eliminating excess spraying
+material
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05B16/00</b>
+</td>
+<td style="text-align:left;">
+Spray booths
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05C1/00</b>
+</td>
+<td style="text-align:left;">
+Apparatus in which liquid or other fluent material is applied to the
+surface of the work by contact with a member carrying the liquid or
+other fluent material, e.g. a porous member loaded with a liquid to be
+applied as a coating
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05C3/00</b>
+</td>
+<td style="text-align:left;">
+Apparatus in which the work is brought into contact with a bulk quantity
+of liquid or other fluent material
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05C5/00</b>
+</td>
+<td style="text-align:left;">
+Apparatus in which liquid or other fluent material is projected, poured
+or allowed to flow on to the surface of the work
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05C7/00</b>
+</td>
+<td style="text-align:left;">
+Apparatus specially designed for applying liquid or other fluent
+material to the inside of hollow work
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05C9/00</b>
+</td>
+<td style="text-align:left;">
+Apparatus or plant for applying liquid or other fluent material to
+surfaces by means not covered by any preceding group, or in which the
+means of applying the liquid or other fluent material is not important
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05C11/00</b>
+</td>
+<td style="text-align:left;">
+Component parts, details or accessories not specifically provided for in
+groups B05C1/00 - B05C9/00
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05C19/00</b>
+</td>
+<td style="text-align:left;">
+Apparatus specially adapted for applying particulate materials to
+surfaces
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05D1/00</b>
+</td>
+<td style="text-align:left;">
+Processes for applying liquids or other fluent materials
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05D3/00</b>
+</td>
+<td style="text-align:left;">
+Pretreatment of surfaces to which liquids or other fluent materials are
+to be applied; After-treatment of applied coatings, e.g. intermediate
+treating of an applied coating preparatory to subsequent applications of
+liquids or other fluent materials
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05D5/00</b>
+</td>
+<td style="text-align:left;">
+Processes for applying liquids or other fluent materials to surfaces to
+obtain special surface effects, finishes or structures
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B05D7/00</b>
+</td>
+<td style="text-align:left;">
+Processes, other than flocking, specially adapted for applying liquids
+or other fluent materials to particular surfaces or for applying
+particular liquids or other fluent materials
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>B32B33/00</b>
+</td>
+<td style="text-align:left;">
+Layered products characterised by particular properties or particular
+surface features, e.g. particular surface coatings; Layered products
+designed for particular purposes not covered by another single class
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C03C8/00</b>
+</td>
+<td style="text-align:left;">
+Enamels; Glazes; Fusion seal compositions being frit compositions having
+non-frit additions
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C03C17/00</b>
+</td>
+<td style="text-align:left;">
+Surface treatment of glass, not in the form of fibres or filaments, by
+coating
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C03C25/00</b>
+</td>
+<td style="text-align:left;">
+Surface treatment of fibres or filaments made from glass, minerals or
+slags
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C08J7/00</b>
+</td>
+<td style="text-align:left;">
+Chemical treatment or coating of shaped articles made of macromolecular
+substances
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C09C1/00</b>
+</td>
+<td style="text-align:left;">
+Treatment of specific inorganic materials other than fibrous fillers;
+Preparation of carbon black
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C09C3/00</b>
+</td>
+<td style="text-align:left;">
+Treatment in general of inorganic materials, other than fibrous fillers,
+to enhance their pigmenting or filling properties
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C09F7/00</b>
+</td>
+<td style="text-align:left;">
+Chemical modification of drying oils
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C09F9/00</b>
+</td>
+<td style="text-align:left;">
+Compounds to be used as driers, i.e. siccatives
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C09F11/00</b>
+</td>
+<td style="text-align:left;">
+Preparation of French polish
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/3/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C2/00</b>
+</td>
+<td style="text-align:left;">
+Hot-dipping or immersion processes for applying the coating material in
+the molten state without affecting the shape; Apparatus therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C4/00</b>
+</td>
+<td style="text-align:left;">
+Coating by spraying the coating material in the molten state, e.g. by
+flame, plasma or electric discharge
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C6/00</b>
+</td>
+<td style="text-align:left;">
+Coating by casting molten material on the substrate
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/3/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C8/00</b>
+</td>
+<td style="text-align:left;">
+Solid state diffusion of only non-metal elements into metallic material
+surfaces; Chemical surface treatment of metallic material by reaction of
+the surface with a reactive gas, leaving reaction products of surface
+material in the coating, e.g. conversion coatings, passivation of metals
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C10/00</b>
+</td>
+<td style="text-align:left;">
+Solid state diffusion of only metal elements or silicon into metallic
+material surfaces
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C12/00</b>
+</td>
+<td style="text-align:left;">
+Solid state diffusion of at least one non-metal element other than
+silicon and at least one metal element or silicon into metallic material
+surfaces
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C14/00</b>
+</td>
+<td style="text-align:left;">
+Coating by vacuum evaporation, by sputtering or by ion implantation of
+the coating forming material
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C16/00</b>
+</td>
+<td style="text-align:left;">
+Chemical coating by decomposition of gaseous compounds, without leaving
+reaction products of surface material in the coating, i.e. chemical
+vapour deposition [CVD] processes
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C18/00</b>
+</td>
+<td style="text-align:left;">
+Chemical coating by decomposition of either liquid compounds or
+solutions of the coating forming compounds, without leaving reaction
+products of surface material in the coating; Contact plating
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C20/00</b>
+</td>
+<td style="text-align:left;">
+Chemical coating by decomposition of either solid compounds or
+suspensions of the coating forming compounds, without leaving reaction
+products of surface material in the coating
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/3/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C22/00</b>
+</td>
+<td style="text-align:left;">
+Chemical surface treatment of metallic material by reaction of the
+surface with a reactive liquid, leaving reaction products of surface
+material in the coating, e.g. conversion coatings, passivation of metals
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C24/00</b>
+</td>
+<td style="text-align:left;">
+Coating starting from inorganic powder
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C26/00</b>
+</td>
+<td style="text-align:left;">
+Coating not provided for in groups C23C2/00 - C23C24/00
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/3/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C28/00</b>
+</td>
+<td style="text-align:left;">
+Coating for obtaining at least two superposed coatings either by methods
+not provided for in a single one of groups C23C2/00 - C23C26/00 or by
+combinations of methods provided for in subclasses C23C and C25C or C25D
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23C30/00</b>
+</td>
+<td style="text-align:left;">
+Coating with metallic material characterised only by the composition of
+the metallic material, i.e. not characterised by the coating process
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23D3/00</b>
+</td>
+<td style="text-align:left;">
+Chemical treatment of the metal surfaces prior to coating
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23D5/00</b>
+</td>
+<td style="text-align:left;">
+Coating with enamels or vitreous layers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23D7/00</b>
+</td>
+<td style="text-align:left;">
+Treating the coatings, e.g. drying before burning
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23D11/00</b>
+</td>
+<td style="text-align:left;">
+Continuous processes; Apparatus therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23D13/00</b>
+</td>
+<td style="text-align:left;">
+After-treatment of the enamelled articles
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C23F11/00</b>
+</td>
+<td style="text-align:left;">
+Inhibiting corrosion of metallic material by applying inhibitors to the
+surface in danger of corrosion or adding them to the corrosive agent
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C25D3/00</b>
+</td>
+<td style="text-align:left;">
+Electroplating: Baths therefor
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C25D5/00</b>
+</td>
+<td style="text-align:left;">
+Electroplating characterised by the process; Pretreatment or
+after-treatment of workpieces
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C25D7/00</b>
+</td>
+<td style="text-align:left;">
+Electroplating characterised by the article coated
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C25D9/00</b>
+</td>
+<td style="text-align:left;">
+Electrolytic coating other than with metals
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C25D11/00</b>
+</td>
+<td style="text-align:left;">
+Electrolytic coating by surface reaction, i.e. forming conversion layers
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C25D13/00</b>
+</td>
+<td style="text-align:left;">
+Electrophoretic coating characterised by the process
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>C25D15/00</b>
+</td>
+<td style="text-align:left;">
+Electrolytic or electrophoretic production of coatings containing
+embedded materials, e.g. particles, whiskers, wires
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Coatings
+</td>
+<td style="text-align:left;">
+<b>D21H19/00</b>
+</td>
+<td style="text-align:left;">
+Coated paper; Coating material
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>B03B7/00</b>
+</td>
+<td style="text-align:left;">
+Combinations of wet processes or apparatus with other processes or
+apparatus, e.g. for dressing ores or garbage
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>B03B9/00</b>
+</td>
+<td style="text-align:left;">
+General arrangement of separating plant, e.g. flow sheets
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>B09B3/00</b>
+</td>
+<td style="text-align:left;">
+Destroying solid waste or transforming solid waste into something useful
+or harmless
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>B29B17/00</b>
+</td>
+<td style="text-align:left;">
+Recovery of plastics or other constituents of waste material containing
+plastics;
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>C08J11/00</b>
+</td>
+<td style="text-align:left;">
+Recovery or working-up of waste materials
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>C22B1/00</b>
+</td>
+<td style="text-align:left;">
+Preliminary treatment of ores or scrap
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>C22B3/00</b>
+</td>
+<td style="text-align:left;">
+Extraction of metal compounds from ores or concentrates by wet processes
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>C22B7/00</b>
+</td>
+<td style="text-align:left;">
+Working up raw materials other than ores, e.g. scrap, to produce
+non-ferrous metals and compounds thereof; Methods of a general interest
+or applied to the winning of more than two metals
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>C25C1/00</b>
+</td>
+<td style="text-align:left;">
+Electrolytic production, recovery or refining of metals by electrolysis
+of solutions
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>G01N17/00</b>
+</td>
+<td style="text-align:left;">
+Investigating resistance of materials to the weather, to corrosion, or
+to light
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Life cycle
+</td>
+<td style="text-align:left;">
+<b>Y02W30/00</b>
+</td>
+<td style="text-align:left;">
+Technologies for solid waste management
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+AI/ML
+</td>
+<td style="text-align:left;">
+<b>G16C10/00</b>
+</td>
+<td style="text-align:left;">
+Computational theoretical chemistry, i.e. ICT specially adapted for
+theoretical aspects of quantum chemistry, molecular mechanics, molecular
+dynamics or the like
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+AI/ML
+</td>
+<td style="text-align:left;">
+<b>G16C20/00</b>
+</td>
+<td style="text-align:left;">
+Chemoinformatics, i.e. ICT specially adapted for the handling of
+physicochemical or structural data of chemical particles, elements,
+compounds or mixtures
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 2/2/2
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+AI/ML
+</td>
+<td style="text-align:left;">
+<b>G16C60/00</b>
+</td>
+<td style="text-align:left;">
+Computational materials science, i.e. ICT specially adapted for
+investigating the physical or chemical properties of materials or
+phenomena associated with their design, synthesis, processing,
+characterisation or utilisation
+</td>
+<td style="text-align:left;">
+group
+</td>
+<td style="text-align:left;">
+score 3/3/3
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>One row per technology and code; a code shared by two technologies
+repeats (78 different topics, 261 different CPC codes). Basis: <em>whole
+section</em> = taken whole in all three runs; otherwise the scores of
+the three runs.</p>
+<script>
+// Dropdowns: OpenAlex or CPC codes of version 4, one technology or all
+function showV4() {
+  var k = document.getElementById("v4-kind").value, t = document.getElementById("v4-tech").value;
+  document.querySelectorAll(".v4-codes").forEach(function (d) {
+    d.style.display = d.getAttribute("data-k") === k ? "" : "none";
+    d.querySelectorAll("tbody tr").forEach(function (r) {
+      r.hidden = !!t && r.cells[0].textContent.trim() !== t;   // not style.display: the search box uses it
+    });
+  });
+}
+document.getElementById("v4-kind").addEventListener("change", showV4);
+document.getElementById("v4-tech").addEventListener("change", showV4);
+</script>
+</div>
+</div>
 <div id="what-is-the-technology-profile" class="section level2">
 <h2>What is the technology profile</h2>
 <p>What an Engine works on, in two vocabularies: <strong>OpenAlex

@@ -1,0 +1,84 @@
+technology,code,title,level,basis
+Metals,T10188,Advanced machining processes and optimization,topic,score 2/2/2
+Metals,T10204,Microstructure and mechanical properties,topic,whole section
+Metals,T10310,Corrosion Behavior and Inhibition,topic,score 2/2/2
+Metals,T10386,Microstructure and Mechanical Properties of Steels,topic,score 3/3/3
+Metals,T10633,Metallic Glasses and Amorphous Alloys,topic,whole section
+Metals,T10670,Aluminum Alloy Microstructure Properties,topic,whole section
+Metals,T10700,Metal Forming Simulation Techniques,topic,score 2/2/3
+Metals,T10705,Additive Manufacturing Materials and Processes,topic,score 2/2/2
+Metals,T10717,Aluminum Alloys Composites Properties,topic,score 3/3/3
+Metals,T10723,Advanced Welding Techniques Analysis,topic,score 2/2/2
+Metals,T10736,Hydrogen embrittlement and corrosion behaviors in metals,topic,whole section
+Metals,T10834,Welding Techniques and Residual Stresses,topic,score 2/2/2
+Metals,T10840,High Temperature Alloys and Creep,topic,score 3/3/3
+Metals,T10865,Shape Memory Alloy Transformations,topic,score 3/3/3
+Metals,T11073,Metal Extraction and Bioleaching,topic,whole section
+Metals,T11087,Solidification and crystal growth phenomena,topic,score 2/2/2
+Metals,T11091,Extraction and Separation Processes,topic,whole section
+Metals,T11100,Intermetallics and Advanced Alloy Properties,topic,score 3/3/3
+Metals,T11126,Metallurgical Processes and Thermodynamics,topic,whole section
+Metals,T11143,High Entropy Alloys Studies,topic,score 3/3/3
+Metals,T11200,Electrodeposition and Electroless Coatings,topic,score 2/2/2
+Metals,T11201,Metallurgy and Material Forming,topic,score 3/3/3
+Metals,T11442,Titanium Alloys Microstructure and Properties,topic,score 3/3/3
+Metals,T11451,Advanced Machining and Optimization Techniques,topic,score 2/2/2
+Metals,T11837,Iron and Steelmaking Processes,topic,whole section
+Metals,T11947,Molten salt chemistry and electrochemical processes,topic,score 2/2/2
+Metals,T12106,Surface Treatment and Residual Stress,topic,score 2/2/2
+Metals,T12340,Anodic Oxide Films and Nanostructures,topic,score 2/2/2
+Metals,T12427,Metal Alloys Wear and Properties,topic,whole section
+Metals,T12932,Powder Metallurgy Techniques and Materials,topic,score 2/3/3
+Metals,T13440,Electromagnetic Effects on Materials,topic,whole section
+Metals,T13463,Nanoporous metals and alloys,topic,score 2/2/2
+Metals,T13470,Surface Treatment and Coatings,topic,score 2/2/2
+Metals,T13645,Thermodynamic and Structural Properties of Metals and Alloys,topic,whole section
+Metals,T14128,Metallurgical and Alloy Processes,topic,score 3/3/3
+Metals,T14184,Metallurgy and Material Science,topic,whole section
+Polymers,T10343,"Hydrogels: synthesis, properties, applications",topic,score 2/2/2
+Polymers,T10389,Polymer crystallization and properties,topic,whole section
+Polymers,T10405,Advanced Polymer Synthesis and Characterization,topic,score 3/3/3
+Polymers,T10488,Nanocomposite Films for Food Packaging,topic,score 2/2/2
+Polymers,T10501,Polymer Nanocomposites and Properties,topic,whole section
+Polymers,T10513,Natural Fiber Reinforced Composites,topic,whole section
+Polymers,T10610,Advanced Cellulose Research Studies,topic,score 2/2/2
+Polymers,T10660,Conducting polymers and applications,topic,whole section
+Polymers,T10661,biodegradable polymer synthesis and properties,topic,score 3/3/3
+Polymers,T10810,Polymer composites and self-healing,topic,whole section
+Polymers,T10859,Polymer Surface Interaction Studies,topic,score 2/2/2
+Polymers,T11145,Epoxy Resin Curing Processes,topic,whole section
+Polymers,T11360,Flame retardant materials and properties,topic,whole section
+Polymers,T11471,Block Copolymer Self-Assembly,topic,score 3/3/3
+Polymers,T11686,Dendrimers and Hyperbranched Polymers,topic,whole section
+Polymers,T12084,Synthesis and properties of polymers,topic,whole section
+Polymers,T12416,Polymer Nanocomposite Synthesis and Irradiation,topic,whole section
+Polymers,T12420,Silicone and Siloxane Chemistry,topic,score 3/2/2
+Polymers,T12570,Photopolymerization techniques and applications,topic,score 2/2/2
+Polymers,T12628,Polymer Foaming and Composites,topic,whole section
+Polymers,T13171,Polymer Science and PVC,topic,whole section
+Polymers,T14303,Polymer Synthesis and Characterization,topic,whole section
+Polymers,T14318,Polydiacetylene-based materials and applications,topic,score 2/2/2
+Polymers,T14454,Polymer Science and Applications,topic,whole section
+Chemicals,T10353,Zeolite Catalysis and Synthesis,topic,score 2/2/2
+Chemicals,T10495,Catalysts for Methane Reforming,topic,score 3/3/3
+Chemicals,T11593,Carbon dioxide utilization in catalysis,topic,score 2/2/2
+Chemicals,T11825,Catalysis and Oxidation Reactions,topic,score 3/2/3
+Chemicals,T12112,Ammonia Synthesis and Nitrogen Reduction,topic,score 2/2/2
+Chemicals,T12420,Silicone and Siloxane Chemistry,topic,score 2/2/2
+Coatings,T10310,Corrosion Behavior and Inhibition,topic,score 2/2/2
+Coatings,T10313,Surface Modification and Superhydrophobicity,topic,score 2/2/3
+Coatings,T10626,High-Temperature Coating Behaviors,topic,score 3/3/3
+Coatings,T11200,Electrodeposition and Electroless Coatings,topic,score 3/3/3
+Coatings,T11723,Optical Coatings and Gratings,topic,score 3/3/3
+Coatings,T12340,Anodic Oxide Films and Nanostructures,topic,score 2/2/2
+Coatings,T13470,Surface Treatment and Coatings,topic,score 3/3/3
+Coatings,T14382,Electrophoretic Deposition in Materials Science,topic,score 3/3/3
+Life cycle,T10396,Fatigue and fracture mechanics,topic,score 2/2/2
+Life cycle,T10435,Environmental Impact and Sustainability,topic,score 3/3/2
+Life cycle,T12017,Recycling and Waste Management Techniques,topic,score 3/3/3
+Life cycle,T12643,Sustainability and Ecological Systems Analysis,topic,score 2/2/2
+Life cycle,T12746,Sustainable Industrial Ecology,topic,score 2/2/2
+Life cycle,T12774,Bauxite Residue and Utilization,topic,score 2/2/2
+Life cycle,T13790,Waste Management and Environmental Impact,topic,score 2/2/2
+AI/ML,T11948,Machine Learning in Materials Science,topic,score 3/3/3
+AI/ML,T12938,Material Selection and Properties,topic,score 2/2/2

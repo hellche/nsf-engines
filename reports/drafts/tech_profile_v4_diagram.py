@@ -10,8 +10,6 @@ read = lambda f: list(csv.DictReader(open(ROOT / "data" / f, encoding="utf-8")))
 prof, stA, scB = (read(f"processed/{f}") for f in ("tech_profile_v4.csv", "tech_v4_a_consensus.csv", "tech_v4_b_scores.csv"))
 A = Counter((r["status"], r["kind"]) for r in stA)
 kept = sum(r["in_profile"] == "True" for r in scB)
-PRIOR = {"v1 by levels", "v3.1 simple"}
-prior = sum(bool(set(r["via"].split("; ")) & PRIOR) for r in scB)
 TECH = ["Metals", "Polymers", "Chemicals", "Coatings", "Life cycle", "AI/ML"]
 
 E = html.escape
@@ -35,27 +33,20 @@ down(C, 66, 96)
 box("box", X0, 96, FW, 60, "1 NSF award: NEO-SMART", ["title + abstract (NSF website)"])
 down(C, 156, 186)
 
-# technologies: 4 of the common step -> 6
-TY = 186
-rect("box", X0, TY, FW, 212)
-text("bt", X0 + 18, TY + 28, "Technologies of the grant")
+# technologies of the grant
+TY, TH = 186, 104
+rect("box", X0, TY, FW, TH)
+text("bt", X0 + 18, TY + 28, "6 technologies of the grant")
 cw, step = 118, 134
 tx = [X0 + 26 + i*step for i in range(6)]; tc = [x + cw/2 for x in tx]
-y1, y2 = TY + 64, TY + 146
-text("sl", X0 + 26, y1 - 8, "common step of v1 and v3.1")
-old = [("Metals", tx[0], cw), ("Polymers", tx[1], cw), ("Chemicals and coatings", tx[2], cw + step), ("AI/ML", tx[5], cw)]
-for t, x, w in old: mini("q", x, y1, w, 34, t)
-for i in (0, 1, 2, 3, 5): down(tc[i], y1 + 34, y2)
-for i, t in enumerate(TECH): mini("chosen" if i in (2, 3, 4) else "q", tx[i], y2, cw, 40, t)
-text("sm", tc[4], y2 - 10, "new")
-text("sm", (tc[2] + tc[3])/2, y2 - 30, "split")
+for i, t in enumerate(TECH): mini("q", tx[i], TY + 46, cw, 40, t)
 
 # technologies + coarse lists -> stage A
-KY = TY + 212 + 30
+KY = TY + TH + 30
 box("box", C + 60, KY, 250, 76, "Coarse categories", ["652 CPC subclasses", "250 OpenAlex subfields"])
 JY = KY + 76 + 44
 bx = C + 185
-path(f"M{C-185},{TY+212} V{JY-22} H{C}", False); path(f"M{bx},{KY+76} V{JY-22} H{C}", False)
+path(f"M{C-185},{TY+TH} V{JY-22} H{C}", False); path(f"M{bx},{KY+76} V{JY-22} H{C}", False)
 down(C, JY - 22, JY)
 SX, SW = C - 230, 460
 QW, QH, QG = 140, 34, 46
@@ -77,7 +68,7 @@ box("box", bxs[0], BY, bw, 76, "Whole", ["3 of 3 runs", pl("whole")])
 box("chosen", bxs[1], BY, bw, 76, "Part", ["≥ 2 of 3 runs, not all whole", pl("part")])
 box("pr", bxs[2], BY, bw, 76, "No", ["marked by 0 or 1 run", "dropped"])
 
-# candidates of stage B: everything inside "part" + the choices of v1 and v3.1
+# candidates of stage B
 PY = BY + 76 + 30
 down(C, BY + 76, PY)
 FRW = 330
@@ -89,13 +80,6 @@ for r in range(3):
         cx_, cy_ = C - 42 + k*21, PY + 59 + r*20
         o.append(f'<rect class="q" x="{cx_-6}" y="{cy_-6}" width="12" height="12"/>' if k < 2 else f'<circle class="q" cx="{cx_}" cy="{cy_}" r="6"/>')
 text("qss", C - 112, PY + 76, "topics"); text("qss", C + 112, PY + 76, "CPC groups")
-# earlier profiles join from the right
-ex = bxs[2]
-for (t, c), y in zip((("Profile v1", "v1"), ("Profile v3.1", "v3")), (PY + 26, PY + 74)):
-    mini(c, ex + 70, y, bw - 70, 34, t); path(f"M{ex+70},{y+17} H{ex+30}", False)
-path(f"M{ex+30},{PY+43} V{PY+91}", False); path(f"M{ex+30},{PY+67} H{C+FRW/2+1}")
-text("qss", ex + 70 + (bw - 70)/2, PY + 126, f"{prior} of the candidates")
-
 J2 = PY + 132 + 30
 down(C, PY + 132, J2)
 stage(J2, "LLM judge: score the candidates", "Candidate", "Score 0–3")
@@ -110,7 +94,7 @@ RH = 312
 rect("out1", X0, RY, FW, RH)
 core = [r for r in prof if r["tier"] == "core"]
 text("t", C, RY + 28, "Profile v4")
-text("sl", X0 + 26, RY + 58, "items per technology: core = kept by all 3 runs, broad = core + kept by 2 of 3 runs")
+text("sl", X0 + 26, RY + 58, "items per technology: core = kept by all 3 runs, broad = core + kept by 2 of 3 runs + 2 moved by hand")
 ty = RY + 72
 for i, t in enumerate(TECH):
     k = str(i + 1)
@@ -121,7 +105,7 @@ for i, t in enumerate(TECH):
 text("sl", X0 + 26, ty + 138, "reported on separate lines")
 n = lambda line, rows: sum(r["report_line"] == line for r in rows)
 lw = (FW - 52 - 32)/3
-for k, (t, line) in enumerate((("Main", "main"), ("Specialty chemicals", "Specialty chemicals"), ("C10M lubricants", "C10M lubricants"))):
+for k, (t, line) in enumerate((("Main", "main"), ("Chemicals", "Chemicals"), ("C10M lubricants", "C10M lubricants"))):
     x = X0 + 26 + k*(lw + 16)
     rect("unst" if k else "chosen", x, ty + 150, lw, 62)
     text("t", x + lw/2, ty + 174, t); text("s", x + lw/2, ty + 196, f"core {n(line, core)}, broad {n(line, prof)}")
@@ -134,8 +118,6 @@ text { font-family: Helvetica, Arial, "DejaVu Sans", sans-serif; }
 .box { fill: #fff; stroke: #222; stroke-width: 1.5; }
 .v4 { fill: #8fa8e0; stroke: #2f4b8f; stroke-width: 2; }
 .v4t { fill: #8fa8e0; stroke: #2f4b8f; stroke-width: 1.2; }
-.v1 { fill: #f8dfa6; stroke: #c27c00; stroke-width: 1.5; }
-.v3 { fill: #c2e4f7; stroke: #0072b2; stroke-width: 1.5; }
 .pr { fill: #fff; stroke: #999; stroke-width: 1.5; stroke-dasharray: 6 4; }
 .unst { fill: #fff; stroke: #222; stroke-width: 1.5; stroke-dasharray: 6 4; }
 .chosen { fill: #fff; stroke: #111; stroke-width: 3; }
