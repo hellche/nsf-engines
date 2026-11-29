@@ -58,7 +58,7 @@ box("box", X0, JY + 2, AW, 76, "Coarse categories", ["652 CPC subclasses", "250 
 right(X0 + AW, JX, JY + SH/2)
 down(C, AY + AH, JY)
 stage(JX, JW, JY, "LLM prompt: mark coarse categories", "Technology", "Whole / part / no")
-step_label(JX + JW + 14, JY + SH/2 + 5, "Step 2")
+step_label(JX, JY - 9, "Step 2")
 
 # three answers
 BY, BH = JY + SH + 34, 74

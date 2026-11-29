@@ -68,7 +68,7 @@ text { font-family: Helvetica, Arial, "DejaVu Sans", sans-serif; }
 <text class="qs" x="535.0" y="258.0">Whole / part / no</text>
 <path class="ln" d="M432.0,254 H471.0" marker-end="url(#a)"/>
 <text class="tag" x="637.0" y="259">× 3</text>
-<text class="stp" x="659.0" y="247.0">Step 2</text>
+<text class="stp" x="275.0" y="193">Step 2</text>
 <path class="ln" d="M460.0,282 V299"/>
 <path class="ln" d="M165.0,299 H755.0"/>
 <path class="ln" d="M165.0,299 V315" marker-end="url(#a)"/>
