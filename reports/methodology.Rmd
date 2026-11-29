@@ -26,6 +26,54 @@ svg_v23 <- here("reports", "drafts", "tech_profile_diagram.svg")
   .method-svg svg { width: 100%; height: auto; }
 </style>
 
+## Version 4: NEO-SMART {#version-4}
+
+```{r diagram-v4, results = "asis"}
+# As an image (not inline), so that its CSS classes do not mix with those of the other diagram
+svg_v4 <- here("reports", "drafts", "tech_profile_v4_steps.svg")
+cat(sprintf('<img src="data:image/svg+xml;base64,%s" style="width:100%%; height:auto" alt="How profile version 4 of NEO-SMART is built, in four steps, with an example of the CPC and OpenAlex hierarchies">\n',
+            gsub("\n", "", jsonlite::base64_enc(readBin(svg_v4, "raw", file.size(svg_v4))), fixed = TRUE)))
+```
+
+### Codes of the core {#version-4-codes}
+
+```{r codes-v4, results = "asis"}
+codes4 <- list(oa = read_csv(here("data", "processed", "core_base", "codes_openalex.csv"), show_col_types = FALSE),
+               cpc = read_csv(here("data", "processed", "core_base", "codes_cpc.csv"), show_col_types = FALSE))
+cat('<div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:10px">',
+    '<select id="v4-kind" class="form-control" style="width:auto" aria-label="Codes">',
+    sprintf('<option value="oa">OpenAlex topics (%d)</option><option value="cpc">CPC patent codes (%d)</option></select>',
+            nrow(codes4$oa), nrow(codes4$cpc)),
+    '<select id="v4-tech" class="form-control" style="width:auto" aria-label="Technology"><option value="">All technologies</option>',
+    paste0("<option>", esc(unique(codes4$oa$technology)), "</option>", collapse = ""), "</select></div>\n\n")
+for (k in names(codes4)) {
+  d <- codes4[[k]] |> transmute(Technology = esc(technology), Code = paste0("<b>", esc(code), "</b>"), Title = esc(title),
+                                Level = level, Basis = basis)
+  cat(sprintf('<div class="v4-codes" data-k="%s" style="max-height:520px; overflow:auto%s">\n', k, if (k == "cpc") "; display:none" else ""))
+  print(kable(d, format = "html", escape = FALSE, table.attr = 'class="table table-condensed"'))
+  cat("</div>\n\n")
+}
+```
+
+One row per technology and code; a code shared by two technologies repeats
+(`r n_distinct(codes4$oa$code)` different topics, `r n_distinct(codes4$cpc$code)` different CPC codes).
+Basis: *whole section* = taken whole in all three runs; otherwise the scores of the three runs.
+
+<script>
+// Dropdowns: OpenAlex or CPC codes of version 4, one technology or all
+function showV4() {
+  var k = document.getElementById("v4-kind").value, t = document.getElementById("v4-tech").value;
+  document.querySelectorAll(".v4-codes").forEach(function (d) {
+    d.style.display = d.getAttribute("data-k") === k ? "" : "none";
+    d.querySelectorAll("tbody tr").forEach(function (r) {
+      r.hidden = !!t && r.cells[0].textContent.trim() !== t;   // not style.display: the search box uses it
+    });
+  });
+}
+document.getElementById("v4-kind").addEventListener("change", showV4);
+document.getElementById("v4-tech").addEventListener("change", showV4);
+</script>
+
 ## What is the technology profile {#what-is-the-technology-profile}
 
 What an Engine works on, in two vocabularies: **OpenAlex topics** for papers and **CPC groups** for patents.
