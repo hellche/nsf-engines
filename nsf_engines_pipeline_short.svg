@@ -1,62 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1664 650" width="1664" height="650" aria-label="NEO-SMART knowledge base pipeline: from the NSF award and the Engine website to 946 papers and 285 patents">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1664 710" width="1664" height="710" aria-label="NEO-SMART knowledge base pipeline: from the NSF award and the Engine website to 946 papers and 285 patents">
 <defs><marker id="ak" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>
-<rect width="1664" height="650" fill="#fff"/>
-<rect x="30" y="50" width="200" height="150" fill="#fff" stroke="#222" stroke-width="1.5"/>
-<text x="130.0" y="84" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">NSF award</text>
-<text x="130.0" y="111" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle">PI, co-PIs,</text>
-<text x="130.0" y="138" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle">abstract</text>
-<rect x="30" y="300" width="200" height="150" fill="#fff" stroke="#222" stroke-width="1.5"/>
-<text x="130.0" y="334" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Engine website</text>
-<text x="130.0" y="361" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle">team, partners</text>
-<rect x="300" y="50" width="240" height="150" fill="#fff" stroke="#222" stroke-width="1.5"/>
-<text x="420.0" y="84" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">People</text>
-<text x="420.0" y="130" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#111" text-anchor="middle">10</text>
-<text x="420.0" y="182" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle">PI, board, staff</text>
-<rect x="300" y="300" width="240" height="150" fill="#fff" stroke="#222" stroke-width="1.5"/>
-<text x="420.0" y="334" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Partners</text>
-<text x="420.0" y="380" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#111" text-anchor="middle">74</text>
-<text x="420.0" y="432" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle">organizations</text>
-<rect x="610" y="50" width="320" height="150" fill="#f5f6f8" stroke="#c9d0da" stroke-width="1.5"/>
-<text x="770.0" y="84" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#6b7079" text-anchor="middle">People&#x27;s works</text>
-<text x="770.0" y="111" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b7079" text-anchor="middle">no papers or patents in the</text>
-<text x="770.0" y="138" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b7079" text-anchor="middle">Engine&#x27;s technologies since 2021</text>
-<rect x="610" y="300" width="320" height="150" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
-<text x="770.0" y="334" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Partners&#x27; works</text>
-<text x="770.0" y="361" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">papers: 7 research partners,</text>
-<text x="770.0" y="388" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">by OpenAlex ID</text>
-<text x="770.0" y="415" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">patents: all 74, by owner name</text>
-<rect x="1000" y="30" width="280" height="440" fill="none" stroke="#222" stroke-width="1.5"/>
-<text x="1140.0" y="62" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Output filter</text>
-<rect x="1014" y="82" width="252" height="112" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
-<text x="1140.0" y="116" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Time</text>
-<text x="1140.0" y="143" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">2021 to 2025</text>
-<rect x="1014" y="210" width="252" height="112" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
-<text x="1140.0" y="244" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Place</text>
-<text x="1140.0" y="271" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">18 counties</text>
-<rect x="1014" y="338" width="252" height="112" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
-<text x="1140.0" y="372" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Technology</text>
-<text x="1140.0" y="399" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">361 codes</text>
-<rect x="1360" y="110" width="280" height="280" fill="#fff" stroke="#111" stroke-width="4"/>
-<text x="1500.0" y="144" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Knowledge base</text>
-<text x="1500.0" y="206" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#111" text-anchor="middle">946</text>
-<text x="1500.0" y="232" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#111" text-anchor="middle">papers</text>
-<text x="1500.0" y="290" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#111" text-anchor="middle">285</text>
-<text x="1500.0" y="316" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#111" text-anchor="middle">patents</text>
-<text x="1500.0" y="362" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle" font-style="italic">83% and 90% on topic</text>
-<rect x="960" y="515" width="360" height="120" fill="#f8dfa6" stroke="#c27c00" stroke-width="3.5"/>
-<text x="1140.0" y="549" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#6b4100" text-anchor="middle">Technology profile</text>
-<text x="1140.0" y="579" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b4100" text-anchor="middle">6 grant technologies → 361 codes</text>
-<text x="1140.0" y="607" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b4100" text-anchor="middle">OpenAlex topics + CPC patent classes</text>
-<path d="M1140.0,515 V474" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
-<path d="M30,125.0 H12 V575.0 H957" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ak)"/>
-<text x="560" y="565.0" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#555" text-anchor="middle" font-style="italic">grant text</text>
-<path d="M230,125.0 H297" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
-<path d="M230,375.0 H297" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
-<path d="M254,375.0 V180 H297" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ak)"/>
-<path d="M540,125.0 H607" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
-<path d="M930,125.0 H954" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
-<text x="960" y="134.0" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" text-anchor="start">×</text>
-<path d="M540,375.0 H607" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
-<path d="M930,375.0 H997" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
-<path d="M1280,250.0 H1357" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<rect width="1664" height="710" fill="#fff"/>
+<rect x="20" y="20" width="190" height="130" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="115.0" y="54" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">NSF award</text>
+<text x="115.0" y="81" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle">PI, co-PIs,</text>
+<text x="115.0" y="108" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle">abstract</text>
+<rect x="20" y="212" width="190" height="338" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="115.0" y="246" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Engine website</text>
+<text x="115.0" y="273" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle">team, partners</text>
+<rect x="260" y="20" width="210" height="130" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="365.0" y="54" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">People</text>
+<text x="365.0" y="100" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#111" text-anchor="middle">10</text>
+<text x="365.0" y="136" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle">PI, board, staff</text>
+<rect x="260" y="212" width="210" height="338" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="365.0" y="246" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Partners</text>
+<text x="365.0" y="292" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#111" text-anchor="middle">74</text>
+<text x="365.0" y="324" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle">organizations</text>
+<rect x="530" y="20" width="300" height="130" fill="#f5f6f8" stroke="#c9d0da" stroke-width="1.5"/>
+<text x="680.0" y="54" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#6b7079" text-anchor="middle">People&#x27;s works</text>
+<text x="680.0" y="81" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b7079" text-anchor="middle">no papers or patents in the</text>
+<text x="680.0" y="108" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b7079" text-anchor="middle">Engine&#x27;s technologies since 2021</text>
+<rect x="530" y="212" width="300" height="160" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="680.0" y="246" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Partners&#x27; papers</text>
+<text x="680.0" y="273" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">OpenAlex</text>
+<text x="680.0" y="300" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">7 research partners,</text>
+<text x="680.0" y="327" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">by institution ID</text>
+<rect x="530" y="390" width="300" height="160" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="680.0" y="424" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Partners&#x27; patents</text>
+<text x="680.0" y="451" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">PatentsView, USPTO</text>
+<text x="680.0" y="478" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">all 74 partners,</text>
+<text x="680.0" y="505" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">by owner name</text>
+<rect x="880" y="160" width="528" height="412" fill="none" stroke="#222" stroke-width="1.5"/>
+<text x="1144.0" y="194" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Output filter</text>
+<rect x="894" y="220" width="160" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="974.0" y="254" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Years</text>
+<text x="974.0" y="281" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">Aug 2021</text>
+<text x="974.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">to 2025</text>
+<rect x="1064" y="220" width="160" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="1144.0" y="254" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Place</text>
+<text x="1144.0" y="281" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">partner in</text>
+<text x="1144.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">the region</text>
+<rect x="1234" y="220" width="160" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="1314.0" y="254" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Topic</text>
+<text x="1314.0" y="281" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">primary topic</text>
+<text x="1314.0" y="308" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">in the core</text>
+<rect x="894" y="398" width="160" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="974.0" y="432" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Years</text>
+<text x="974.0" y="459" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">2021</text>
+<text x="974.0" y="486" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">to 2025</text>
+<rect x="1064" y="398" width="160" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="1144.0" y="432" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Place</text>
+<text x="1144.0" y="459" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">an inventor in</text>
+<text x="1144.0" y="486" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">the 18 counties</text>
+<rect x="1234" y="398" width="160" height="144" fill="#e3ecf9" stroke="#4a6fa5" stroke-width="2.5"/>
+<text x="1314.0" y="432" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Topic</text>
+<text x="1314.0" y="459" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">first CPC code</text>
+<text x="1314.0" y="486" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#2d3f5c" text-anchor="middle">in the core</text>
+<rect x="1450" y="212" width="190" height="338" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="1545.0" y="246" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111" text-anchor="middle">Knowledge base</text>
+<text x="1545.0" y="300.0" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#111" text-anchor="middle">946</text>
+<text x="1545.0" y="328.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#111" text-anchor="middle">papers</text>
+<text x="1545.0" y="354.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle" font-style="italic">83% on topic</text>
+<text x="1545.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#111" text-anchor="middle">285</text>
+<text x="1545.0" y="506.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#111" text-anchor="middle">patents</text>
+<text x="1545.0" y="532.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#333" text-anchor="middle" font-style="italic">90% on topic</text>
+<rect x="880" y="600" width="528" height="100" fill="#f8dfa6" stroke="#c27c00" stroke-width="3.5"/>
+<text x="1144.0" y="632" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#6b4100" text-anchor="middle">Technology profile</text>
+<text x="1144.0" y="662" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b4100" text-anchor="middle">6 grant technologies → 361 codes</text>
+<text x="1144.0" y="688" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b4100" text-anchor="middle">OpenAlex topics for papers, CPC classes for patents</text>
+<path d="M1314.0,600 V576" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<path d="M20,85.0 H8 V650.0 H877" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<text x="520" y="640.0" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#555" text-anchor="middle" font-style="italic">grant text</text>
+<path d="M210,85.0 H257" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<path d="M210,381.0 H257" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<path d="M234,381.0 V130 H257" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<path d="M470,85.0 H527" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<path d="M830,85.0 H854" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="860" y="94.0" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" text-anchor="start">×</text>
+<path d="M470,292.0 H527" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<path d="M830,292.0 H891" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<path d="M1408,292.0 H1447" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<path d="M470,470.0 H527" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<path d="M830,470.0 H891" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
+<path d="M1408,470.0 H1447" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
 </svg>

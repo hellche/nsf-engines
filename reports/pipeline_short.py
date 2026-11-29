@@ -12,7 +12,7 @@ from html import escape as E
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-W, H = 1664, 650
+W, H = 1664, 710
 FONT = "Helvetica, Arial, sans-serif"
 ORANGE, BLUE = "#FF6007", "#1E88E5"
 o = []
@@ -54,59 +54,70 @@ defs = (f'<defs>'
         f'<marker id="ak" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>'
         f'</defs>')
 
-# columns (x, width) and lanes (top: Engine people, bottom: partners)
-C1, C2, C3 = (30, 200), (300, 240), (610, 320)
-FX, FW = 1000, 280
-C6 = (1360, 280)
-TOP, BOT, BH = 50, 300, 150
+# columns (x, width) and lanes: top = Engine people, middle = partners' papers, bottom = partners' patents.
+# Papers and patents pass different filters (the selection rule, supplementary slide): years, place and topic differ.
+C1, C2, C3 = (20, 190), (260, 210), (530, 300)
+FX, FW = 880, 528
+C6 = (1450, 190)
+TOP, TH = 20, 130                   # people lane
+PAP, PAT, LH = 212, 390, 160        # papers lane, patents lane, lane height
 
 # 1. sources
-cell(C1[0], TOP, C1[1], BH, "NSF award", ["PI, co-PIs,", "abstract"])
-cell(C1[0], BOT, C1[1], BH, "Engine website", ["team, partners"])
+cell(C1[0], TOP, C1[1], TH, "NSF award", ["PI, co-PIs,", "abstract"])
+cell(C1[0], PAP, C1[1], PAT + LH - PAP, "Engine website", ["team, partners"])
 # 2. registries
-cell(C2[0], TOP, C2[1], BH, "People", [], num="10")
-text(C2[0] + C2[1] / 2, TOP + BH - 18, "PI, board, staff", 20, 400, "#333")
-cell(C2[0], BOT, C2[1], BH, "Partners", [], num="74")
-text(C2[0] + C2[1] / 2, BOT + BH - 18, "organizations", 20, 400, "#333")
+cell(C2[0], TOP, C2[1], TH, "People", [], num="10")
+text(C2[0] + C2[1] / 2, TOP + TH - 14, "PI, board, staff", 20, 400, "#333")
+cell(C2[0], PAP, C2[1], PAT + LH - PAP, "Partners", [], num="74")
+text(C2[0] + C2[1] / 2, PAP + 112, "organizations", 20, 400, "#333")
 # 3. works and patents
-cell(C3[0], TOP, C3[1], BH, "People's works", ["no papers or patents in the", "Engine's technologies since 2021"], kind="off")
-cell(C3[0], BOT, C3[1], BH, "Partners' works", ["papers: 7 research partners,", "by OpenAlex ID", "patents: all 74, by owner name"], kind="on")
-# 4. output filter: a frame with three cells
-FY, FH = 30, 440
-rect(FX, FY, FW, FH, "none", "#222", 1.5)
-text(FX + FW / 2, FY + 32, "Output filter", 22, 700)
-for i, (t, l) in enumerate((("Time", "2021 to 2025"), ("Place", "18 counties"), ("Technology", "361 codes"))):
-    cy = FY + 52 + i * 128
-    cell(FX + 14, cy, FW - 28, 112, t, [l], kind="on")
+cell(C3[0], TOP, C3[1], TH, "People's works", ["no papers or patents in the", "Engine's technologies since 2021"], kind="off")
+cell(C3[0], PAP, C3[1], LH, "Partners' papers", ["OpenAlex", "7 research partners,", "by institution ID"], kind="on")
+cell(C3[0], PAT, C3[1], LH, "Partners' patents", ["PatentsView, USPTO", "all 74 partners,", "by owner name"], kind="on")
+# 4. output filter: a frame with one row of three cells for papers and one for patents
+FY, FB = 160, 572
+rect(FX, FY, FW, FB - FY, "none", "#222", 1.5)
+text(FX + FW / 2, FY + 34, "Output filter", 22, 700)
+CW, CG = 160, 10
+rows = ((PAP + 8, (("Years", ["Aug 2021", "to 2025"]), ("Place", ["partner in", "the region"]),
+                   ("Topic", ["primary topic", "in the core"]))),
+        (PAT + 8, (("Years", ["2021", "to 2025"]), ("Place", ["an inventor in", "the 18 counties"]),
+                   ("Topic", ["first CPC code", "in the core"]))))
+for ry, cells in rows:
+    for i, (t, l) in enumerate(cells):
+        cell(FX + 14 + i * (CW + CG), ry, CW, LH - 16, t, l, kind="on")
 # 5. knowledge base
-KY, KH = 110, 280
-cell(C6[0], KY, C6[1], KH, "Knowledge base", [], kind="kb")
-text(C6[0] + C6[1] / 2, KY + 96, "946", 40, 700)
-text(C6[0] + C6[1] / 2, KY + 122, "papers", 20, 400)
-text(C6[0] + C6[1] / 2, KY + 180, "285", 40, 700)
-text(C6[0] + C6[1] / 2, KY + 206, "patents", 20, 400)
-text(C6[0] + C6[1] / 2, KY + 252, "83% and 90% on topic", 20, 400, "#333", italic=True)
-# technology profile (v1 orange key cell) under the filter, fed by the grant text
-PX, PY, PW, PH = FX - 40, 515, FW + 80, 120
+KX, KW = C6
+cell(KX, PAP, KW, PAT + LH - PAP, "Knowledge base", [], kind="kb")
+text(KX + KW / 2, PAP + LH / 2 + 8, "946", 40, 700)
+text(KX + KW / 2, PAP + LH / 2 + 36, "papers", 20, 400)
+text(KX + KW / 2, PAP + LH / 2 + 62, "83% on topic", 20, 400, "#333", italic=True)
+text(KX + KW / 2, PAT + LH / 2 + 8, "285", 40, 700)
+text(KX + KW / 2, PAT + LH / 2 + 36, "patents", 20, 400)
+text(KX + KW / 2, PAT + LH / 2 + 62, "90% on topic", 20, 400, "#333", italic=True)
+# technology profile (v1 orange key cell) under the filter, fed by the grant text; it feeds both Topic cells
+PX, PY, PW, PH = FX, 600, FW, 100
 rect(PX, PY, PW, PH, "#f8dfa6", "#c27c00", 3.5)
-text(PX + PW / 2, PY + 34, "Technology profile", 22, 700, "#6b4100")
-text(PX + PW / 2, PY + 64, "6 grant technologies → 361 codes", 20, 400, "#6b4100")
-text(PX + PW / 2, PY + 92, "OpenAlex topics + CPC patent classes", 20, 400, "#6b4100")
-line(f"M{FX + FW / 2},{PY} V{FY + FH + 4}", "#222", 2.5, "ak")
-line(f"M{C1[0]},{TOP + BH / 2} H12 V{PY + PH / 2} H{PX - 3}", "#222", 1.5, "ak")
-text(560, PY + PH / 2 - 10, "grant text", 19, 400, "#555", italic=True)
+text(PX + PW / 2, PY + 32, "Technology profile", 22, 700, "#6b4100")
+text(PX + PW / 2, PY + 62, "6 grant technologies → 361 codes", 20, 400, "#6b4100")
+text(PX + PW / 2, PY + 88, "OpenAlex topics for papers, CPC classes for patents", 20, 400, "#6b4100")
+TX = FX + 14 + 2 * (CW + CG) + CW / 2                 # under the Topic column
+line(f"M{TX},{PY} V{FB + 4}", "#222", 2.5, "ak")
+line(f"M{C1[0]},{TOP + TH / 2} H8 V{PY + PH / 2} H{PX - 3}", "#222", 1.5, "ak")
+text(520, PY + PH / 2 - 10, "grant text", 19, 400, "#555", italic=True)
 
 # flows: all arrows black
-mid_t, mid_b = TOP + BH / 2, BOT + BH / 2
-line(f"M{C1[0] + C1[1]},{mid_t} H{C2[0] - 3}", "#222", 2.5, "ak")
-line(f"M{C1[0] + C1[1]},{mid_b} H{C2[0] - 3}", "#222", 2.5, "ak")
-line(f"M{C1[0] + C1[1] + 24},{mid_b} V{TOP + BH - 20} H{C2[0] - 3}", "#222", 1.5, "ak")   # website team -> people
-line(f"M{C2[0] + C2[1]},{mid_t} H{C3[0] - 3}", "#222", 2.5, "ak")
-line(f"M{C3[0] + C3[1]},{mid_t} H{C3[0] + C3[1] + 24}", "#222", 2.5)                     # stops: nothing to pass on
-text(C3[0] + C3[1] + 30, mid_t + 9, "×", 28, 700, "#222", anchor="start")
-line(f"M{C2[0] + C2[1]},{mid_b} H{C3[0] - 3}", "#222", 2.5, "ak")
-line(f"M{C3[0] + C3[1]},{mid_b} H{FX - 3}", "#222", 2.5, "ak")
-line(f"M{FX + FW},{KY + KH / 2} H{C6[0] - 3}", "#222", 2.5, "ak")
+mt, mp, mq = TOP + TH / 2, PAP + LH / 2, PAT + LH / 2
+line(f"M{C1[0] + C1[1]},{mt} H{C2[0] - 3}", "#222", 2.5, "ak")
+line(f"M{C1[0] + C1[1]},{(mp + mq) / 2} H{C2[0] - 3}", "#222", 2.5, "ak")
+line(f"M{C1[0] + C1[1] + 24},{(mp + mq) / 2} V{TOP + TH - 20} H{C2[0] - 3}", "#222", 1.5, "ak")   # website team -> people
+line(f"M{C2[0] + C2[1]},{mt} H{C3[0] - 3}", "#222", 2.5, "ak")
+line(f"M{C3[0] + C3[1]},{mt} H{C3[0] + C3[1] + 24}", "#222", 2.5)                               # stops: nothing to pass on
+text(C3[0] + C3[1] + 30, mt + 9, "×", 28, 700, "#222", anchor="start")
+for m in (mp, mq):
+    line(f"M{C2[0] + C2[1]},{m} H{C3[0] - 3}", "#222", 2.5, "ak")
+    line(f"M{C3[0] + C3[1]},{m} H{FX + 11}", "#222", 2.5, "ak")
+    line(f"M{FX + FW},{m} H{KX - 3}", "#222", 2.5, "ak")
 
 svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
        f'aria-label="NEO-SMART knowledge base pipeline: from the NSF award and the Engine website to 946 papers and 285 patents">',
