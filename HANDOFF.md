@@ -965,3 +965,36 @@ Fig 7) и одна фраза про 1,522 статьи региона. Данн
    81 разной темы (и «361 codes»); смешение окон Aug 2021 и Jan 2021 в «946 of 1,522»; «Only two partners are investors» не подтверждается Table 5;
    co-PI Tkachyk в Table 6; слить ветку в `main`; проверить доступ к Claude Docs по ссылке.
 3. Презентация (артефакт En2n…) не обновлялась: старый тезис о целях, пустой слайд Competition, старые номера рисунков и таблиц.
+
+## 16. Рисунки: единая тема, склейки A/B, цвет США (2026-11-30, облако) — продолжение раздела 15
+
+### Что изменено в коде
+- **Раздел 2** (`reports/drafts/neo_smart_top_partners.Rmd`, коммит 205cc23): та же тема, что в Competition, — `theme_minimal(base_size = 11)`,
+  жирный заголовок, серая подпись снизу слева, обычная сетка и ось X. Пояснения из-под рисунков перенесены в caption. Столбцы без технологий
+  серые (grey20, «Other» grey75), компании — black / grey55 / grey85. PNG 200 dpi, ширина 7 дюймов (9 у рисунков с технологиями).
+  Палитра технологий IBM (colour blind) не менялась.
+- **Шрифт задан явно в обоих Rmd:** `font <- "Helvetica"`, `base_family = font` в теме, `update_geom_defaults` для `geom_text`/`annotate`
+  и для `ggrepel::GeomTextRepel` (Competition). В облаке Helvetica нет, подставляется Liberation Sans (та же ширина букв); на Маке — настоящая.
+- **Склейки (Competition, patchwork, новые чанки `fig8ab`, `fig9ab`; отдельные рисунки не тронуты):**
+  - `neo_smart_competition_fig8ab.png` (9 × 4.4): рис. 8 (A, патенты) и 8B (B, статьи) в одну строку. Подписано меньше штатов (WV, DE, SC, TN,
+    OH, PA, TX, CA и регион), подписи с линиями-выносками; уровень США (A 3.0%, B 3.9%) — в общей подписи, а не в панелях (налезал на точки).
+  - `neo_smart_competition_fig9ab.png` (9 × 8): рис. 9 (бывший 9B, конкуренты; A, патенты, порог 20) над S4 (бывший S6/fig9bp; B, статьи, порог 50),
+    одинаковый порядок технологий, одна легенда.
+  - Решение, ставить ли склейки в отчёт вместо отдельных рисунков, за пользователем.
+- **Цвет США:** `us_col <- "#648fff"` (синий IBM, решение пользователя) в начале `neo_smart_competition.Rmd` — столбцы США (рис. 9, S4, S5,
+  склейки), пунктир уровня США (8, 8B, 8AB), линии «U.S. = 1» (S5v2, 8v2, Figure 10). Оговорка: в разделе 2 этот же синий — Coatings.
+
+### Состояние PNG
+- Коммит f93df51 положен поверх 5233d6b (Helvetica с Мака). Competition PNG в ветке теперь **облачные**: синие США, но Liberation Sans.
+  Раздел 2 — версии с Мака (5233d6b).
+- Картинки в Google Doc ссылаются на 5233d6b и не изменились (серые США). Чтобы в доке были синие США в Helvetica: на Маке `git pull`,
+  `LANG=C.UTF-8 Rscript -e 'rmarkdown::render("reports/drafts/neo_smart_competition.Rmd")'`, запушить PNG, заменить ссылки на новый коммит.
+
+### Проверено по данным (пункты раздела 15, «Осталось» 2)
+- **«86 OpenAlex topics» / «361 codes»:** 361 — это пары «код + технология» (86 тем + 275 CPC). Разных кодов **342**: 81 тема OpenAlex
+  и 261 код CPC (`core_base/codes_openalex.csv`, `codes_cpc.csv`). Писать «342 codes (361 code–technology pairs)» или называть 361 парами.
+- **Окна:** статьи базы с **2021-08-01** (`engines.csv`, `window_from` = старт гранта − 5 лет; в 2021 году 85 статей против 200–250 в другие
+  годы), статьи Competition — с января 2021. «946 of 1,522 (62%)» смешивает окна: пересчитать 1,522 с августа 2021 или оговорить.
+- **«Only two partners are investors»:** на сайте у NEO-SMART категории Investor нет вовсе (Industry 27, Economic Development 15,
+  Higher Education 14, Government 8, Non-Profit 7, Philanthropy 3). JumpStart и Site Readiness Fund — Economic Development,
+  Fund for Our Economic Future — Non-Profit. Фразу переписать или убрать.
