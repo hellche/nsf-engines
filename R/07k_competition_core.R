@@ -71,6 +71,17 @@ by_tech <- tech_rows |> group_by(technology) |> group_modify(\(d, k) {
 }) |> ungroup()
 write_csv(by_tech, file.path(out, "pat_by_technology.csv"))
 
+# every state and the region by technology: patents in the technology and their share of all the place's patents
+us_st <- us |> distinct(patent_id, state)
+st_tech <- bind_rows(
+  tech_rows |> inner_join(us_st, by = "patent_id", relationship = "many-to-many") |> count(technology, state, name = "patents") |>
+    left_join(st_all, by = "state"),
+  tech_rows |> filter(patent_id %in% reg_ids) |> count(technology, name = "patents") |>
+    mutate(state = "NE OHIO (18 counties)", all = length(reg_ids)),
+  tech_rows |> filter(patent_id %in% us$patent_id) |> count(technology, name = "patents") |> mutate(state = "US", all = n_us)) |>
+  mutate(share = patents / all) |> arrange(technology, desc(share))
+write_csv(st_tech, file.path(out, "pat_states_by_technology.csv"))
+
 # tyres in the region, and yearly trend region vs US
 reg_core <- intersect(core_ids, reg_ids)
 yr <- geo |> distinct(patent_id, grant_year)

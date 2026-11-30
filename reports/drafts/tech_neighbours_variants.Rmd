@@ -1,0 +1,127 @@
+---
+title: "Nearest topics and CPC groups of one technology: layout variants (draft)"
+output:
+  html_document:
+    theme: flatly
+    self_contained: true
+params:
+  engine: "RETI"
+  tech_id: 3
+---
+
+```{r setup, include=FALSE}
+# Draft, not on the site. Three layouts of the 100 nearest OpenAlex topics and CPC main groups of one technology
+# (py/05v3_1s_simple.py, data/processed/tech_v3_1s_rank_{oa,cpc}.csv.gz). Ranks 1-50 are the judge's candidates;
+# the judge's verdicts are not in yet, so colour = candidate / not a candidate. Ring: also chosen by v1 (reference
+# only, v1 is not a benchmark).
+# Render: Rscript -e 'rmarkdown::render("reports/drafts/tech_neighbours_variants.Rmd")'
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+invisible(Sys.setlocale("LC_CTYPE", "en_US.UTF-8"))
+library(dplyr); library(readr); library(stringr); library(plotly); library(here)
+E <- params$engine; TID <- params$tech_id
+CUT <- 50
+BLUE <- "#0072b2"; GREY <- "#9a9a9a"; ORANGE <- "#c27c00"
+
+v1 <- read_csv(here("data", "processed", "tech_profile_v1_levels.csv"), show_col_types = FALSE) |>
+  filter(engine_name == E, tech_id == TID)
+load_kind <- function(kind) {
+  f <- here("data", "processed", sprintf("tech_v3_1s_rank_%s.csv.gz", kind))
+  d <- read_csv(f, show_col_types = FALSE) |> filter(engine_name == E, tech_id == TID, rank <= 100)
+  if (kind == "oa") d <- d |> transmute(tech_label, id = topic_id, title = topic, cat = subfield, score, rank)
+  else d <- d |> transmute(tech_label, id = cpc, title = group_title, cat = subclass, score, rank)
+  d |> mutate(candidate = rank <= CUT, in_v1 = id %in% v1$item_id,
+              dist = max(score) - score,                      # distance from the closest item (0 = the closest)
+              hover = sprintf("<b>%s</b> %s<br>%s<br>rank %d, cosine %.3f%s", id, title, cat, rank, score,
+                              if_else(in_v1, "<br><i>also chosen by v1</i>", "")))
+}
+oa <- load_kind("oa"); cpc <- load_kind("cpc")
+label <- oa$tech_label[1]
+cut_dist <- \(d) d$dist[d$rank == CUT]
+short <- \(x, n = 28) if_else(nchar(x) > n, paste0(substr(x, 1, n - 3), "..."), x)
+
+# rays from the centre: one trace with gaps
+rays <- function(r, theta) list(r = as.vector(rbind(0, r, NA)), theta = as.vector(rbind(theta, theta, NA)))
+mk <- function(d) list(color = if_else(d$candidate, BLUE, GREY), opacity = if_else(d$candidate, 1, 0.35),
+                       size = if_else(d$candidate, 9, 7),
+                       line = list(color = if_else(d$in_v1, ORANGE, "white"), width = if_else(d$in_v1, 3, 1)))
+polar <- function(d, theta, ticks = NULL, title) {
+  r <- d$dist + 0.02 * max(d$dist)                          # small offset so the closest item is not on the centre
+  cr <- cut_dist(d) + 0.02 * max(d$dist)
+  p <- plot_ly(width = 520, height = 500)
+  for (i in which(d$candidate))
+    p <- p |> add_trace(type = "scatterpolar", mode = "lines", r = c(0, r[i]), theta = c(theta[i], theta[i]),
+                        hoverinfo = "skip", line = list(color = "rgba(0,0,0,0.15)", width = 1), showlegend = FALSE)
+  p <- p |>
+    add_trace(type = "scatterpolar", mode = "lines", r = rep(cr, 361), theta = 0:360, hoverinfo = "skip",
+              line = list(color = BLUE, dash = "dash", width = 1.5), showlegend = FALSE) |>
+    add_trace(type = "scatterpolar", mode = "markers", r = r, theta = theta, text = d$hover, hoverinfo = "text",
+              marker = mk(d), showlegend = FALSE)
+  ax <- list(showticklabels = FALSE, showgrid = FALSE, ticks = "", showline = FALSE)
+  ang <- if (is.null(ticks)) list(showticklabels = FALSE, showgrid = FALSE, ticks = "") else
+    list(tickvals = ticks$theta, ticktext = ticks$label, tickfont = list(size = 10), showgrid = FALSE)
+  p |> layout(title = list(text = title, font = list(size = 14)), polar = list(radialaxis = ax, angularaxis = ang),
+              margin = list(t = 60, l = 110, r = 110, b = 40))
+}
+# A: angle = category; categories ordered by their best rank, sector width by number of items
+sector_theta <- function(d) {
+  ord <- d |> group_by(cat) |> summarise(best = min(rank), n = n(), .groups = "drop") |> arrange(best) |>
+    mutate(start = 360 * (cumsum(n) - n) / sum(n), width = 360 * n / sum(n))
+  d <- d |> left_join(ord, by = "cat") |> group_by(cat) |>
+    mutate(theta = start + width * (rank(rank) - 0.5) / n()) |> ungroup()
+  ticks <- ord |> filter(n >= 3) |> transmute(theta = start + width / 2, label = short(cat, 22))
+  list(theta = d$theta[order(d$rank)], ticks = ticks)
+}
+# B: angle carries no meaning; golden-angle spread so points do not overlap
+golden <- \(d) (seq_len(nrow(d)) * 137.508) %% 360
+# C: strip, x = cosine, one row per category (categories with one item grouped as "other")
+strip <- function(d, title) {
+  d <- d |> add_count(cat) |> mutate(row = if_else(n >= 2, short(cat, 40), "(other, 1 item each)"))
+  lv <- d |> group_by(row) |> summarise(b = min(rank)) |> arrange(desc(b)) |> pull(row)
+  d <- d |> mutate(row = factor(row, levels = lv))
+  plot_ly(d, width = 1150, height = 520, x = ~score, y = ~row, type = "scatter", mode = "markers", text = ~hover, hoverinfo = "text",
+          marker = mk(d)) |>
+    layout(title = list(text = title, font = list(size = 14)),
+           xaxis = list(title = "cosine (further right = closer)", zeroline = FALSE),
+           yaxis = list(title = "", tickfont = list(size = 10)),
+           shapes = list(list(type = "line", x0 = d$score[d$rank == CUT], x1 = d$score[d$rank == CUT],
+                              y0 = 0, y1 = 1, yref = "paper", line = list(color = BLUE, dash = "dash"))),
+           margin = list(l = 260, t = 60))
+}
+```
+
+**Technology:** `r E` · `r TID` · *`r label`*. The 100 nearest OpenAlex topics (left) and CPC main groups (right).
+Blue: ranks 1-`r CUT`, the judge's candidates; grey and faded: ranks `r CUT + 1`-100. Dashed: the cut at rank
+`r CUT`. Orange ring: also chosen by v1 (reference only). Hover a point for its title, rank and cosine.
+v1 items outside the 100 nearest: topics `r sum(!v1$item_id[v1$kind == "oa"] %in% oa$id)`,
+CPC `r sum(!v1$item_id[v1$kind == "cpc"] %in% cpc$id)`.
+Distance from the centre = how much less similar than the closest item (cosine of the closest minus the item's cosine).
+
+## A. Radial, angle = subfield / CPC subclass
+
+Related items share a sector, so it shows which fields the model pulled in.
+
+```{r a}
+row <- \(...) htmltools::div(style = "display:flex; gap:10px; flex-wrap:wrap", ...)
+sa <- sector_theta(oa |> arrange(rank)); sc <- sector_theta(cpc |> arrange(rank))
+row(polar(oa |> arrange(rank), sa$theta, sa$ticks, "Topics"), polar(cpc |> arrange(rank), sc$theta, sc$ticks, "CPC groups"))
+```
+
+## B. Radial, distance only
+
+As on the diagram: only the distance matters, the angle just spreads the points.
+
+```{r b}
+row(polar(oa, golden(oa), NULL, "Topics"), polar(cpc, golden(cpc), NULL, "CPC groups"))
+```
+
+## C. Strip: cosine on the x axis, one row per field
+
+Not a network, but the easiest to read exactly: how far each item is and where the cut falls.
+
+```{r c1}
+strip(oa, "Topics")
+```
+
+```{r c2}
+strip(cpc, "CPC groups")
+```

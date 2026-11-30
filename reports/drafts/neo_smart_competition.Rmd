@@ -1,0 +1,229 @@
+---
+title: "NEO-SMART: competitive environment"
+output:
+  html_document:
+    self_contained: true
+---
+
+```{r setup, include=FALSE}
+# Tables and figures for section 4 (Competition) of the final report.
+# Data: data/processed/core_base/competition/ (R/07k_competition_core.R, py/07l_competition_papers.py).
+# Rule: patent = first CPC code in the v4 core, paper = primary OpenAlex topic in the core; 2021-2025; welding excluded.
+# Relative share = (place's share of U.S. patents in the Engine's technologies) / (its share of all U.S. patents).
+# PNGs are written next to this file: neo_smart_competition_fig{7,8,9}.png
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.width = 7, fig.height = 4.5, dpi = 200)
+library(dplyr); library(readr); library(tidyr); library(ggplot2); library(knitr); library(here)
+d <- here("data", "processed", "core_base", "competition")
+out <- here("reports", "drafts")
+th <- theme_minimal(base_size = 11) +
+  theme(panel.grid.minor = element_blank(), plot.title = element_text(face = "bold"),
+        plot.title.position = "plot", plot.caption = element_text(colour = "grey40", hjust = 0))
+pct <- function(x, d = 1) paste0(formatC(100 * x, format = "f", digits = d), "%")
+states_ok <- c(state.abb, "DC")
+```
+
+## Countries
+
+```{r countries}
+keep <- c(CN = "China", IN = "India", US = "United States", JP = "Japan", DE = "Germany", KR = "South Korea")
+pap <- read_csv(file.path(d, "pap_countries.csv"), show_col_types = FALSE) |> filter(country %in% names(keep))
+pat <- read_csv(file.path(d, "pat_countries.csv"), show_col_types = FALSE) |> filter(country %in% names(keep))
+ctry <- tibble(country = names(keep), name = unname(keep)) |>
+  left_join(pap |> select(country, papers_share = share), by = "country") |>
+  left_join(pat |> select(country, patents_share = share), by = "country")
+
+kable(ctry |> transmute(Country = name, `Share of world papers` = pct(papers_share), `Share of U.S. patents` = pct(patents_share)),
+      caption = "Table 8. Countries: papers and U.S. patents in the Engine's technologies, 2021-2025 (a document counts for every country of its authors or inventors).")
+```
+
+```{r fig7, fig.height = 4.8}
+# labels: keep at least `gap` apart on each axis, so close values do not overlap
+dodge <- function(y, gap = 0.016) { o <- order(y, decreasing = TRUE); yy <- y[o]
+  for (i in seq_along(yy)[-1]) yy[i] <- min(yy[i], yy[i - 1] - gap); y[o] <- yy; y }
+long <- ctry |> pivot_longer(c(papers_share, patents_share), names_to = "measure", values_to = "share") |>
+  mutate(measure = factor(measure, c("papers_share", "patents_share"), c("World papers", "U.S. patents")),
+         hl = name %in% c("China", "United States")) |>
+  group_by(measure) |> mutate(label_y = dodge(share)) |> ungroup()
+p7 <- ggplot(long, aes(measure, share, group = name)) +
+  geom_line(aes(colour = hl, linewidth = hl)) +
+  geom_point(aes(colour = hl), size = 2) +
+  geom_text(data = filter(long, measure == "World papers"), aes(y = label_y, label = paste(name, pct(share))),
+            hjust = 1, nudge_x = -0.05, size = 3.2) +
+  geom_text(data = filter(long, measure == "U.S. patents"), aes(y = label_y, label = paste(pct(share), name)),
+            hjust = 0, nudge_x = 0.05, size = 3.2) +
+  scale_colour_manual(values = c(`TRUE` = "black", `FALSE` = "grey65"), guide = "none") +
+  scale_linewidth_manual(values = c(`TRUE` = 1, `FALSE` = 0.5), guide = "none") +
+  scale_y_continuous(labels = function(x) pct(x, 0), limits = c(0, 0.4)) +
+  scale_x_discrete(expand = expansion(add = 0.9)) +
+  labs(title = "China leads the science; the U.S. and Japan lead U.S. patents",
+       x = NULL, y = NULL,
+       caption = "Share of documents with an author or inventor in the country, 2021-2025. U.S. patents only.") + th
+p7
+ggsave(file.path(out, "neo_smart_competition_fig7.png"), p7, width = 7, height = 4.8, dpi = 200, bg = "white")
+```
+
+## U.S. states and the region
+
+```{r states}
+pst <- read_csv(file.path(d, "pat_states.csv"), show_col_types = FALSE)
+pps <- read_csv(file.path(d, "pap_states.csv"), show_col_types = FALSE)
+reg <- "NE OHIO (18 counties)"
+st <- pst |> filter(state %in% c(states_ok, reg)) |> left_join(pps |> select(state, papers_share = share_us), by = "state") |>
+  mutate(place = if_else(state == reg, "Northeast Ohio (18 counties)", state))
+tab_states <- c(reg, "OH", "PA", "MI", "IN", "SC", "DE", "WV", "TX", "CA")
+kable(st |> filter(state %in% tab_states) |> arrange(match(state, tab_states)) |>
+        transmute(Place = place, `U.S. patents` = format(patents, big.mark = ","),
+                  `Relative share of patents (U.S. = 1)` = round(rel_share, 1), `Share of U.S. papers` = pct(papers_share)),
+      caption = "Table 9. Northeast Ohio and selected states: patents and papers in the Engine's technologies, 2021-2025.")
+```
+
+```{r fig8, fig.height = 4.8}
+# all states (and DC) with at least 20 such patents; only some are labelled
+lab_states <- c("WV", "DE", "SC", "OH", "PA", "MI", "TX", "CA", "MA", "WA", "VT", "NY")
+pts <- st |> filter(patents >= 20) |>
+  mutate(region = state == reg, lab = case_when(region ~ "Northeast Ohio", state %in% lab_states ~ state, TRUE ~ ""))
+# share of the place's own patents that are in the Engine's technologies; U.S. level from any row: share / rel_share
+us_lvl <- with(filter(st, state == reg), patents / all / rel_share)
+pts <- pts |> mutate(own_share = patents / all)
+p8 <- ggplot(pts, aes(patents, own_share)) +
+  geom_hline(yintercept = us_lvl, linetype = "dashed", colour = "grey50") +
+  annotate("text", x = 5000, y = us_lvl, label = paste0("U.S. ", pct(us_lvl)), hjust = 1, vjust = -0.5, size = 3, colour = "grey30") +
+  geom_point(aes(colour = region, size = region)) +
+  ggrepel::geom_text_repel(aes(label = lab, fontface = if_else(region, "bold", "plain")), size = 3.1,
+                           min.segment.length = Inf, box.padding = 0.35, max.overlaps = Inf, seed = 1) +
+  scale_colour_manual(values = c(`TRUE` = "black", `FALSE` = "grey65"), guide = "none") +
+  scale_size_manual(values = c(`TRUE` = 3.2, `FALSE` = 2), guide = "none") +
+  scale_x_log10(labels = scales::comma, breaks = c(50, 100, 200, 500, 1000, 2000, 5000)) +
+  scale_y_continuous(labels = function(x) pct(x, 0), limits = c(0, NA), breaks = seq(0, 0.2, 0.02)) +
+  labs(title = "Northeast Ohio: few patents, high specialization",
+       x = "Number of U.S. patents in the Engine's technologies, 2021-2025 (log scale)",
+       y = "Share of the place's patents\nin the Engine's technologies",
+       caption = "Each dot is a state (50 states and DC; one with fewer than 20 such patents is left out). Dashed line: U.S. level.") + th +
+  theme(plot.margin = margin(5.5, 18, 5.5, 5.5))
+p8
+ggsave(file.path(out, "neo_smart_competition_fig8.png"), p8, width = 7, height = 4.8, dpi = 200, bg = "white")
+```
+
+## By technology
+
+```{r fig9, fig.height = 3.8}
+reg_all <- st$all[st$state == reg]
+pct2 <- function(x) if_else(x < 0.01, pct(x, 2), pct(x, 1))
+us_t <- read_csv(file.path(d, "pat_states_by_technology.csv"), show_col_types = FALSE) |> filter(state == "US") |>
+  transmute(technology, us_share = share)
+bt <- read_csv(file.path(d, "pat_by_technology.csv"), show_col_types = FALSE) |>
+  left_join(us_t, by = "technology") |>
+  mutate(technology = recode(technology, `Life cycle` = "Materials life cycle"),
+         `Northeast Ohio` = region_patents / reg_all, `United States` = us_share,
+         technology = reorder(technology, `Northeast Ohio`)) |>
+  pivot_longer(c(`Northeast Ohio`, `United States`), names_to = "place", values_to = "share") |>
+  mutate(place = factor(place, c("United States", "Northeast Ohio")))
+bt_ai <- bt                                   # with AI/ML, for "Only for me SI"
+bt <- bt |> filter(technology != "AI/ML") |> droplevels()
+p9 <- ggplot(bt, aes(share, technology, fill = place)) +
+  geom_col(position = position_dodge(width = 0.75), width = 0.7) +
+  geom_text(aes(label = pct2(share)), position = position_dodge(width = 0.75), hjust = -0.15, size = 3) +
+  scale_fill_manual(values = c(`Northeast Ohio` = "grey20", `United States` = "grey75"), breaks = c("Northeast Ohio", "United States"), name = NULL) +
+  scale_x_continuous(labels = function(x) pct(x, 0), limits = c(0, 0.046), expand = expansion(mult = c(0, 0))) +
+  labs(title = "The region is most specialized in metals, polymers and coatings",
+       x = "Share of all the place's patents, 2021-2025", y = NULL,
+       caption = "Northeast Ohio: 9,608 patents in all. Materials life cycle rests on 6 patents.\nAI/ML is not shown: the first-code rule undercounts it.") + th +
+  theme(legend.position = "top", legend.justification = "left")
+p9
+ggsave(file.path(out, "neo_smart_competition_fig9.png"), p9, width = 7, height = 3.8, dpi = 200, bg = "white")
+```
+
+## By technology: the region and its leading competitors (Figure 9B)
+
+```{r fig9b, fig.height = 5.2}
+# for each technology: Northeast Ohio, the three states with the highest share (at least 20 patents in the technology;
+# Ohio left out because it contains the region), and the U.S. level
+sbt <- read_csv(file.path(d, "pat_states_by_technology.csv"), show_col_types = FALSE) |>
+  tidyr::complete(technology, state = reg, fill = list(patents = 0, all = reg_all, share = 0)) |>
+  mutate(technology = recode(technology, `Life cycle` = "Materials life cycle"))
+top3 <- sbt |> filter(state %in% states_ok, state != "OH", patents >= 20) |> group_by(technology) |> slice_max(share, n = 3) |> ungroup()
+f9b <- bind_rows(top3, filter(sbt, state %in% c(reg, "US"))) |>
+  mutate(who = case_when(state == reg ~ "Northeast Ohio", state == "US" ~ "United States", TRUE ~ "Leading state"),
+         lab = case_when(state == reg ~ "Northeast Ohio", state == "US" ~ "U.S.", TRUE ~ state),
+         technology = factor(technology, c("Polymers", "Metals", "Coatings", "Chemicals", "Materials life cycle", "AI/ML"))) |>
+  group_by(technology) |> mutate(lab = reorder(paste(lab, technology, sep = "___"), share)) |> ungroup()
+f9b_ai <- f9b                                 # with AI/ML, for "Only for me SI"
+f9b <- f9b |> filter(technology != "AI/ML") |> droplevels()
+p9b <- ggplot(f9b, aes(share, lab, fill = who)) +
+  geom_col(width = 0.7) +
+  geom_text(aes(label = paste0(pct2(share), "  (", format(patents, big.mark = ",", trim = TRUE), ")")), hjust = -0.1, size = 2.8) +
+  facet_wrap(~ technology, ncol = 2, scales = "free") +
+  scale_y_discrete(labels = function(x) sub("___.*$", "", x)) +
+  scale_x_continuous(labels = scales::label_percent(), expand = expansion(mult = c(0, 0.6)), n.breaks = 3) +
+  scale_fill_manual(values = c(`Northeast Ohio` = "black", `Leading state` = "grey55", `United States` = "grey85"), name = NULL, breaks = c("Northeast Ohio", "Leading state", "United States")) +
+  labs(title = "Who the region competes with in each technology",
+       x = "Share of the place's patents in the technology, 2021-2025 (patents in brackets)", y = NULL,
+       caption = "Leading states: the three with the highest share among states with at least 20 patents in the technology\n(Ohio is left out because it contains the region). Materials life cycle: only two states reach 20 patents.\nAI/ML is not shown: the first-code rule undercounts it.") + th +
+  theme(legend.position = "top", legend.justification = "left", strip.text = element_text(face = "bold", hjust = 0),
+        panel.grid.major.y = element_blank())
+p9b
+ggsave(file.path(out, "neo_smart_competition_fig9b.png"), p9b, width = 7, height = 5.2, dpi = 200, bg = "white")
+```
+
+## Supplementary: Figures 8 and 9 as relative share (U.S. = 1)
+
+```{r fig8v2, fig.height = 4.8}
+p8v2 <- ggplot(pts, aes(patents, rel_share)) +
+  geom_hline(yintercept = 1, linetype = "dashed", colour = "grey50") +
+  geom_point(aes(colour = region, size = region)) +
+  ggrepel::geom_text_repel(aes(label = lab, fontface = if_else(region, "bold", "plain")), size = 3.1,
+                           min.segment.length = Inf, box.padding = 0.35, max.overlaps = Inf, seed = 1) +
+  scale_colour_manual(values = c(`TRUE` = "black", `FALSE` = "grey65"), guide = "none") +
+  scale_size_manual(values = c(`TRUE` = 3.2, `FALSE` = 2), guide = "none") +
+  scale_x_log10(labels = scales::comma, breaks = c(50, 100, 200, 500, 1000, 2000, 5000)) +
+  scale_y_continuous(limits = c(0, 6.2), breaks = 0:6) +
+  labs(title = "Northeast Ohio: few patents, high specialization",
+       x = "Number of U.S. patents in the Engine's technologies, 2021-2025 (log scale)",
+       y = "Relative share (U.S. = 1) =\nplace's share of its patents in the Engine's technologies\n/ the same share for the U.S. (3.0%)",
+       caption = "Each dot is a state (50 states and DC; one with fewer than 20 such patents is left out). OH includes Northeast Ohio.\nDashed line: U.S. = 1. Example: Northeast Ohio 7.4% / 3.0% = 2.5.") + th +
+  theme(plot.margin = margin(5.5, 18, 5.5, 5.5), axis.title.y = element_text(size = 9))
+p8v2
+ggsave(file.path(out, "neo_smart_competition_fig8v2.png"), p8v2, width = 7, height = 4.8, dpi = 200, bg = "white")
+```
+
+```{r fig9v2, fig.height = 3.6}
+bt2 <- read_csv(file.path(d, "pat_by_technology.csv"), show_col_types = FALSE) |>
+  mutate(technology = recode(technology, `Life cycle` = "Materials life cycle"),
+         technology = reorder(technology, region_rel_share))
+bt2_ai <- bt2                                 # with AI/ML, for "Only for me SI"
+bt2 <- bt2 |> filter(technology != "AI/ML") |> droplevels()
+p9v2 <- ggplot(bt2, aes(region_rel_share, technology)) +
+  geom_col(fill = "grey35", width = 0.6) +
+  geom_vline(xintercept = 1, linetype = "dashed", colour = "grey50") +
+  geom_text(aes(label = paste0(formatC(region_rel_share, format = "f", digits = 1), "  (", region_patents, " patents)")),
+            hjust = -0.1, size = 3.2) +
+  scale_x_continuous(limits = c(0, 5.2), expand = expansion(mult = c(0, 0))) +
+  labs(title = "The region is most specialized in metals, polymers and coatings",
+       x = "Relative share (U.S. = 1) = region's share of its patents in the technology\n/ the same share for the U.S.", y = NULL,
+       caption = "Northeast Ohio, 2021-2025. Example, metals: 1.7% / 0.43% = 4.0. Materials life cycle rests on 6 patents.\nAI/ML is not shown: the first-code rule undercounts it.") + th
+p9v2
+ggsave(file.path(out, "neo_smart_competition_fig9v2.png"), p9v2, width = 7, height = 3.6, dpi = 200, bg = "white")
+```
+
+## Supplementary: most specialized states by technology
+
+```{r tables1}
+s1 <- read_csv(file.path(d, "pat_by_technology.csv"), show_col_types = FALSE) |>
+  transmute(Technology = recode(technology, `Life cycle` = "Materials life cycle"),
+            `Most specialized states in patents (relative share)` = gsub("MH [0-9.]+; ?|; ?MH [0-9.]+", "", top_states_by_rel_share))
+kable(s1, caption = "Table S1. Most specialized states by technology (relative share of patents, U.S. = 1; states with at least 20 patents in the technology).")
+```
+
+## Only for me SI: Figure 9 series with AI/ML
+
+```{r si_ai, fig.height = 6}
+# same charts as Figures 9, 9B and 9v2, with AI/ML kept (not for the report)
+ai_note <- "AI/ML: 0 in the region by the first-code rule, which undercounts AI patents.\nIn the U.S., AI/ML is 145 of about 798,000 patents (0.02%)."
+p9_ai <- p9 %+% bt_ai + labs(caption = paste0("Northeast Ohio: 9,608 patents in all. Materials life cycle rests on 6 patents.\n", ai_note))
+p9b_ai <- p9b %+% f9b_ai + labs(caption = paste0("Leading states: the three with the highest share among states with at least 20 patents in the technology\n(Ohio is left out because it contains the region). Materials life cycle: only two states reach 20 patents.\n", ai_note))
+p9v2_ai <- p9v2 %+% bt2_ai + labs(caption = paste0("Northeast Ohio, 2021-2025. Example, metals: 1.7% / 0.43% = 4.0. Materials life cycle rests on 6 patents.\n", ai_note))
+p9_ai; p9b_ai; p9v2_ai
+ggsave(file.path(out, "neo_smart_competition_fig9_ai.png"), p9_ai, width = 7, height = 3.8, dpi = 200, bg = "white")
+ggsave(file.path(out, "neo_smart_competition_fig9b_ai.png"), p9b_ai, width = 7, height = 6, dpi = 200, bg = "white")
+ggsave(file.path(out, "neo_smart_competition_fig9v2_ai.png"), p9v2_ai, width = 7, height = 3.6, dpi = 200, bg = "white")
+```
