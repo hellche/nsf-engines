@@ -91,8 +91,8 @@ pts <- st |> filter(patents >= 20) |>
 us_lvl <- with(filter(st, state == reg), patents / all / rel_share)
 pts <- pts |> mutate(own_share = patents / all)
 p8 <- ggplot(pts, aes(patents, own_share)) +
-  geom_hline(yintercept = us_lvl, linetype = "dashed", colour = us_col) +
-  annotate("text", x = 5000, y = us_lvl, label = paste0("U.S. ", pct(us_lvl)), hjust = 1, vjust = -0.5, size = 3, colour = us_col) +
+  geom_hline(yintercept = us_lvl, linetype = "dashed", colour = "black") +
+  annotate("text", x = 5000, y = us_lvl, label = paste0("U.S. ", pct(us_lvl)), hjust = 1, vjust = -0.5, size = 3, colour = "black") +
   geom_point(aes(colour = region, size = region)) +
   ggrepel::geom_text_repel(aes(label = lab, fontface = if_else(region, "bold", "plain")), size = 3.1,
                            min.segment.length = Inf, box.padding = 0.35, max.overlaps = Inf, seed = 1) +
@@ -181,8 +181,8 @@ pp <- ppl |> filter(technology == "All", state %in% c(states_ok, reg), papers >=
   mutate(region = state == reg,
          lab = case_when(region ~ "Northeast Ohio", state %in% c("TN", "ND", "SD", "DE", "OH", "PA", "MI", "TX", "CA", "MA", "NY", "WV", "SC", "NM", "AK") ~ state, TRUE ~ ""))
 p8p <- ggplot(pp, aes(papers, share)) +
-  geom_hline(yintercept = us_pap$share, linetype = "dashed", colour = us_col) +
-  annotate("text", x = 38, y = us_pap$share, label = paste0("U.S. ", pct(us_pap$share)), hjust = 0, vjust = -0.5, size = 3, colour = us_col) +
+  geom_hline(yintercept = us_pap$share, linetype = "dashed", colour = "black") +
+  annotate("text", x = 38, y = us_pap$share, label = paste0("U.S. ", pct(us_pap$share)), hjust = 0, vjust = -0.5, size = 3, colour = "black") +
   geom_point(aes(colour = region, size = region)) +
   ggrepel::geom_text_repel(aes(label = lab, fontface = if_else(region, "bold", "plain")), size = 3.1,
                            min.segment.length = 0.1, segment.colour = "grey70", box.padding = 0.3, max.overlaps = Inf, seed = 1) +
@@ -214,8 +214,8 @@ f_pp <- inner_join(pap_rel, pat_rel, by = "technology") |> filter(technology != 
          dy = case_when(technology %in% c("Metals", "Coatings") ~ 0.22, technology == "Chemicals" ~ -0.26, technology == "Life cycle" ~ -0.12, TRUE ~ 0))
 p_pp <- ggplot(f_pp, aes(pat_rel, pap_rel)) +
   geom_abline(slope = 1, intercept = 0, colour = "grey60") +
-  geom_hline(yintercept = 1, linetype = "dashed", colour = us_col) +
-  geom_vline(xintercept = 1, linetype = "dashed", colour = us_col) +
+  geom_hline(yintercept = 1, linetype = "dashed", colour = "black") +
+  geom_vline(xintercept = 1, linetype = "dashed", colour = "black") +
   geom_point(aes(shape = few), size = 3, stroke = 1, fill = "white") +
   geom_text(aes(x = pat_rel + dx, y = pap_rel + dy, label = lab, hjust = hj, fontface = if_else(all, "bold", "plain")), size = 3, lineheight = 0.95) +
   annotate("text", x = 1.15, y = 4.75, label = "stronger in papers", hjust = 0, size = 3.2, colour = "grey35", fontface = "italic") +
@@ -312,7 +312,7 @@ ggsave(file.path(out, "neo_smart_competition_fig9ab.png"), p9ab, width = 9, heig
 
 ```{r fig8v2, fig.height = 4.8}
 p8v2 <- ggplot(pts, aes(patents, rel_share)) +
-  geom_hline(yintercept = 1, linetype = "dashed", colour = us_col) +
+  geom_hline(yintercept = 1, linetype = "dashed", colour = "black") +
   geom_point(aes(colour = region, size = region)) +
   ggrepel::geom_text_repel(aes(label = lab, fontface = if_else(region, "bold", "plain")), size = 3.1,
                            min.segment.length = Inf, box.padding = 0.35, max.overlaps = Inf, seed = 1) +
@@ -337,7 +337,7 @@ bt2_ai <- bt2                                 # with AI/ML, for "Only for me SI"
 bt2 <- bt2 |> filter(technology != "AI/ML") |> droplevels()
 p9v2 <- ggplot(bt2, aes(region_rel_share, technology)) +
   geom_col(fill = "grey35", width = 0.6) +
-  geom_vline(xintercept = 1, linetype = "dashed", colour = us_col) +
+  geom_vline(xintercept = 1, linetype = "dashed", colour = "black") +
   geom_text(aes(label = paste0(formatC(region_rel_share, format = "f", digits = 1), "  (", region_patents, " patents)")),
             hjust = -0.1, size = 3.2) +
   scale_x_continuous(limits = c(0, 5.2), expand = expansion(mult = c(0, 0))) +
