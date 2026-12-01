@@ -998,3 +998,46 @@ Fig 7) и одна фраза про 1,522 статьи региона. Данн
 - **«Only two partners are investors»:** на сайте у NEO-SMART категории Investor нет вовсе (Industry 27, Economic Development 15,
   Higher Education 14, Government 8, Non-Profit 7, Philanthropy 3). JumpStart и Site Readiness Fund — Economic Development,
   Fund for Our Economic Future — Non-Profit. Фразу переписать или убрать.
+
+## 17. Google Doc: стиль текста, оформление, подписи рисунков сверху и Note (2026-11-30, Мак, вечер) — читать первым
+
+Отчёт в Google Doc. Правки текста вносятся через API как **Suggestions** (пользователь принимает сам), оформление — напрямую (EDIT).
+Пользователь правит док параллельно: перед каждой пачкой перечитывать док; при «revision mismatch» писать с `targetRevisionId`.
+
+### Оформление (образец задал пользователь)
+- NORMAL_TEXT, Heading 2/3 без локальных переопределений; у всех непустых Heading 3 отступ 5 pt до и после.
+- Подписи рисунков и таблиц — стиль **Heading 4** (по центру, жирный), отступ снизу 0. У таблиц жирная только метка «Table N.».
+- Таблицы: первая строка не закреплена, без заливки, шрифт 10 pt, шапка курсивом.
+- **Рисунки:** подпись (Heading 4) **над** картинкой; картинка по центру, отступы 0/0; под ней абзац «*Note*: …» (слово Note курсивом 10 pt,
+  «: » 10 pt, дальше обычный текст; межстрочный 100%, отступ снизу 0). В Note — бывшая серая подпись из PNG и источник в конце.
+
+### Стиль текста
+- Убраны «LLM-ярлыки» в начале абзацев: «In short.», «Limits.», «Takeaway.», «Countries.», «Trend.», «How we measure competition.» и
+  жирные заголовки пунктов («2. Universities.» → «2. Universities gain…»). Номера пунктов остались. Конструкции «not X, but Y» сокращены.
+  Пункт 4 про взносы компаний вынесен из списка стимулов отдельным абзацем. Не возвращать этот стиль.
+
+### PNG без заголовка и подписи
+- В обоих Rmd (`neo_smart_competition.Rmd`, `neo_smart_top_partners.Rmd`) после темы добавлен переключатель `doc_figures <- TRUE`:
+  убирает `plot.title` и `plot.caption` (заголовок и Note теперь в доке). `FALSE` — PNG с заголовком и подписью, как раньше.
+  Названия панелей A/B остаются (`panel_title` с `hjust = 0`).
+- Рендерить на Маке с UTF-8, иначе тире превращается в `<U+2013>`:
+  `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript -e 'rmarkdown::render("reports/drafts/<file>.Rmd", output_dir = tempdir())'`.
+- Все PNG перерисованы на Маке (Helvetica, синие США, без заголовка/подписи): коммит 232a0d3. Рис. 4 и 5 — по новой версии из `main`
+  (ba08ed3: названия панелей под осью), перерисованы на Маке после слияния `main` в ветку: коммит f89ab20.
+- В доке картинки вставлены по ссылкам `raw.githubusercontent.com/hellche/nsf-engines/<коммит>/reports/drafts/<файл>.png`
+  (232a0d3, для рис. 4 и 5 — f89ab20). Ручной обрез заголовка у рис. 6 больше не нужен.
+
+### Нумерация сейчас
+- Рисунки в тексте 1–10; **8** = `fig8ab` (A патенты, B статьи), **9** = `fig9ab` (A патенты, B статьи; бывший S6 стал панелью 9B).
+  Fig 4 `neo_smart_top_publications_tech`, 5 `neo_smart_top_patents_tech`, 6 `neo_smart_companies`, 7 `competition_fig7`,
+  10 `competition_fig_papers_patents`; 1–3 не из Rmd.
+- Supplementary: S1–S3 схемы (не из Rmd), **S4** `fig8v2` («Figure 8A as relative share»), **S5** `fig9v2` («Figure S6 as relative share»),
+  **S6** `fig9` (бывший S7). «Only for me SI»: S6 (AI) `fig9_ai`, 9 (AI) `fig9b_ai` («Figure 9A with AI/ML»), S5 (AI) `fig9v2_ai`.
+- Таблицы: в тексте 1–5, в Supplementary S1–S4.
+- Ссылки в тексте: «(see Figure 10; Figure S6)», «(see Figure 9)», «(see Figure 8B)».
+
+### Осталось
+1. Пользователь принимает последние suggestions (подписи/Note, замена рис. 4 и 5).
+2. Note к рис. 2 звучит «Note: Source: …» — можно оставить просто «Source: …».
+3. Из раздела 15 «Осталось» 2: co-PI Tkachyk в таблице руководителей; слить ветку в `main`; доступ к Claude Docs по ссылке.
+4. Презентация (артефакт En2n…) не обновлялась: новые номера рисунков, склейки A/B, PNG без заголовков.
