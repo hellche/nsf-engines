@@ -23,6 +23,10 @@ update_geom_defaults(ggrepel::GeomTextRepel, list(family = font))
 th <- theme_minimal(base_size = 11, base_family = font) +
   theme(panel.grid.minor = element_blank(), plot.title = element_text(face = "bold"),
         plot.title.position = "plot", plot.caption = element_text(colour = "grey40", hjust = 0))
+# Report version (user, 2026-11-30): in the Google Doc the figure title goes above the image and the notes go into a
+# "Note" below it, so the PNGs carry neither; panel titles (A, B) stay. Set to FALSE for titled, captioned PNGs.
+doc_figures <- TRUE
+if (doc_figures) th <- th + theme(plot.title = element_blank(), plot.caption = element_blank())
 pct <- function(x, d = 1) paste0(formatC(100 * x, format = "f", digits = d), "%")
 states_ok <- c(state.abb, "DC")
 ```
@@ -275,7 +279,7 @@ pb <- (p8p %+% relab(pp)) +
 physical-science papers", caption = NULL,
        x = "Papers in the Engine's technologies (log scale)")
 pb$layers <- c(pb$layers[c(1, 3)], repel_ab)
-panel_title <- theme(plot.title = element_text(face = "bold", size = 11))
+panel_title <- theme(plot.title = element_text(face = "bold", size = 11, hjust = 0))
 p8ab <- (pa + panel_title | pb + panel_title) +
   plot_annotation(title = "Northeast Ohio: highly specialized in patents and in papers, 2021-2025",
                   caption = paste0("Each dot is a state (50 states and DC); A: states with at least 20 such patents. OH includes Northeast Ohio.\n",

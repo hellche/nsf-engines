@@ -16,6 +16,10 @@ update_geom_defaults("text", list(family = font))
 th <- theme_minimal(base_size = 11, base_family = font) +
   theme(panel.grid.minor = element_blank(), plot.title = element_text(face = "bold"),
         plot.title.position = "plot", plot.caption = element_text(colour = "grey40", hjust = 0))
+# Report version (user, 2026-11-30): in the Google Doc the figure title goes above the image and the notes go into a
+# "Note" below it, so the PNGs carry neither; panel titles (A, B) stay. Set to FALSE for titled, captioned PNGs.
+doc_figures <- TRUE
+if (doc_figures) th <- th + theme(plot.title = element_blank(), plot.caption = element_blank())
 
 read_base <- function(file, id) {
   read_csv(here("data", "processed", "core_base", file), show_col_types = FALSE) |>
