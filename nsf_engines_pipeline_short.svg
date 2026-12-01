@@ -58,7 +58,7 @@
 <text x="1545.0" y="506.0" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#111" text-anchor="middle">patents</text>
 <rect x="880" y="600" width="528" height="100" fill="#f8dfa6" stroke="#c27c00" stroke-width="3.5"/>
 <text x="1144.0" y="632" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#6b4100" text-anchor="middle">Technology profile</text>
-<text x="1144.0" y="662" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b4100" text-anchor="middle">6 grant technologies → 361 codes</text>
+<text x="1144.0" y="662" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b4100" text-anchor="middle">6 grant technologies → 342 codes</text>
 <text x="1144.0" y="688" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#6b4100" text-anchor="middle">OpenAlex topics for papers, CPC classes for patents</text>
 <path d="M1271.5,600 V576" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#ak)"/>
 <path d="M20,85.0 H8 V650.0 H877" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ak)"/>

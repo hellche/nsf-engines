@@ -4,7 +4,7 @@
 # a heavy frame for the knowledge base; all arrows black (slide version, 2026-11-29).
 # Drawn 1:1 for a 1664 px slide column, with presentation attributes only (no <style>, no classes), so that it can be
 # pasted inline into a slide.
-# Numbers: data/processed/core_base/summary.csv (946 papers, 285 patents, 361 codes, precision 83% and 90%),
+# Numbers: data/processed/core_base/summary.csv (946 papers, 285 patents, 342 distinct codes (361 code-technology pairs), precision 83% and 90%),
 # data/processed/People_engineweb_nsf.csv (10 people), data/manual/partners_site.csv (74 partners).
 # Run: python3 reports/pipeline_short.py  ->  nsf_engines_pipeline_short.svg
 
@@ -98,7 +98,7 @@ text(KX + KW / 2, PAT + LH / 2 + 36, "patents", 20, 400)
 PX, PY, PW, PH = FX, 600, FW, 100
 rect(PX, PY, PW, PH, "#f8dfa6", "#c27c00", 3.5)
 text(PX + PW / 2, PY + 32, "Technology profile", 22, 700, "#6b4100")
-text(PX + PW / 2, PY + 62, "6 grant technologies → 361 codes", 20, 400, "#6b4100")
+text(PX + PW / 2, PY + 62, "6 grant technologies → 342 codes", 20, 400, "#6b4100")
 text(PX + PW / 2, PY + 88, "OpenAlex topics for papers, CPC classes for patents", 20, 400, "#6b4100")
 TX = FX + 14 + (CW + CG) + CW / 2                     # under the Topic column
 line(f"M{TX},{PY} V{FB + 4}", "#222", 2.5, "ak")
