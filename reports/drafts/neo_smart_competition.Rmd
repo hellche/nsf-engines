@@ -222,8 +222,6 @@ p_pp <- ggplot(f_pp, aes(pat_rel, pap_rel)) +
   geom_vline(xintercept = 1, linetype = "dashed", colour = "black") +
   geom_point(aes(shape = few), size = 3, stroke = 1, fill = "white") +
   geom_text(aes(x = pat_rel + dx, y = pap_rel + dy, label = lab, hjust = hj, fontface = if_else(all, "bold", "plain")), size = 3, lineheight = 0.95) +
-  annotate("text", x = 1.15, y = 4.75, label = "stronger in papers", hjust = 0, size = 3.2, colour = "grey35", fontface = "italic") +
-  annotate("text", x = 4.85, y = 0.2, label = "stronger in patents", hjust = 1, size = 3.2, colour = "grey35", fontface = "italic") +
   scale_shape_manual(values = c(`TRUE` = 19, `FALSE` = 19), guide = "none") +   # all points solid black (user, 2026-11-30)
   coord_equal(xlim = c(0, 5), ylim = c(0, 5), expand = FALSE) +
   labs(title = "Strong in both papers and patents; chemicals only in papers",
