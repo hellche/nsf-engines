@@ -106,7 +106,8 @@ WX = X0 + 36                                   # whole categories go straight do
 path(f"M{WX},{BY+BH} V{RY-1}"); down(LX + 40, PY + SH, RY)
 rect("out1", X0, RY, OW, RH)
 OC = X0 + OW/2
-text("t", OC, RY + 26, f"Core: {len(core)} codes")
+n_codes = len({r["item_id"] for r in core})   # a code of two technologies counts once
+text("t", OC, RY + 26, f"Core: {n_codes} codes ({len(core)} code–technology pairs)")
 text("s", OC, RY + 49, f"CPC: {LC['subclass']} whole subclasses ({inside} groups inside) + {LC['group']} groups")
 text("s", OC, RY + 70, f"OpenAlex: {LC['topic']} topics = {tw} from {A[('whole','oa')]} whole subfields")
 text("s", OC, RY + 88, f"+ {LC['topic']-tw-na} scored topics + {na} added after the check")

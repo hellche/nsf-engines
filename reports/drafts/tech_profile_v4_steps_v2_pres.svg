@@ -101,7 +101,7 @@ text { font-family: Helvetica, Arial, "DejaVu Sans", sans-serif; }
 <path class="ln" d="M76,390 V537" marker-end="url(#a)"/>
 <path class="ln" d="M554,500 V537" marker-end="url(#a)"/>
 <rect class="out1" x="40" y="538" width="544" height="106"/>
-<text class="t" x="312.0" y="564">Core: 361 codes</text>
+<text class="t" x="312.0" y="564">Core: 342 codes (361 code–technology pairs)</text>
 <text class="s" x="312.0" y="587">CPC: 23 whole subclasses (478 groups inside) + 252 groups</text>
 <text class="s" x="312.0" y="608">OpenAlex: 86 topics = 26 from 2 whole subfields</text>
 <text class="s" x="312.0" y="626">+ 57 scored topics + 3 added after the check</text>
