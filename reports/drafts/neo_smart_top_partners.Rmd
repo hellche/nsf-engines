@@ -76,11 +76,11 @@ plot_bars_tech <- function(d, title, n_lab, caption, n = 10) {
     geom_col(data = \(x) filter(x, panel == lab[1]), width = 0.7, colour = "white", linewidth = 0.4) +
     geom_col(data = \(x) filter(x, panel == lab[2]), width = 0.7) +
     geom_text(data = \(x) filter(x, panel == lab[2]), aes(label = label), hjust = -0.2, size = 3) +
-    facet_wrap(~panel, scales = "free_x") +
+    facet_wrap(~panel, scales = "free_x", strip.position = "bottom") +   # panel names under the x axis, as axis titles
     scale_fill_manual(values = c(tech_cols, all = "grey20"), breaks = tech, name = NULL) +
     scale_x_continuous(expand = expansion(mult = c(0, 0.1))) +
     labs(title = title, x = NULL, y = NULL, caption = caption) + th +
-    theme(legend.position = "top", legend.justification = "left", strip.text = element_text(face = "bold", hjust = 0)) +
+    theme(legend.position = "top", legend.justification = "left", strip.placement = "outside", strip.text = element_text(size = rel(1))) +
     guides(fill = guide_legend(nrow = 1))
 }
 
